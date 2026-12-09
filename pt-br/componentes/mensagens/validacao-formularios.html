@@ -122,6 +122,7 @@
               <li><a href="/pt-br/componentes/estrutura/listas.html">Listas</a></li>
               <li><a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a></li>
               <li><a href="/pt-br/componentes/estrutura/cards.html">Cards</a></li>
+              <li><a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a></li>
             </ul>
             <h3>Mensagens</h3>
             <ul>
@@ -132,6 +133,8 @@
               <li><a href="/pt-br/componentes/mensagens/validacao-formularios.html" aria-current="page">Validação de formulários</a></li>
               <li><a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a></li>
               <li><a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a></li>
+              <li><a href="/pt-br/componentes/mensagens/estados-vazios.html">Estados vazios</a></li>
+              <li><a href="/pt-br/componentes/mensagens/badge-status.html">Badge e indicador de status</a></li>
             </ul>
             <h3>Navegação</h3>
             <ul>
@@ -174,6 +177,7 @@
               <li><a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a></li>
               <li><a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a></li>
               <li><a href="/pt-br/componentes/formularios/datas-intervalos.html">Datas e intervalos</a></li>
+              <li><a href="/pt-br/componentes/formularios/textarea.html">Textarea</a></li>
             </ul>
           </nav>
         </div>
@@ -370,22 +374,27 @@
             <h3 class="destaque mt-4">Padrões de Design</h3>
             <ul class="lista-detalhe link-padrao">
               <li>
-                <a href="https://www.w3.org/WAI/tutorials/forms/notifications/" target="_blank" rel="noopener noreferrer">W3C WAI — User Notification <i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i><span class="sr-only"> (link externo, abre em uma nova aba)</span></a> — Erros, notificações e retorno após envio de formulários.
+                <a href="https://www.w3.org/WAI/tutorials/forms/notifications/" target="_blank" rel="noopener noreferrer">W3C WAI — User Notification <span class="sr-only"> (link externo, abre em uma nova aba)</span></a
+                ><i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i> — Erros, notificações e retorno após envio de formulários.
               </li>
             </ul>
             <h3 class="destaque mt-4">Design System</h3>
             <ul class="lista-detalhe link-padrao">
               <li>
-                <a href="https://design-system.service.gov.uk/components/error-message/" target="_blank" rel="noopener noreferrer">GOV.UK — Error message <i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i><span class="sr-only"> (link externo, abre em uma nova aba)</span></a> — Mensagens associadas aos campos e orientações de correção.
+                <a href="https://design-system.service.gov.uk/components/error-message/" target="_blank" rel="noopener noreferrer">GOV.UK — Error message <span class="sr-only"> (link externo, abre em uma nova aba)</span></a
+                ><i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i> — Mensagens associadas aos campos e orientações de correção.
               </li>
               <li>
-                <a href="https://design-system.service.gov.uk/components/error-summary/" target="_blank" rel="noopener noreferrer">GOV.UK — Error summary <i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i><span class="sr-only"> (link externo, abre em uma nova aba)</span></a> — Resumo de erros, links para os campos e gerenciamento de foco.
+                <a href="https://design-system.service.gov.uk/components/error-summary/" target="_blank" rel="noopener noreferrer">GOV.UK — Error summary <span class="sr-only"> (link externo, abre em uma nova aba)</span></a
+                ><i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i> — Resumo de erros, links para os campos e gerenciamento de foco.
               </li>
               <li>
-                <a href="https://designsystem.digital.gov/components/validation/" target="_blank" rel="noopener noreferrer">USWDS — Validation <i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i><span class="sr-only"> (link externo, abre em uma nova aba)</span></a> — Validação e retorno sobre requisitos de entrada.
+                <a href="https://designsystem.digital.gov/components/validation/" target="_blank" rel="noopener noreferrer">USWDS — Validation <span class="sr-only"> (link externo, abre em uma nova aba)</span></a
+                ><i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i> — Validação e retorno sobre requisitos de entrada.
               </li>
               <li>
-                <a href="https://getbootstrap.com/docs/5.3/forms/validation/" target="_blank" rel="noopener noreferrer">Bootstrap — Validation <i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i><span class="sr-only"> (link externo, abre em uma nova aba)</span></a> — Exemplos de validação e limitações de acessibilidade documentadas.
+                <a href="https://getbootstrap.com/docs/5.3/forms/validation/" target="_blank" rel="noopener noreferrer">Bootstrap — Validation <span class="sr-only"> (link externo, abre em uma nova aba)</span></a
+                ><i class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</i> — Exemplos de validação e limitações de acessibilidade documentadas.
               </li>
             </ul>
           </div>
@@ -394,14 +403,18 @@
     </div>
     <p class="source-note page-source-note wrap">
       Conteúdo autoral de Marcelo Sales, originalmente utilizado nas aulas do
-      <a href="https://www.accessboost.com.br" target="_blank" rel="noopener noreferrer">curso AccessBoost <span class="material-icons notranslate" aria-hidden="true" translate="no">open_in_new</span><span class="sr-only"> (link externo - abre em uma nova janela)</span></a
-      >. As interações representam o formato padrão da indústria, mas em casos específicos podem ser customizadas (desde que haja instruções suficientes para que as pessoas compreendam a mudança de comportamento).
+      <a href="https://www.accessboost.com.br" target="_blank" rel="noopener noreferrer">
+        curso AccessBoost
+        <span class="sr-only">(link externo - abre em uma nova janela)</span>
+      </a>
+      <span class="material-icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+      . As interações representam o formato padrão da indústria, mas em casos específicos podem ser customizadas (desde que haja instruções suficientes para que as pessoas compreendam a mudança de comportamento).
     </p>
 
     <footer class="site-footer" lang="pt-BR">
       <div class="wrap footer-main">
         <div class="footer-about">
-          <p>O <strong>Magoo</strong> é uma biblioteca pré-design system. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou então atualizar um sistema já construído).</p>
+          <p>O <strong>Magoo</strong> é uma biblioteca de comportamentos interativos. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou para atualizar um sistema já construído).</p>
           <p>Explore comportamentos, métodos de interação e critérios de aceite para criar experiências mais acessíveis e inclusivas.</p>
           <p class="footer-license">
             <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Licença MIT <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>

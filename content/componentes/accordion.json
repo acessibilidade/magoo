@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "accordion",
   "name": "Accordion",
   "category": "elementos-ocultos",
@@ -2321,22 +2321,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.14",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.15",
                       "tag": "span",
                       "attributes": {
@@ -2358,6 +2342,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.14",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2397,22 +2397,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.19",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.20",
                       "tag": "span",
                       "attributes": {
@@ -2434,6 +2418,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.19",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2473,22 +2473,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.24",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.25",
                       "tag": "span",
                       "attributes": {
@@ -2510,6 +2494,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.24",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2585,22 +2585,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.31",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.32",
                       "tag": "span",
                       "attributes": {
@@ -2622,6 +2606,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.31",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2661,22 +2661,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.36",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.37",
                       "tag": "span",
                       "attributes": {
@@ -2698,6 +2682,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.36",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2737,22 +2737,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.41",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.42",
                       "tag": "span",
                       "attributes": {
@@ -2774,6 +2758,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.41",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2813,22 +2813,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.46",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.47",
                       "tag": "span",
                       "attributes": {
@@ -2850,6 +2834,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.46",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2889,22 +2889,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.51",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.52",
                       "tag": "span",
                       "attributes": {
@@ -2926,6 +2910,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.51",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2965,22 +2965,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "accordion.references.56",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "accordion.references.57",
                       "tag": "span",
                       "attributes": {
@@ -3002,6 +2986,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "accordion.references.56",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },

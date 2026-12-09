@@ -1,6 +1,6 @@
 # Catálogo Magoo
 
-Versão do conteúdo nesta cópia: 1.7.0. Autoria: Marcelo Sales.
+Versão do conteúdo nesta cópia: 1.8.0. Autoria: Marcelo Sales.
 
 Use os IDs abaixo para abrir references/componentes/<id>.md.
 
@@ -19,6 +19,7 @@ Use os IDs abaixo para abrir references/componentes/<id>.md.
 - Cards (`cards`)
 - Regiões da página (`regioes-pagina`)
 - Layout e ordem do conteúdo (`layout-ordem-conteudo`)
+- Chips e tags (`chips-tags`)
 
 ## formularios
 - Botão (`botao`)
@@ -34,6 +35,7 @@ Use os IDs abaixo para abrir references/componentes/<id>.md.
 - Upload de arquivos (`upload-arquivos`)
 - Autocomplete (`autocomplete`)
 - Datas e intervalos (`datas-intervalos`)
+- Textarea (`textarea`)
 
 ## mensagens
 - Alertas (`alertas`)
@@ -41,6 +43,8 @@ Use os IDs abaixo para abrir references/componentes/<id>.md.
 - Toasts (`toasts`)
 - Validação de formulários (`validacao-formularios`)
 - Carregamento e progresso (`carregamento-progresso`)
+- Estados vazios (`estados-vazios`)
+- Badge e indicador de status (`badge-status`)
 
 ## navegacao
 - Breadcrumb (`breadcrumb`)

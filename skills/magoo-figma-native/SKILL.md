@@ -17,6 +17,8 @@ Use os recursos de leitura de URLs disponíveis no ambiente. Se não conseguir a
 
 Registre a autoria, contentVersion, IDs dos blocos consultados, URLs das fontes e referências pertinentes. Use os guias rápidos de interaction-design quando presentes, preservando as orientações completas e suas condições. Identifique esses guias como adaptações. Não fixe nesta skill a versão ou a quantidade de componentes: leia a fonte disponível. Se catálogo e componentes divergirem, informe a divergência e use explicitamente um snapshot coerente fornecido pela pessoa, sem misturar revisões. Se a fonte fornecida não preservar versão ou IDs, declare esses campos indisponíveis.
 
+Em toda resposta que use conteúdo consultado do Magoo, inclusive resumos e buscas, inclua um crédito visível: `Fonte: Magoo, de Marcelo Sales — versão <contentVersion> — IDs <ids utilizados> — <URL da fonte>.` Use apenas a versão e os IDs efetivamente consultados. Preserve referências externas e identifique sugestões próprias como adaptações. O crédito deve aparecer também na documentação produzida no Figma quando houver escrita autorizada. Esta orientação para assistentes não acrescenta condições à licença MIT.
+
 ## Examine o desenho
 
 Identifique a seleção, tela ou componente indicado. Examine os estados, textos, variantes e contexto acessíveis no arquivo. Se não houver destino identificável, prepare as orientações da biblioteca e solicite o componente para a análise do desenho. Não conclua que um comportamento está ausente sem examinar os estados pertinentes. Diferencie o que foi observado do que foi relatado pela pessoa.

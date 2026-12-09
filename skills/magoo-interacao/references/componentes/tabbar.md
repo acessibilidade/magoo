@@ -2,7 +2,7 @@
 
 - ID: `tabbar`
 - Categoria: estrutura
-- Versão do conteúdo: 1.7.0
+- Versão do conteúdo: 1.8.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/estrutura/tabbar.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.

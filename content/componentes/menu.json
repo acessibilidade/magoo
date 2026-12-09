@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "menu",
   "name": "Menu",
   "category": "navegacao",
@@ -3279,22 +3279,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.14",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.15",
                       "tag": "span",
                       "attributes": {
@@ -3316,6 +3300,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.14",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3355,22 +3355,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.19",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.20",
                       "tag": "span",
                       "attributes": {
@@ -3392,6 +3376,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.19",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3431,22 +3431,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.24",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.25",
                       "tag": "span",
                       "attributes": {
@@ -3468,6 +3452,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.24",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3507,22 +3507,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.29",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.30",
                       "tag": "span",
                       "attributes": {
@@ -3544,6 +3528,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.29",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3619,22 +3619,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.36",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.37",
                       "tag": "span",
                       "attributes": {
@@ -3656,6 +3640,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.36",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3695,22 +3695,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.41",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.42",
                       "tag": "span",
                       "attributes": {
@@ -3732,6 +3716,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.41",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3771,22 +3771,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.46",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.47",
                       "tag": "span",
                       "attributes": {
@@ -3808,6 +3792,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.46",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3847,22 +3847,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.51",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.52",
                       "tag": "span",
                       "attributes": {
@@ -3884,6 +3868,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.51",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3923,22 +3923,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.56",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.57",
                       "tag": "span",
                       "attributes": {
@@ -3960,6 +3944,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.56",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3999,22 +3999,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "menu.references.61",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons icons",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "menu.references.62",
                       "tag": "span",
                       "attributes": {
@@ -4036,6 +4020,22 @@
                         "aria-hidden": "true"
                       },
                       "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "menu.references.61",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons icons",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -4116,22 +4116,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "menu.reference-link.1",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "menu.reference-link.1",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -4182,22 +4182,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "menu.reference-link.2",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "menu.reference-link.2",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -4248,22 +4248,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "menu.reference-link.3",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "menu.reference-link.3",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }

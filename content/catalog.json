@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "language": "pt-BR",
   "author": "Marcelo Sales",
   "components": [
@@ -225,6 +225,30 @@
       "name": "Layout e ordem do conteúdo",
       "category": "estrutura",
       "path": "componentes/estrutura/layout-ordem-conteudo.html"
+    },
+    {
+      "id": "textarea",
+      "name": "Textarea",
+      "category": "formularios",
+      "path": "componentes/formularios/textarea.html"
+    },
+    {
+      "id": "chips-tags",
+      "name": "Chips e tags",
+      "category": "estrutura",
+      "path": "componentes/estrutura/chips-tags.html"
+    },
+    {
+      "id": "estados-vazios",
+      "name": "Estados vazios",
+      "category": "mensagens",
+      "path": "componentes/mensagens/estados-vazios.html"
+    },
+    {
+      "id": "badge-status",
+      "name": "Badge e indicador de status",
+      "category": "mensagens",
+      "path": "componentes/mensagens/badge-status.html"
     }
   ],
   "planned": []

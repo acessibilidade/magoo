@@ -122,6 +122,7 @@
               <li><a href="/pt-br/componentes/estrutura/listas.html">Listas</a></li>
               <li><a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a></li>
               <li><a href="/pt-br/componentes/estrutura/cards.html">Cards</a></li>
+              <li><a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a></li>
             </ul>
             <h3>Mensagens</h3>
             <ul>
@@ -130,6 +131,8 @@
               <li><a href="/pt-br/componentes/mensagens/validacao-formularios.html">Validação de formulários</a></li>
               <li><a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a></li>
               <li><a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a></li>
+              <li><a href="/pt-br/componentes/mensagens/estados-vazios.html">Estados vazios</a></li>
+              <li><a href="/pt-br/componentes/mensagens/badge-status.html">Badge e indicador de status</a></li>
             </ul>
             <h3>Navegação</h3>
             <ul>
@@ -174,6 +177,7 @@
               <li><a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a></li>
               <li><a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a></li>
               <li><a href="/pt-br/componentes/formularios/datas-intervalos.html">Datas e intervalos</a></li>
+              <li><a href="/pt-br/componentes/formularios/textarea.html">Textarea</a></li>
             </ul>
           </nav>
         </div>
@@ -306,13 +310,13 @@
             <p><strong>Isenção de responsabilidade:</strong><br />Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de "copiar" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações.</p>
 
             <p>
-              <a href="https://www.w3.org/WAI/tutorials/page-structure/regions/" target="_blank" rel="noopener noreferrer">W3C WAI — Page Regions<span class="sr-only"> (link externo, abre em uma nova aba)</span> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span></a>
+              <a href="https://www.w3.org/WAI/tutorials/page-structure/regions/" target="_blank" rel="noopener noreferrer">W3C WAI — Page Regions<span class="sr-only"> (link externo, abre em uma nova aba)</span> </a><span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
             </p>
             <p>
-              <a href="https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/" target="_blank" rel="noopener noreferrer">W3C APG — Landmark Regions<span class="sr-only"> (link externo, abre em uma nova aba)</span> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span></a>
+              <a href="https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/" target="_blank" rel="noopener noreferrer">W3C APG — Landmark Regions<span class="sr-only"> (link externo, abre em uma nova aba)</span> </a><span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
             </p>
             <p>
-              <a href="https://www.w3.org/WAI/WCAG22/Techniques/general/G1" target="_blank" rel="noopener noreferrer">W3C — Technique G1: Skip to main content<span class="sr-only"> (link externo, abre em uma nova aba)</span> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span></a>
+              <a href="https://www.w3.org/WAI/WCAG22/Techniques/general/G1" target="_blank" rel="noopener noreferrer">W3C — Technique G1: Skip to main content<span class="sr-only"> (link externo, abre em uma nova aba)</span> </a><span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
             </p>
             <p>
               <a href="/pt-br/componentes/estrutura/titulos.html">Títulos (Cabeçalhos)<span class="sr-only" aria-hidden="true"></span></a>
@@ -326,14 +330,18 @@
     </div>
     <p class="source-note page-source-note wrap">
       Conteúdo autoral de Marcelo Sales, originalmente utilizado nas aulas do
-      <a href="https://www.accessboost.com.br" target="_blank" rel="noopener noreferrer">curso AccessBoost <span class="material-icons notranslate" aria-hidden="true" translate="no">open_in_new</span><span class="sr-only"> (link externo - abre em uma nova janela)</span></a
-      >. As interações representam o formato padrão da indústria, mas em casos específicos podem ser customizadas (desde que haja instruções suficientes para que as pessoas compreendam a mudança de comportamento).
+      <a href="https://www.accessboost.com.br" target="_blank" rel="noopener noreferrer">
+        curso AccessBoost
+        <span class="sr-only">(link externo - abre em uma nova janela)</span>
+      </a>
+      <span class="material-icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+      . As interações representam o formato padrão da indústria, mas em casos específicos podem ser customizadas (desde que haja instruções suficientes para que as pessoas compreendam a mudança de comportamento).
     </p>
 
     <footer class="site-footer" lang="pt-BR">
       <div class="wrap footer-main">
         <div class="footer-about">
-          <p>O <strong>Magoo</strong> é uma biblioteca pré-design system. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou então atualizar um sistema já construído).</p>
+          <p>O <strong>Magoo</strong> é uma biblioteca de comportamentos interativos. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou para atualizar um sistema já construído).</p>
           <p>Explore comportamentos, métodos de interação e critérios de aceite para criar experiências mais acessíveis e inclusivas.</p>
           <p class="footer-license">
             <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Licença MIT <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>

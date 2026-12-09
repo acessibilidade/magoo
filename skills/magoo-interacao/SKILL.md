@@ -12,7 +12,7 @@ Use esta skill para responder com base na biblioteca, e não no conhecimento ger
 ## Fontes
 
 O conteúdo da biblioteca está guardado nesta skill, na pasta `references/`. Essa cópia permite consultar a biblioteca sem servidor MCP, em assistentes que consigam ler instruções e arquivos de referência. O suporte a importação de skills e ZIP varia por plataforma; não prometa compatibilidade sem verificar.
-- `references/catalogo.md`: lista de componentes, categorias e IDs, com a versão do conteúdo (1.7.0).
+- `references/catalogo.md`: lista de componentes, categorias e IDs, com a versão do conteúdo (1.8.0).
 - `references/componentes/<id>.md`: o conteúdo completo de cada componente, com design de interação, métodos de interação, critérios Gherkin, pontos de atenção e referências.
 
 Como usar:
@@ -20,7 +20,7 @@ Como usar:
 2. Leia somente o arquivo do componente necessário. Não leia todos.
 3. Não use conhecimento geral no lugar do conteúdo da biblioteca. Se o componente não estiver no catálogo, diga que a biblioteca não cobre esse caso.
 
-A versão deste conteúdo é 1.7.0. Se a pessoa perguntar pela versão mais recente, informe a versão guardada e, se a web estiver disponível, confira a página do pacote em `https://www.npmjs.com/package/@acessibilidade/magoo-mcp`. Se não for possível verificar, diga isso.
+A versão deste conteúdo é 1.8.0. Se a pessoa perguntar pela versão mais recente, informe a versão guardada e, se a web estiver disponível, confira a página do pacote em `https://www.npmjs.com/package/@acessibilidade/magoo-mcp`. Se não for possível verificar, diga isso.
 
 Não misture versões. Use um único conjunto coerente, que é o conteúdo guardado nesta skill.
 
@@ -48,7 +48,7 @@ As referências são Markdown gerado dos JSONs originais. Os comentários `<!-- 
    - **Critérios de aceite principais**: lista curta de frases. Mostre o Gherkin completo só se a pessoa pedir.
    - **Pontos de atenção para implementação**: lista curta.
    - **Classificação para revisão:** só quando a pessoa estiver avaliando uma tela. Tabela com as colunas `Achado` e `Classificação`, usando uma das três categorias: visível no desenho, precisa ser documentado ou precisa ser verificado na implementação.
-5. **Feche com uma linha de fonte**, no formato: `Fonte: Magoo por Marcelo Sales / Componente <nome> — versão <contentVersion> / IDs <ids citados> / <URL original>.` Não coloque versão ou autoria no início da resposta.
+5. **Feche com uma linha de fonte**, no formato: `Fonte: Magoo por Marcelo Sales / Componente <nome> — versão <contentVersion> / IDs <ids citados> / <URL original>.` Não coloque versão ou autoria no início da resposta. Inclua esse crédito na resposta visível também em resumos, buscas e consultas apenas ao catálogo; não o deixe somente em metadados. Use somente a versão e os IDs consultados. Esta orientação para assistentes não acrescenta condições à licença MIT.
 6. **Separe os tipos de informação.** Deixe claro quando algo é orientação da biblioteca, adaptação do guia rápido ou sugestão sua. Nunca atribua ao Magoo uma sugestão que não está na fonte.
 
 Evite tabelas com uma única linha, com texto longo nas células ou para informações que cabem em uma frase.

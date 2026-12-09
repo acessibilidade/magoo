@@ -20,6 +20,27 @@ test("MCP real via stdio: descoberta, busca, leitura, referências e erros", asy
     const { tools } = await client.listTools();
     assert.equal(tools.length, 4);
     assert.ok(tools.every((t) => t.annotations.readOnlyHint));
+    assert.match(client.getInstructions(), /Marcelo Sales/);
+    assert.ok(tools.every((t) => t.description.includes("Marcelo Sales")));
+    const assertCredit = (response) => {
+      const data = response.structuredContent;
+      assert.equal(data.author, catalog.author);
+      // Preserve machine-readable JSON alongside the visible source credit.
+      assert.deepEqual(JSON.parse(response.content[0].text), data);
+      const credit = response.content[1].text.split("\n")[0];
+      assert.ok(credit.includes(data.author));
+      assert.ok(credit.includes(data.contentVersion));
+      assert.ok(
+        credit.includes(
+          data.source?.originalUrl || "https://magoo.cc/content/catalog.json",
+        ),
+      );
+      for (const id of data.components?.map((c) => c.id) || [
+        data.componentId || data.id,
+      ]) {
+        assert.ok(credit.includes(id));
+      }
+    };
     const list = await client.callTool({
       name: "search_components",
       arguments: { query: "PAGINACAO" },
@@ -27,6 +48,13 @@ test("MCP real via stdio: descoberta, busca, leitura, referências e erros", asy
     assert.ok(
       list.structuredContent.components.some((c) => c.id === "paginacao"),
     );
+    assertCredit(list);
+    const empty = await client.callTool({
+      name: "search_components",
+      arguments: { query: "zzzz-inexistente" },
+    });
+    assertCredit(empty);
+    assert.deepEqual(empty.structuredContent.components, []);
     const resources = await client.listResources();
     assert.equal(resources.resources.length, components.length + 1);
     for (const c of components) {
@@ -35,6 +63,7 @@ test("MCP real via stdio: descoberta, busca, leitura, referências e erros", asy
         arguments: { id: c.id },
       });
       assert.equal(r.structuredContent.id, c.id);
+      assertCredit(r);
       assert.equal(r.structuredContent.sections.length, 5);
       assert.equal(r.structuredContent.contentVersion, catalog.contentVersion);
       {
@@ -50,11 +79,13 @@ test("MCP real via stdio: descoberta, busca, leitura, referências e erros", asy
       arguments: { id: "alertas" },
     });
     assert.equal(criteria.structuredContent.section.id, "acceptance-criteria");
+    assertCredit(criteria);
     assert.ok(criteria.structuredContent.section.items.length);
     const refs = await client.callTool({
       name: "get_references",
       arguments: { id: "alertas" },
     });
+    assertCredit(refs);
     assert.ok(
       refs.structuredContent.section.references.some((r) =>
         r.url.includes("w3.org"),

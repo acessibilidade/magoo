@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "upload-arquivos",
   "name": "Upload de arquivos",
   "category": "formularios",
@@ -1950,22 +1950,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "upload-arquivos.reference-link.1",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "upload-arquivos.reference-link.1",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -2012,22 +2012,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "upload-arquivos.reference-link.2",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "upload-arquivos.reference-link.2",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }

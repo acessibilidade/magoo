@@ -1,5 +1,9 @@
 # Registro de alterações (changelog)
 
+## 1.8.0
+
+- Adiciona Textarea, Chips e tags, Estados vazios e Badge e indicador de status, com guias de interação, cenários e referências.
+
 ## 1.7.0
 
 - Adiciona a skill Magoo Interação com referências dos 37 componentes para consulta em assistentes sem servidor MCP.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "tabbar",
   "name": "Tabbar",
   "category": "estrutura",
@@ -2821,22 +2821,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "tabbar.block.143",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "tabbar.block.144",
                       "tag": "span",
                       "attributes": {
@@ -2848,6 +2832,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "tabbar.block.143",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2883,22 +2883,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "tabbar.block.147",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "tabbar.block.148",
                       "tag": "span",
                       "attributes": {
@@ -2910,6 +2894,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "tabbar.block.147",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2977,22 +2977,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "tabbar.block.153",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "tabbar.block.154",
                       "tag": "span",
                       "attributes": {
@@ -3004,6 +2988,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "tabbar.block.153",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3039,22 +3039,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "tabbar.block.157",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "tabbar.block.158",
                       "tag": "span",
                       "attributes": {
@@ -3066,6 +3050,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "tabbar.block.157",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },

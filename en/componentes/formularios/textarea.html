@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en-US" data-route-redirect="/en/components/forms/textarea.html">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Textarea | Magoo</title>
+    <meta name="description" content="Supports writing and editing multiple lines of text with clear instructions, limits, and error recovery." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Magoo" />
+    <meta property="og:title" content="Textarea | Magoo" />
+    <meta property="og:description" content="Supports writing and editing multiple lines of text with clear instructions, limits, and error recovery." />
+
+    <meta name="twitter:title" content="Textarea | Magoo" />
+    <meta name="twitter:description" content="Supports writing and editing multiple lines of text with clear instructions, limits, and error recovery." />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <script src="/js/locales/en.js" defer=""></script>
+    <script src="/js/main.js" defer=""></script>
+    <script src="/js/analytics.js" defer=""></script>
+    <script src="/js/translate.js" defer=""></script>
+    <meta property="og:url" content="https://magoo.cc/en/components/forms/textarea.html" />
+    <meta property="og:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:secure_url" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Magoo — Your pre-design system library" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta name="twitter:image:alt" content="Magoo — Your pre-design system library" />
+    <meta name="author" content="Marcelo Sales" />
+    <link rel="canonical" href="https://magoo.cc/en/components/forms/textarea.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://magoo.cc/pt-br/componentes/formularios/textarea.html" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <link rel="alternate" hreflang="en-US" href="https://magoo.cc/en/components/forms/textarea.html" />
+    <link rel="alternate" hreflang="x-default" href="https://magoo.cc/pt-br/componentes/formularios/textarea.html" />
+    <script src="/js/languages.js" defer=""></script>
+    <meta name="robots" content="noindex, follow" />
+    <script src="/js/route-redirect.js" defer=""></script>
+  </head>
+  <body class="component-page" lang="en-US">
+    <a class="skip-link" href="#conteudo">
+      Skip to content
+      <span class="sr-only">on this page</span>
+    </a>
+    <header lang="en-US">
+      <div class="header-actions wrap utility-bar">
+        <nav>
+          <ul class="main-menu" aria-label="Main menu" role="list">
+            <li>
+              <a href="https://github.com/acessibilidade/magoo" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <span class="sr-only">(external link, opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/@acessibilidade/magoo-mcp" target="_blank" rel="noopener noreferrer">
+                npm
+                <span class="sr-only">(external link, opens in a new tab)</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="language-controls">
+          <div class="language-selector notranslate" translate="no">
+            <span id="language-label" class="language-label">Select your language</span>
+            <ul class="language-options" aria-labelledby="language-label" role="list">
+              <li>
+                <form action="/pt-br/componentes/formularios/textarea.html" method="get">
+                  <button class="language-option" type="submit" data-url="/pt-br/componentes/formularios/textarea.html" aria-pressed="false" lang="pt-BR" data-language="pt-br"><span class="language-option-label">Português (BR)</span></button>
+                </form>
+              </li>
+              <li>
+                <form action="/en/components/forms/textarea.html" method="get">
+                  <button class="language-option" type="submit" data-url="/en/components/forms/textarea.html" aria-pressed="true" lang="en-US" data-language="en"><span class="material-icons" aria-hidden="true">check</span><span class="language-option-label">English (US)</span></button>
+                </form>
+              </li>
+            </ul>
+          </div>
+          <div class="translation-control" data-page-language="en" data-other-label="Select other languages">
+            <span id="translation-label" class="sr-only">Select other languages</span>
+            <div id="google_translate_element"></div>
+            <p id="translation-note" class="sr-only">Automatic translation</p>
+            <p class="translation-status" role="status">Loading translator…</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar wrap">
+        <a class="brand" href="/en" aria-label="Magoo — home"><img src="/img/logo-magoo.svg" alt="Magoo" width="142" height="55" /></a>
+        <span class="brand-note">make your components work correctly</span>
+        <a class="library-link back-link" href="/en">
+          <span class="material-icons notranslate" aria-hidden="true" translate="no">arrow_back</span>
+          Back to homepage
+        </a>
+      </div>
+      <div class="component-heading wrap">
+        <nav class="page-breadcrumb" aria-label="Breadcrumb navigation">
+          <ol>
+            <li><a href="/en">General index</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span><a href="/en/categories/forms.html">Forms</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span><span aria-current="page">Textarea</span></li>
+          </ol>
+        </nav>
+        <h1>Textarea</h1>
+        <p>Supports writing and editing multiple lines of text with clear instructions, limits, and error recovery.</p>
+        <p class="reference-shortcut">
+          For working examples and design patterns for this component,
+          <a href="#aba-ref-conteudo">
+            see the references tab
+            <span class="sr-only">(opens the references on this page)</span> </a
+          >.
+        </p>
+      </div>
+    </header>
+    <div class="documentation wrap">
+      <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="component-menu" hidden="">
+          <span class="material-icons notranslate" aria-hidden="true" translate="no">menu</span>
+          Component index
+        </button>
+        <div class="menu-panel" id="component-menu">
+          <button class="menu-close" type="button" hidden="">
+            <span class="material-icons notranslate" aria-hidden="true" translate="no">close</span>
+            Close index
+          </button>
+          <h2 class="menu-title">Component index</h2>
+          <nav aria-label="Components">
+            <h3>Structure</h3>
+            <ul>
+              <li><a href="/en/components/structure/layout-content-order.html">Layout and content order</a></li>
+              <li><a href="/en/components/structure/page-regions.html">Page regions</a></li>
+              <li>
+                <a href="/en/components/structure/headings.html">Headings</a>
+              </li>
+              <li><a href="/en/components/structure/tables.html">Tables</a></li>
+              <li><a href="/en/components/structure/lists.html">Lists</a></li>
+              <li><a href="/en/components/structure/tabbar.html">Tabbar</a></li>
+              <li><a href="/en/components/structure/cards.html">Cards</a></li>
+              <li><a href="/en/components/structure/chips-tags.html">Chips and tags</a></li>
+            </ul>
+            <h3>Messages</h3>
+            <ul>
+              <li><a href="/en/components/messages/alerts.html">Alerts</a></li>
+              <li><a href="/en/components/messages/dialogs.html">Dialogs</a></li>
+              <li><a href="/en/components/messages/form-validation.html">Form validation</a></li>
+              <li><a href="/en/components/messages/toasts.html">Toasts</a></li>
+              <li><a href="/en/components/messages/loading-progress.html">Loading and progress</a></li>
+              <li><a href="/en/components/messages/empty-states.html">Empty states</a></li>
+              <li><a href="/en/components/messages/badge-status.html">Badge and status indicator</a></li>
+            </ul>
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="/en/components/navigation/breadcrumb.html">Breadcrumb</a></li>
+              <li><a href="/en/components/navigation/menu.html">Menu</a></li>
+              <li><a href="/en/components/navigation/links.html">Links</a></li>
+              <li><a href="/en/components/navigation/pagination.html">Pagination</a></li>
+              <li><a href="/en/components/navigation/carousel.html">Carousel</a></li>
+              <li><a href="/en/components/navigation/drag-drop.html">Drag'n'Drop</a></li>
+              <li><a href="/en/components/navigation/step-indicator.html">Step indicator</a></li>
+            </ul>
+            <h3>Hidden elements</h3>
+            <ul>
+              <li>
+                <a href="/en/components/hidden-elements/accordion.html">Accordion</a>
+              </li>
+              <li>
+                <a href="/en/components/hidden-elements/details-more-information.html">Details and more information</a>
+              </li>
+              <li><a href="/en/components/hidden-elements/tabs.html">Tabs</a></li>
+              <li>
+                <a href="/en/components/hidden-elements/tooltip-popover.html">Tooltip and Popover</a>
+              </li>
+              <li><a href="/en/components/hidden-elements/modal.html">Modal</a></li>
+            </ul>
+            <h3>Forms</h3>
+            <ul>
+              <li><a href="/en/components/forms/button.html">Button</a></li>
+              <li><a href="/en/components/forms/checkbox.html">Checkbox</a></li>
+              <li>
+                <a href="/en/components/forms/radio-button.html">Radio Button</a>
+              </li>
+              <li><a href="/en/components/forms/input-text.html">Input "text"</a></li>
+              <li><a href="/en/components/forms/input-email.html">Input "email"</a></li>
+              <li><a href="/en/components/forms/input-search.html">Input "search"</a></li>
+              <li><a href="/en/components/forms/input-password.html">Input "password"</a></li>
+              <li><a href="/en/components/forms/select.html">Select (Combo)</a></li>
+              <li><a href="/en/components/forms/slider.html">Slider</a></li>
+              <li>
+                <a href="/en/components/forms/switch.html">Switch</a>
+              </li>
+              <li><a href="/en/components/forms/file-upload.html">File upload</a></li>
+              <li><a href="/en/components/forms/autocomplete.html">Autocomplete</a></li>
+              <li><a href="/en/components/forms/dates-ranges.html">Dates and date ranges</a></li>
+              <li><a href="/en/components/forms/textarea.html" aria-current="page">Textarea</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main id="conteudo" class="component-content" lang="en-US">
+        <div class="content-intro">
+          <span class="eyebrow">COMPONENT GUIDE</span>
+          <p>Explore behaviors before defining the interface.</p>
+        </div>
+        <ul class="nav nav-tabs dir-mobile mt-4" id="instrucoes" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="aba-interacao" data-bs-toggle="tab" data-bs-target="#aba-interacao-conteudo" type="button" role="tab" aria-controls="aba-interacao-conteudo" aria-selected="true">Interaction design</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-metodo" data-bs-toggle="tab" data-bs-target="#aba-metodo-conteudo" type="button" role="tab" aria-controls="aba-metodo-conteudo" aria-selected="false">Interaction methods</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-gherkin" data-bs-toggle="tab" data-bs-target="#aba-gherkin-conteudo" type="button" role="tab" aria-controls="aba-gherkin-conteudo" aria-selected="false">Gherkin</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-atencao" data-bs-toggle="tab" data-bs-target="#aba-atencao-conteudo" type="button" role="tab" aria-controls="aba-atencao-conteudo" aria-selected="false">Points to consider</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-ref" data-bs-toggle="tab" data-bs-target="#aba-ref-conteudo" type="button" role="tab" aria-controls="aba-ref-conteudo" aria-selected="false">References</button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="instrucoes-conteudo">
+          <div class="tab-pane fade show active" id="aba-interacao-conteudo" role="tabpanel" aria-labelledby="aba-interacao" tabindex="0">
+            <div class="designer-guide" role="region" aria-labelledby="textarea-designer-guide-title">
+              <h3 id="textarea-designer-guide-title">Quick guide for designers</h3>
+              <h4>When to use</h4>
+              <p>Use for comments, descriptions, and long answers. For a short answer without line breaks, prefer a single-line field.</p>
+              <h4>What to design</h4>
+              <p>Show a persistent label, instructions, editing area, focus, error, and a counter when there is a limit. Include long content and small screens.</p>
+              <h4>How it behaves</h4>
+              <p>People write, review, and insert line breaks with <code data-interaction-label="true">Enter</code>. <code data-interaction-label="true">Tab</code> leaves the field; submission requires an explicit action.</p>
+              <h4>What to document in Figma</h4>
+              <p>Define initial size, growth, limits, counting rules, validation timing, and draft preservation.</p>
+              <h4>How to review</h4>
+              <p>In the design, review states and readability of long content. In implementation, test editing, zoom, accessible name, messages, and text preservation after failure.</p>
+              <p>Editorial adaptation of the guidance on this page. The design records decisions; behavior verification depends on implementation.</p>
+            </div>
+            <h3 class="destaque mt-4">Label and instructions</h3>
+            <ol class="lista-detalhe link-padrao">
+              <li>Explain the expected content before editing. Do not use the placeholder as the only label or instruction.</li>
+              <li>Distinguish empty, filled, focused, error, read-only, and unavailable states. A read-only field allows text review; explain unavailability when the reason is unclear.</li>
+            </ol>
+            <h3 class="destaque mt-4">Space and limits</h3>
+            <ol class="lista-detalhe link-padrao">
+              <li>Allow enough height for the expected answer. Keep all text available through resizing, growth, or scrolling; do not hide content in a fixed height without an alternative.</li>
+              <li>If there is a limit, explain it in advance and state whether excess input is prevented or flagged. Do not silently discard pasted text or erase content after failure.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-metodo-conteudo" role="tabpanel" aria-labelledby="aba-metodo" tabindex="0">
+            <h2 class="titulo-mobile">Interaction methods</h2>
+            <h3>Mouse and touch</h3>
+            <p>Click or tap the field to position the cursor and type. Select text to review or replace it; use the submit button to finish. While scrolling the text, keep instructions and submission available.</p>
+            <h3>Keyboard</h3>
+            <p><code data-interaction-label="true">Tab</code> enters the field and moves to the next control; <code data-interaction-label="true">Shift + Tab</code> returns to the previous one. Type and use native editing commands. <code data-interaction-label="true">Enter</code> creates a new line without submitting the form.</p>
+            <h3>Screen reader on desktop</h3>
+            <p>Locate the field using form navigation or <code data-interaction-label="true">Tab</code>; hear its label and associated instructions. Enter editing mode when needed, type, and review using the reader's editing functions. Leave with <code data-interaction-label="true">Tab</code> to continue.</p>
+            <h3>Screen reader on mobile devices</h3>
+            <p>Locate the field through exploration or <code data-interaction-label="true">swiping</code> and activate it with <code data-interaction-label="true">double-tap</code>, according to the reader settings. Edit with the on-screen keyboard; use system commands to dismiss it and continue to the submit action.</p>
+          </div>
+          <div class="tab-pane fade" id="aba-gherkin-conteudo" role="tabpanel" aria-labelledby="aba-gherkin" tabindex="0">
+            <h2 class="titulo-mobile">Gherkin</h2>
+            <p class="mt-3">BDD scenarios describe context, action, and observable outcomes to guide implementation review.</p>
+            <h3>Scenario: write and review a multiline answer</h3>
+            <h4 class="mt-4">Keyboard navigation</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN the field is available and labeled.</li>
+              <li>WHEN I enter with <code data-interaction-label="true">Tab</code>, type, press <code data-interaction-label="true">Enter</code>, and continue typing.</li>
+              <li>THEN I SEE both lines preserved and the form has not been submitted.</li>
+              <li>WHEN I press <code data-interaction-label="true">Tab</code>, I SEE focus on the next control.</li>
+            </ol>
+            <h4 class="mt-4">Screen reader on desktop</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN I use a desktop screen reader.</li>
+              <li>WHEN I locate the field and edit an answer.</li>
+              <li>THEN I HEAR its label, recognize multiline editing, and can review the text and associated instructions.</li>
+            </ol>
+            <h4 class="mt-4">Screen reader on mobile devices</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN I use a mobile screen reader.</li>
+              <li>WHEN I locate the field and activate it with <code data-interaction-label="true">double-tap</code>.</li>
+              <li>THEN I perceive the editing keyboard is available and can write, review, and continue to submission without losing the text.</li>
+            </ol>
+            <h4 class="mt-4">Submission failure</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN I wrote a valid answer.</li>
+              <li>WHEN submission fails due to connectivity.</li>
+              <li>THEN I SEE the preserved text and a retry option; with a screen reader, I HEAR the failure message without having to search for it.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-atencao-conteudo" role="tabpanel" aria-labelledby="aba-atencao" tabindex="0">
+            <h2 class="titulo-mobile">Points to consider</h2>
+            <ol class="lista-detalhe link-padrao">
+              <li>Prefer the native <code>textarea</code>element with an associated <code>label</code>. Associate instructions and errors using <code>aria-describedby</code>; mark detected errors with <code>aria-invalid</code>.</li>
+              <li>Align the displayed count with server validation, including emoji and line breaks. Explain limits without announcing every typed character; communicate relevant warnings without repeatedly interrupting editing.</li>
+              <li>Preserve native editing, paste, and keyboard exit. Validate text persistence after failures, magnification, and content access with keyboards and assistive technology.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-ref-conteudo" role="tabpanel" aria-labelledby="aba-ref" tabindex="0">
+            <h2 class="titulo-mobile">References</h2>
+            <p class="mt-3">
+              Additional references for components of type
+              <span class="destaque">Textarea</span>.
+            </p>
+            <p><strong>Important:</strong><br />Most references are on the course platform alongside the lessons cited in this material.</p>
+            <p><strong>Disclaimer:</strong><br />The links listed here are a curated collection of references where you can find implemented components, rather than recommendations. There is no unified implementation format and no guarantee that these links follow every design pattern. Direct questions to the teams responsible for the linked materials. Before copying a model, remember that all materials are constantly updated and that patterns, particularly proprietary ones, may change.</p>
+            <p>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/textarea" target="_blank" rel="noopener noreferrer">MDN — Textarea<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+            </p>
+            <p>
+              <a href="https://design-system.service.gov.uk/components/textarea/" target="_blank" rel="noopener noreferrer">GOV.UK — Textarea<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
+    <p class="source-note page-source-note wrap">
+      Original content by Marcelo Sales, initially used in the
+      <a href="https://www.accessboost.com.br" target="_blank" rel="noopener noreferrer">
+        AccessBoost course
+        <span class="sr-only">(external link - opens in a new window)</span>
+      </a>
+      <span class="material-icons notranslate" aria-hidden="true" translate="no">open_in_new</span>. These interactions represent standard industry patterns, but may be customized in specific cases, provided there are sufficient instructions for people to understand the behavioral change.
+    </p>
+
+    <footer class="site-footer" lang="en-US">
+      <div class="wrap footer-main">
+        <div class="footer-about">
+          <p>
+            The
+            <strong>Magoo</strong>
+            is a library of interactive behaviors. The idea is to bring instructions together in one place to understand component interaction design before building a more robust system (or to update an existing one).
+          </p>
+          <p>Explore behaviors, interaction methods, and acceptance criteria to create more accessible and inclusive experiences.</p>
+          <p class="footer-license">
+            <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">
+              MIT license
+              <span class="sr-only">(external link, opens in a new tab)</span>
+            </a>
+            <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span>
+          </p>
+        </div>
+        <a class="initiative initiative-logo-only" href="https://www.tudoeacessibilidade.com.br/" target="_blank" rel="noopener noreferrer">
+          <img src="/img/tudo-acessibilidade-logo.svg" width="185" height="67" alt="Tudo é Acessibilidade" />
+          <span class="sr-only">(opens in a new tab)</span>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

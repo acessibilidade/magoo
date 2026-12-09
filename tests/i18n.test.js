@@ -70,17 +70,12 @@ test("Referências distinguem links externos de navegação interna nos dois idi
           assert.equal(labels, "", href);
         } else {
           assert.equal(link.attr("target"), "_blank", href);
-          assert.equal(link.find(".material-icons").length, 1, href);
-          assert.equal(
-            link.find(".material-icons").attr("aria-hidden"),
-            "true",
-            href,
-          );
-          assert.equal(
-            link.find(".material-icons").text(),
-            "open_in_new",
-            href,
-          );
+          assert.equal(link.find(".material-icons").length, 0, href);
+          const icon = link.next(".material-icons");
+          assert.equal(icon.length, 1, href);
+          assert.equal(icon.attr("tabindex"), undefined, href);
+          assert.equal(icon.attr("aria-hidden"), "true", href);
+          assert.equal(icon.text(), "open_in_new", href);
           assert.match(
             labels,
             locale.id === "en"

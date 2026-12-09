@@ -7,7 +7,7 @@
       "displayName": "Magoo MCP",
       "type": "application/agent-card+json",
       "description": "Consulta local, somente de leitura, da biblioteca educacional de comportamentos de interação Magoo.",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "capabilities": [
         "search_components",
         "get_component",
@@ -28,7 +28,7 @@
       ],
       "data": {
         "name": "magoo",
-        "version": "1.7.0",
+        "version": "1.8.0",
         "protocol": "mcp",
         "transport": "stdio",
         "installation": {
@@ -37,7 +37,7 @@
           "command": "npx",
           "args": [
             "-y",
-            "@acessibilidade/magoo-mcp@1.7.0"
+            "@acessibilidade/magoo-mcp@1.8.0"
           ]
         },
         "tools": [
@@ -50,15 +50,15 @@
           "magoo://catalog",
           "magoo://components/{id}"
         ],
-        "instructions": "Material educacional, não certificação de acessibilidade. Cite Marcelo Sales, a versão consultada, os IDs e as referências. Diferencie conteúdo original de adaptações. A consulta não executa testes nem comprova conformidade de uma implementação.",
+        "instructions": "Material educacional, não certificação de acessibilidade. A consulta não executa testes nem comprova conformidade de uma implementação. Ao usar conteúdo do Magoo, inclua na resposta visível à pessoa uma linha de fonte com Magoo, de Marcelo Sales, link da fonte, versão consultada e IDs utilizados, mesmo em resumos e resultados de busca. Não deixe a autoria apenas em metadados nem cite somente o nome da ferramenta. Preserve as referências externas e diferencie o conteúdo original de adaptações e sugestões próprias. Esta é uma orientação de atribuição para assistentes, não uma condição adicional à licença MIT.\n\nWhen using Magoo content, include a source line in the user-visible answer naming Magoo, by Marcelo Sales, with the source link, consulted version and IDs used, including summaries and search results. Do not leave authorship only in metadata or cite only the tool name. Preserve external references and distinguish original content from adaptations and your own suggestions. This is attribution guidance for assistants, not an additional condition of the MIT license.",
         "documentation": "https://github.com/acessibilidade/magoo/blob/master/README.md"
       },
       "metadata": {
         "author": "Marcelo Sales",
-        "contentVersion": "1.7.0",
+        "contentVersion": "1.8.0",
         "language": "pt-BR",
         "license": "MIT",
-        "componentCount": 37
+        "componentCount": 41
       }
     }
   ]

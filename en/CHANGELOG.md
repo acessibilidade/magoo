@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.0
+
+- Adds Textarea, Chips and tags, Empty states, and Badge and status indicator, with interaction guides, scenarios, and references.
+
 ## 1.7.0
 
 - Adds the Magoo Interaction skill with references for all 37 components, for assistants without an MCP server.

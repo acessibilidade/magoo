@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en-US" data-route-redirect="/en/components/messages/badge-status.html">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Badge and status indicator | Magoo</title>
+    <meta name="description" content="Communicate counts and states associated with an item, with text meaning and understandable updates." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Magoo" />
+    <meta property="og:title" content="Badge and status indicator | Magoo" />
+    <meta property="og:description" content="Communicate counts and states associated with an item, with text meaning and understandable updates." />
+
+    <meta name="twitter:title" content="Badge and status indicator | Magoo" />
+    <meta name="twitter:description" content="Communicate counts and states associated with an item, with text meaning and understandable updates." />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <script src="/js/locales/en.js" defer=""></script>
+    <script src="/js/main.js" defer=""></script>
+    <script src="/js/analytics.js" defer=""></script>
+    <script src="/js/translate.js" defer=""></script>
+    <meta property="og:url" content="https://magoo.cc/en/components/messages/badge-status.html" />
+    <meta property="og:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:secure_url" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Magoo — Your pre-design system library" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta name="twitter:image:alt" content="Magoo — Your pre-design system library" />
+    <meta name="author" content="Marcelo Sales" />
+    <link rel="canonical" href="https://magoo.cc/en/components/messages/badge-status.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://magoo.cc/pt-br/componentes/mensagens/badge-status.html" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <link rel="alternate" hreflang="en-US" href="https://magoo.cc/en/components/messages/badge-status.html" />
+    <link rel="alternate" hreflang="x-default" href="https://magoo.cc/pt-br/componentes/mensagens/badge-status.html" />
+    <script src="/js/languages.js" defer=""></script>
+    <meta name="robots" content="noindex, follow" />
+    <script src="/js/route-redirect.js" defer=""></script>
+  </head>
+  <body class="component-page" lang="en-US">
+    <a class="skip-link" href="#conteudo">
+      Skip to content
+      <span class="sr-only">on this page</span>
+    </a>
+    <header lang="en-US">
+      <div class="header-actions wrap utility-bar">
+        <nav>
+          <ul class="main-menu" aria-label="Main menu" role="list">
+            <li>
+              <a href="https://github.com/acessibilidade/magoo" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <span class="sr-only">(external link, opens in a new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/@acessibilidade/magoo-mcp" target="_blank" rel="noopener noreferrer">
+                npm
+                <span class="sr-only">(external link, opens in a new tab)</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="language-controls">
+          <div class="language-selector notranslate" translate="no">
+            <span id="language-label" class="language-label">Select your language</span>
+            <ul class="language-options" aria-labelledby="language-label" role="list">
+              <li>
+                <form action="/pt-br/componentes/mensagens/badge-status.html" method="get">
+                  <button class="language-option" type="submit" data-url="/pt-br/componentes/mensagens/badge-status.html" aria-pressed="false" lang="pt-BR" data-language="pt-br"><span class="language-option-label">Português (BR)</span></button>
+                </form>
+              </li>
+              <li>
+                <form action="/en/components/messages/badge-status.html" method="get">
+                  <button class="language-option" type="submit" data-url="/en/components/messages/badge-status.html" aria-pressed="true" lang="en-US" data-language="en"><span class="material-icons" aria-hidden="true">check</span><span class="language-option-label">English (US)</span></button>
+                </form>
+              </li>
+            </ul>
+          </div>
+          <div class="translation-control" data-page-language="en" data-other-label="Select other languages">
+            <span id="translation-label" class="sr-only">Select other languages</span>
+            <div id="google_translate_element"></div>
+            <p id="translation-note" class="sr-only">Automatic translation</p>
+            <p class="translation-status" role="status">Loading translator…</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar wrap">
+        <a class="brand" href="/en" aria-label="Magoo — home"><img src="/img/logo-magoo.svg" alt="Magoo" width="142" height="55" /></a>
+        <span class="brand-note">make your components work correctly</span>
+        <a class="library-link back-link" href="/en">
+          <span class="material-icons notranslate" aria-hidden="true" translate="no">arrow_back</span>
+          Back to homepage
+        </a>
+      </div>
+      <div class="component-heading wrap">
+        <nav class="page-breadcrumb" aria-label="Breadcrumb navigation">
+          <ol>
+            <li><a href="/en">General index</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span><a href="/en/categories/messages.html">Messages</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span><span aria-current="page">Badge and status indicator</span></li>
+          </ol>
+        </nav>
+        <h1>Badge and status indicator</h1>
+        <p>Communicate counts and states associated with an item, with text meaning and understandable updates.</p>
+        <p class="reference-shortcut">
+          For working examples and design patterns for this component,
+          <a href="#aba-ref-conteudo">
+            see the references tab
+            <span class="sr-only">(opens the references on this page)</span> </a
+          >.
+        </p>
+      </div>
+    </header>
+    <div class="documentation wrap">
+      <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="component-menu" hidden="">
+          <span class="material-icons notranslate" aria-hidden="true" translate="no">menu</span>
+          Component index
+        </button>
+        <div class="menu-panel" id="component-menu">
+          <button class="menu-close" type="button" hidden="">
+            <span class="material-icons notranslate" aria-hidden="true" translate="no">close</span>
+            Close index
+          </button>
+          <h2 class="menu-title">Component index</h2>
+          <nav aria-label="Components">
+            <h3>Structure</h3>
+            <ul>
+              <li><a href="/en/components/structure/layout-content-order.html">Layout and content order</a></li>
+              <li><a href="/en/components/structure/page-regions.html">Page regions</a></li>
+              <li>
+                <a href="/en/components/structure/headings.html">Headings</a>
+              </li>
+              <li><a href="/en/components/structure/tables.html">Tables</a></li>
+              <li><a href="/en/components/structure/lists.html">Lists</a></li>
+              <li><a href="/en/components/structure/tabbar.html">Tabbar</a></li>
+              <li><a href="/en/components/structure/cards.html">Cards</a></li>
+              <li><a href="/en/components/structure/chips-tags.html">Chips and tags</a></li>
+            </ul>
+            <h3>Messages</h3>
+            <ul>
+              <li><a href="/en/components/messages/alerts.html">Alerts</a></li>
+              <li><a href="/en/components/messages/dialogs.html">Dialogs</a></li>
+              <li><a href="/en/components/messages/form-validation.html">Form validation</a></li>
+              <li><a href="/en/components/messages/toasts.html">Toasts</a></li>
+              <li><a href="/en/components/messages/loading-progress.html">Loading and progress</a></li>
+              <li><a href="/en/components/messages/empty-states.html">Empty states</a></li>
+              <li><a href="/en/components/messages/badge-status.html" aria-current="page">Badge and status indicator</a></li>
+            </ul>
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="/en/components/navigation/breadcrumb.html">Breadcrumb</a></li>
+              <li><a href="/en/components/navigation/menu.html">Menu</a></li>
+              <li><a href="/en/components/navigation/links.html">Links</a></li>
+              <li><a href="/en/components/navigation/pagination.html">Pagination</a></li>
+              <li><a href="/en/components/navigation/carousel.html">Carousel</a></li>
+              <li><a href="/en/components/navigation/drag-drop.html">Drag'n'Drop</a></li>
+              <li><a href="/en/components/navigation/step-indicator.html">Step indicator</a></li>
+            </ul>
+            <h3>Hidden elements</h3>
+            <ul>
+              <li>
+                <a href="/en/components/hidden-elements/accordion.html">Accordion</a>
+              </li>
+              <li>
+                <a href="/en/components/hidden-elements/details-more-information.html">Details and more information</a>
+              </li>
+              <li><a href="/en/components/hidden-elements/tabs.html">Tabs</a></li>
+              <li>
+                <a href="/en/components/hidden-elements/tooltip-popover.html">Tooltip and Popover</a>
+              </li>
+              <li><a href="/en/components/hidden-elements/modal.html">Modal</a></li>
+            </ul>
+            <h3>Forms</h3>
+            <ul>
+              <li><a href="/en/components/forms/button.html">Button</a></li>
+              <li><a href="/en/components/forms/checkbox.html">Checkbox</a></li>
+              <li>
+                <a href="/en/components/forms/radio-button.html">Radio Button</a>
+              </li>
+              <li><a href="/en/components/forms/input-text.html">Input "text"</a></li>
+              <li><a href="/en/components/forms/input-email.html">Input "email"</a></li>
+              <li><a href="/en/components/forms/input-search.html">Input "search"</a></li>
+              <li><a href="/en/components/forms/input-password.html">Input "password"</a></li>
+              <li><a href="/en/components/forms/select.html">Select (Combo)</a></li>
+              <li><a href="/en/components/forms/slider.html">Slider</a></li>
+              <li>
+                <a href="/en/components/forms/switch.html">Switch</a>
+              </li>
+              <li><a href="/en/components/forms/file-upload.html">File upload</a></li>
+              <li><a href="/en/components/forms/autocomplete.html">Autocomplete</a></li>
+              <li><a href="/en/components/forms/dates-ranges.html">Dates and date ranges</a></li>
+              <li><a href="/en/components/forms/textarea.html">Textarea</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main id="conteudo" class="component-content" lang="en-US">
+        <div class="content-intro">
+          <span class="eyebrow">COMPONENT GUIDE</span>
+          <p>Explore behaviors before defining the interface.</p>
+        </div>
+        <ul class="nav nav-tabs dir-mobile mt-4" id="instrucoes" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="aba-interacao" data-bs-toggle="tab" data-bs-target="#aba-interacao-conteudo" type="button" role="tab" aria-controls="aba-interacao-conteudo" aria-selected="true">Interaction design</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-metodo" data-bs-toggle="tab" data-bs-target="#aba-metodo-conteudo" type="button" role="tab" aria-controls="aba-metodo-conteudo" aria-selected="false">Interaction methods</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-gherkin" data-bs-toggle="tab" data-bs-target="#aba-gherkin-conteudo" type="button" role="tab" aria-controls="aba-gherkin-conteudo" aria-selected="false">Gherkin</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-atencao" data-bs-toggle="tab" data-bs-target="#aba-atencao-conteudo" type="button" role="tab" aria-controls="aba-atencao-conteudo" aria-selected="false">Points to consider</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-ref" data-bs-toggle="tab" data-bs-target="#aba-ref-conteudo" type="button" role="tab" aria-controls="aba-ref-conteudo" aria-selected="false">References</button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="instrucoes-conteudo">
+          <div class="tab-pane fade show active" id="aba-interacao-conteudo" role="tabpanel" aria-labelledby="aba-interacao" tabindex="0">
+            <div class="designer-guide" role="region" aria-labelledby="badge-status-designer-guide-title">
+              <h3 id="badge-status-designer-guide-title">Quick guide for designers</h3>
+              <h4>When to use</h4>
+              <p>Use for counts, pending items, and short states associated with an item. For a message requiring explanation or a decision, consider Alerts or Dialogs.</p>
+              <h4>What to design</h4>
+              <p>Show status text, counts, zero, high values, and updates. Define the visual relationship with the item and distinctions that do not depend on color alone.</p>
+              <h4>How it behaves</h4>
+              <p>The indicator is read with the item. If associated with a link or button, the action belongs to that control; the count does not create a second action.</p>
+              <h4>What to document in Figma</h4>
+              <p>Define meaning, value source and updates, zero handling, abbreviations, and which changes need to be communicated during the task.</p>
+              <h4>How to review</h4>
+              <p>Review association and readability in the design. In implementation, test the control name, reading without duplication, relevant changes, and no focus on the static indicator.</p>
+              <p>Editorial adaptation of the guidance on this page. The design records decisions; behavior verification depends on implementation.</p>
+            </div>
+            <h3 class="destaque mt-4">Meaning and association</h3>
+            <ol class="lista-detalhe link-padrao">
+              <li>Distinguish quantity from state: “3 unread messages” conveys a count; “Pending” conveys a condition. Avoid isolated numbers without context.</li>
+              <li>Do not rely only on green, yellow, or red to communicate a state. Combine color with understandable text; symbols may complement the text.</li>
+              <li>Define whether zero is shown or the badge disappears. If displaying “99+”, provide the meaning “more than 99”; provide an exact count only when the system knows it.</li>
+            </ol>
+            <h3 class="destaque mt-4">Updates and actions</h3>
+            <ol class="lista-detalhe link-padrao">
+              <li>Keep the indicator close to the item it describes. The main label should remain recognizable when the count or state changes.</li>
+              <li>Distinguish persistent state from a temporary notification. Prioritize communicating task-relevant changes and avoid continuous interruptions from real-time counters.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-metodo-conteudo" role="tabpanel" aria-labelledby="aba-metodo" tabindex="0">
+            <h2 class="titulo-mobile">Interaction methods</h2>
+            <h3>Mouse and touch</h3>
+            <p>Read the count or state with its item. If there is an associated link or button, click or tap that control to open content or perform the action. An isolated indicator does not require activation.</p>
+            <h3>Keyboard</h3>
+            <p>Use <code data-interaction-label="true">Tab</code> and <code data-interaction-label="true">Shift + Tab</code> to navigate associated controls without an extra stop on the badge. <code data-interaction-label="true">Enter</code> activates a link; <code data-interaction-label="true">Enter</code> or <code data-interaction-label="true">Space</code> activates a button. Informative indicators are read as content with no activation command.</p>
+            <h3>Screen reader on desktop</h3>
+            <p>Navigate the content to hear the state and corresponding item. On reaching a control with a count, hear its context before activating it. Follow relevant updates communicated during the task without leaving the current control.</p>
+            <h3>Screen reader on mobile devices</h3>
+            <p>Explore the item or <code data-interaction-label="true">swiping</code> to hear its label and indicator. When the item is a control, use <code data-interaction-label="true">double-tap</code> to activate it. An informative indicator does not need activation to convey its state.</p>
+          </div>
+          <div class="tab-pane fade" id="aba-gherkin-conteudo" role="tabpanel" aria-labelledby="aba-gherkin" tabindex="0">
+            <h2 class="titulo-mobile">Gherkin</h2>
+            <p class="mt-3">BDD scenarios describe context, action, and observable outcomes to guide implementation review.</p>
+            <h3>Scenario: understand an associated count and state</h3>
+            <h4 class="mt-4">Keyboard navigation</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN the Messages link has an unread count.</li>
+              <li>WHEN I reach the link with <code data-interaction-label="true">Tab</code> and press <code data-interaction-label="true">Enter</code>.</li>
+              <li>THEN I SEE navigation to messages without a separate focus stop on the count.</li>
+            </ol>
+            <h4 class="mt-4">Screen reader on desktop</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN there is a control with a count and an item with Pending status.</li>
+              <li>WHEN I navigate these elements with a screen reader.</li>
+              <li>THEN I HEAR the count with its context and the item state without depending on colors or hearing the same information twice.</li>
+            </ol>
+            <h4 class="mt-4">Screen reader on mobile devices</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN I explore a list of items with status indicators.</li>
+              <li>WHEN I reach an item with a mobile screen reader.</li>
+              <li>THEN I HEAR the name and corresponding state without needing to activate the indicator.</li>
+            </ol>
+            <h4 class="mt-4">Relevant update</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN I follow a task that updates its state on the same page.</li>
+              <li>WHEN the task completes.</li>
+              <li>THEN I SEE the new state and, with a screen reader, HEAR a completion message without focus movement or repeated announcements.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-atencao-conteudo" role="tabpanel" aria-labelledby="aba-atencao" tabindex="0">
+            <h2 class="titulo-mobile">Points to consider</h2>
+            <ol class="lista-detalhe link-padrao">
+              <li>Status text does not automatically require <code>role="status"</code>. Reserve dynamic message semantics for relevant changes that need to be presented without receiving focus.</li>
+              <li>Programmatically associate the count with its control or context. Avoid repeating the same information in the accessible name, description, and announcement region. Do not hide the only text communicating the state.</li>
+              <li>Do not add <code>tabindex</code> to informative badges. Verify text contrast, magnification, long values, and distinctions without color; limit announcements to avoid continuous repetition.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-ref-conteudo" role="tabpanel" aria-labelledby="aba-ref" tabindex="0">
+            <h2 class="titulo-mobile">References</h2>
+            <p class="mt-3">
+              Additional references for components of type
+              <span class="destaque">Badge and status indicator</span>.
+            </p>
+            <p><strong>Important:</strong><br />Most references are on the course platform alongside the lessons cited in this material.</p>
+            <p><strong>Disclaimer:</strong><br />The links listed here are a curated collection of references where you can find implemented components, rather than recommendations. There is no unified implementation format and no guarantee that these links follow every design pattern. Direct questions to the teams responsible for the linked materials. Before copying a model, remember that all materials are constantly updated and that patterns, particularly proprietary ones, may change.</p>
+            <p>
+              <a href="https://design-system.service.gov.uk/components/tag/" target="_blank" rel="noopener noreferrer">GOV.UK — Tag<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+            </p>
+            <p>
+              <a href="https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html" target="_blank" rel="noopener noreferrer">W3C — Status messages<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
+    <p class="source-note page-source-note wrap">
+      Original content by Marcelo Sales, initially used in the
+      <a href="https://www.accessboost.com.br" target="_blank" rel="noopener noreferrer">
+        AccessBoost course
+        <span class="sr-only">(external link - opens in a new window)</span>
+      </a>
+      <span class="material-icons notranslate" aria-hidden="true" translate="no">open_in_new</span>. These interactions represent standard industry patterns, but may be customized in specific cases, provided there are sufficient instructions for people to understand the behavioral change.
+    </p>
+
+    <footer class="site-footer" lang="en-US">
+      <div class="wrap footer-main">
+        <div class="footer-about">
+          <p>
+            The
+            <strong>Magoo</strong>
+            is a library of interactive behaviors. The idea is to bring instructions together in one place to understand component interaction design before building a more robust system (or to update an existing one).
+          </p>
+          <p>Explore behaviors, interaction methods, and acceptance criteria to create more accessible and inclusive experiences.</p>
+          <p class="footer-license">
+            <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">
+              MIT license
+              <span class="sr-only">(external link, opens in a new tab)</span>
+            </a>
+            <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span>
+          </p>
+        </div>
+        <a class="initiative initiative-logo-only" href="https://www.tudoeacessibilidade.com.br/" target="_blank" rel="noopener noreferrer">
+          <img src="/img/tudo-acessibilidade-logo.svg" width="185" height="67" alt="Tudo é Acessibilidade" />
+          <span class="sr-only">(opens in a new tab)</span>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

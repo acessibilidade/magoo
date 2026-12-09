@@ -44,3 +44,7 @@ RewriteRule ^componentes/estrutura/cards\.html$ /en/components/structure/cards.h
 RewriteRule ^componentes/navegacao/indicador-etapas\.html$ /en/components/navigation/step-indicator.html [R=301,L]
 RewriteRule ^componentes/estrutura/regioes-pagina\.html$ /en/components/structure/page-regions.html [R=301,L]
 RewriteRule ^componentes/estrutura/layout-ordem-conteudo\.html$ /en/components/structure/layout-content-order.html [R=301,L]
+RewriteRule ^componentes/formularios/textarea\.html$ /en/components/forms/textarea.html [R=301,L]
+RewriteRule ^componentes/estrutura/chips-tags\.html$ /en/components/structure/chips-tags.html [R=301,L]
+RewriteRule ^componentes/mensagens/estados-vazios\.html$ /en/components/messages/empty-states.html [R=301,L]
+RewriteRule ^componentes/mensagens/badge-status\.html$ /en/components/messages/badge-status.html [R=301,L]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "validacao-formularios",
   "name": "Validação de formulários",
   "category": "mensagens",
@@ -2611,22 +2611,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "validacao-formularios.block.130",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "validacao-formularios.block.131",
                       "tag": "span",
                       "attributes": {
@@ -2638,6 +2622,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "validacao-formularios.block.130",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2705,22 +2705,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "validacao-formularios.block.136",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "validacao-formularios.block.137",
                       "tag": "span",
                       "attributes": {
@@ -2732,6 +2716,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "validacao-formularios.block.136",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2767,22 +2767,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "validacao-formularios.block.140",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "validacao-formularios.block.141",
                       "tag": "span",
                       "attributes": {
@@ -2794,6 +2778,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "validacao-formularios.block.140",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2829,22 +2829,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "validacao-formularios.block.144",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "validacao-formularios.block.145",
                       "tag": "span",
                       "attributes": {
@@ -2856,6 +2840,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "validacao-formularios.block.144",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2891,22 +2891,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "validacao-formularios.block.148",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "validacao-formularios.block.149",
                       "tag": "span",
                       "attributes": {
@@ -2918,6 +2902,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "validacao-formularios.block.148",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },

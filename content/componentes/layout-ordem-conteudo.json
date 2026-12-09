@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "layout-ordem-conteudo",
   "name": "Layout e ordem do conteúdo",
   "category": "estrutura",
@@ -1749,22 +1749,6 @@
                 },
                 {
                   "type": "element",
-                  "id": "layout-ordem-conteudo.block.92",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
                   "id": "layout-ordem-conteudo.block.93",
                   "tag": "span",
                   "attributes": {
@@ -1776,6 +1760,22 @@
                       "value": " (link externo, abre em uma nova aba)"
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "layout-ordem-conteudo.block.92",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -1807,22 +1807,6 @@
                 },
                 {
                   "type": "element",
-                  "id": "layout-ordem-conteudo.block.96",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
                   "id": "layout-ordem-conteudo.block.97",
                   "tag": "span",
                   "attributes": {
@@ -1834,6 +1818,22 @@
                       "value": " (link externo, abre em uma nova aba)"
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "layout-ordem-conteudo.block.96",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -1865,22 +1865,6 @@
                 },
                 {
                   "type": "element",
-                  "id": "layout-ordem-conteudo.block.100",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
                   "id": "layout-ordem-conteudo.block.101",
                   "tag": "span",
                   "attributes": {
@@ -1892,6 +1876,22 @@
                       "value": " (link externo, abre em uma nova aba)"
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "layout-ordem-conteudo.block.100",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -1923,22 +1923,6 @@
                 },
                 {
                   "type": "element",
-                  "id": "layout-ordem-conteudo.block.104",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
                   "id": "layout-ordem-conteudo.block.105",
                   "tag": "span",
                   "attributes": {
@@ -1950,6 +1934,22 @@
                       "value": " (link externo, abre em uma nova aba)"
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "layout-ordem-conteudo.block.104",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }

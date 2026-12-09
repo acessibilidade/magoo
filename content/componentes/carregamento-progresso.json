@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "carregamento-progresso",
   "name": "Carregamento e progresso",
   "category": "mensagens",
@@ -1742,22 +1742,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "carregamento-progresso.reference-link.1",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "carregamento-progresso.reference-link.1",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -1804,22 +1804,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "carregamento-progresso.reference-link.2",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "carregamento-progresso.reference-link.2",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -1866,22 +1866,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "carregamento-progresso.reference-link.3",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "carregamento-progresso.reference-link.3",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }

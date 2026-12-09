@@ -5,13 +5,17 @@ import { load } from "cheerio";
 import { catalog, components, flatten, search } from "../js/lib/catalog.js";
 import { root } from "../js/lib/paths.js";
 import { localizedPath } from "../js/build/i18n.js";
-import { validateContent, validateGherkin } from "../js/build/validate.js";
+import {
+  validateContent,
+  validateGherkin,
+  validateReferenceLinks,
+} from "../js/build/validate.js";
 import { validateInteractionContent } from "../js/lib/interaction-rules.js";
 
 test("Base completa e IDs únicos validados", () => {
-  assert.equal(validateContent().components, 37);
+  assert.equal(validateContent().components, 41);
   assert.equal(catalog.planned.length, 0);
-  assert.equal(search("", "formularios").length, 13);
+  assert.equal(search("", "formularios").length, 14);
 });
 test("HTML gerado contém as cinco seções e todos os links de referência", async () => {
   for (const c of components) {
@@ -189,5 +193,31 @@ test("Validação rejeita componente com snapshot divergente", () => {
     assert.throws(() => validateContent(), /Versão divergente/);
   } finally {
     components[0].contentVersion = original;
+  }
+});
+
+test("Referências rejeitam ícone clicável, focável ou exposto ao leitor de telas", () => {
+  const original = components.find((component) => component.id === "textarea");
+  for (const mutation of ["inside", "focusable", "exposed"]) {
+    const component = structuredClone(original);
+    const references = component.sections.find(
+      (section) => section.id === "references",
+    );
+    const parent = references.blocks.find((node) =>
+      node.children?.some((child) => child.tag === "a"),
+    );
+    const link = parent.children.find((node) => node.tag === "a");
+    const icon = parent.children.find((node) =>
+      node.attributes?.class?.includes("material-icons"),
+    );
+    if (mutation === "inside") {
+      parent.children.splice(parent.children.indexOf(icon), 1);
+      link.children.push(icon);
+    } else if (mutation === "focusable") icon.attributes.tabindex = "0";
+    else delete icon.attributes["aria-hidden"];
+    assert.throws(
+      () => validateReferenceLinks(component),
+      /Referência externa fora do padrão/,
+    );
   }
 });

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "contentVersion": "1.7.0",
+  "contentVersion": "1.8.0",
   "id": "input-search",
   "name": "Input \"search\"",
   "category": "formularios",
@@ -2756,22 +2756,22 @@
                     {
                       "type": "text",
                       "value": " "
-                    },
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "input-search.reference-link.1",
+                  "tag": "span",
+                  "attributes": {
+                    "class": "material-icons icons notranslate",
+                    "aria-hidden": "true",
+                    "translate": "no"
+                  },
+                  "children": [
                     {
-                      "type": "element",
-                      "id": "input-search.reference-link.1",
-                      "tag": "span",
-                      "attributes": {
-                        "class": "material-icons icons notranslate",
-                        "aria-hidden": "true",
-                        "translate": "no"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 }
@@ -2835,22 +2835,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "input-search.references-design-systems.1",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "input-search.references-design-systems.2",
                       "tag": "span",
                       "attributes": {
@@ -2862,6 +2846,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "input-search.references-design-systems.1",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -2897,22 +2897,6 @@
                     },
                     {
                       "type": "element",
-                      "id": "input-search.references-design-systems.5",
-                      "tag": "i",
-                      "attributes": {
-                        "class": "material-icons notranslate",
-                        "translate": "no",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "value": "open_in_new"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
                       "id": "input-search.references-design-systems.6",
                       "tag": "span",
                       "attributes": {
@@ -2924,6 +2908,22 @@
                           "value": " (link externo, abre em uma nova aba)"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "id": "input-search.references-design-systems.5",
+                  "tag": "i",
+                  "attributes": {
+                    "class": "material-icons notranslate",
+                    "translate": "no",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "open_in_new"
                     }
                   ]
                 },
@@ -3004,22 +3004,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "input-search.reference-link.2",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "input-search.reference-link.2",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }
@@ -3070,22 +3070,22 @@
                 {
                   "type": "text",
                   "value": " "
-                },
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "id": "input-search.reference-link.3",
+              "tag": "span",
+              "attributes": {
+                "class": "material-icons icons notranslate",
+                "aria-hidden": "true",
+                "translate": "no"
+              },
+              "children": [
                 {
-                  "type": "element",
-                  "id": "input-search.reference-link.3",
-                  "tag": "span",
-                  "attributes": {
-                    "class": "material-icons icons notranslate",
-                    "aria-hidden": "true",
-                    "translate": "no"
-                  },
-                  "children": [
-                    {
-                      "type": "text",
-                      "value": "open_in_new"
-                    }
-                  ]
+                  "type": "text",
+                  "value": "open_in_new"
                 }
               ]
             }

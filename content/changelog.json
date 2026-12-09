@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.8.0",
+    "changes": [
+      "Adiciona Textarea, Chips e tags, Estados vazios e Badge e indicador de status, com guias de interação, cenários e referências."
+    ]
+  },
+  {
     "version": "1.7.0",
     "changes": [
       "Adiciona a skill Magoo Interação com referências dos 37 componentes para consulta em assistentes sem servidor MCP."

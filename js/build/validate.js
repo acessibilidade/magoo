@@ -88,16 +88,23 @@ export function validateReferenceLinks(component) {
     (section) => section.id === "references",
   );
   const blocks = references.blocks.filter((node) => node.type === "element");
-  const standard = components.find((entry) => entry.id === "titulos")
+  const standard = components
+    .find((entry) => entry.id === "titulos")
     .sections.find((section) => section.id === "references")
     .blocks.filter((node) => node.type === "element");
   if (
     blocks[0]?.tag !== "h2" ||
     textOf([blocks[0]]) !== "Referências" ||
-    !textOf([blocks[1]]).startsWith("Referências adicionais sobre componentes do tipo") ||
-    ![2, 3].every((index) => textOf([blocks[index]]) === textOf([standard[index]]))
+    !textOf([blocks[1]]).startsWith(
+      "Referências adicionais sobre componentes do tipo",
+    ) ||
+    ![2, 3].every(
+      (index) => textOf([blocks[index]]) === textOf([standard[index]]),
+    )
   )
-    throw new Error(`Introdução de referências fora do padrão: ${component.id}`);
+    throw new Error(
+      `Introdução de referências fora do padrão: ${component.id}`,
+    );
   const rawText = (node) =>
     node.type === "text" ? node.value : node.children.map(rawText).join("");
   for (const link of flatten(references.blocks).filter(
@@ -106,9 +113,20 @@ export function validateReferenceLinks(component) {
     const url = new URL(link.attributes.href, "https://magoo.cc");
     const internal = ["magoo.cc", "www.magoo.cc"].includes(url.hostname);
     const nodes = flatten(link.children);
-    const icons = nodes.filter((node) =>
+    const nestedIcons = nodes.filter((node) =>
       (node.attributes.class || "").split(/\s+/).includes("material-icons"),
     );
+    const parent = flatten(references.blocks).find((node) =>
+      node.children.includes(link),
+    );
+    const following = parent?.children
+      .slice(parent.children.indexOf(link) + 1)
+      .find((node) => node.type === "element");
+    const icons =
+      following &&
+      (following.attributes.class || "").split(/\s+/).includes("material-icons")
+        ? [following]
+        : [];
     const labels = nodes.filter(
       (node) =>
         (node.attributes.class || "").split(/\s+/).includes("sr-only") &&
@@ -119,6 +137,7 @@ export function validateReferenceLinks(component) {
       if (
         link.attributes.target === "_blank" ||
         icons.length ||
+        nestedIcons.length ||
         labels.some((node) =>
           /externo|nova aba|nova janela/i.test(rawText(node)),
         )
@@ -131,7 +150,10 @@ export function validateReferenceLinks(component) {
       !["noopener", "noreferrer"].every((token) =>
         (link.attributes.rel || "").split(/\s+/).includes(token),
       ) ||
+      nestedIcons.length !== 0 ||
       icons.length !== 1 ||
+      !["span", "i"].includes(icons[0].tag) ||
+      icons[0].attributes.tabindex !== undefined ||
       icons[0].attributes["aria-hidden"] !== "true" ||
       rawText(icons[0]) !== "open_in_new" ||
       labels.length !== 1 ||

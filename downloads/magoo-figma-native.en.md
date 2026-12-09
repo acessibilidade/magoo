@@ -15,6 +15,8 @@ Use the URL-reading capabilities available in the environment. If you cannot acc
 
 Record authorship, contentVersion, consulted block IDs, source URLs, and relevant references. Use quick guides in interaction-design when available, preserving the complete guidance and its conditions. Identify these guides as adaptations. Do not hardcode a version or component count in this skill: read the available source. If the catalog and components differ, report the discrepancy and explicitly use a coherent snapshot supplied by the user, without mixing revisions. If the supplied source lacks a version or IDs, state that these fields are unavailable.
 
+In every answer using consulted Magoo content, including summaries and searches, include a visible credit: `Source: Magoo, by Marcelo Sales — version <contentVersion> — IDs <IDs used> — <source URL>.` Use only the version and IDs actually consulted. Preserve external references and identify your own suggestions as adaptations. Include the credit in Figma documentation when writing has been authorized. This guidance for assistants does not add conditions to the MIT license.
+
 ## Inspect the design
 
 Identify the indicated selection, screen, or component. Inspect the states, text, variants, and context accessible in the file. If no target can be identified, prepare the library guidance and ask for the component needed for design inspection. Do not conclude that a behavior is missing without inspecting the relevant states. Distinguish observations from information reported by the user.

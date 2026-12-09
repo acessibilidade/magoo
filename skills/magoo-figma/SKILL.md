@@ -5,7 +5,7 @@ description: Revise e documente componentes no Figma usando as orientações do 
 
 # Magoo no Figma
 
-Transforme orientações educacionais de Marcelo Sales em decisões concretas de design. A biblioteca local 1.5.0 contém guias rápidos nos 29 componentes. Descubra os IDs e a cobertura disponíveis na fonte efetivamente consultada; um MCP antigo pode não conter os guias. Não invente cobertura.
+Transforme orientações educacionais de Marcelo Sales em decisões concretas de design. Consulte a versão e a quantidade de componentes na fonte disponível. Descubra os IDs e a cobertura disponíveis na fonte efetivamente consultada; um MCP antigo pode não conter os guias. Não invente cobertura.
 
 ## Fonte e versões
 
@@ -13,7 +13,9 @@ Antes de trabalhar, consulte `search_components` no MCP Magoo para obter a vers�
 
 Se houver uma cópia do repositório, compare a versão retornada pelo MCP com `package.json`, `content/catalog.json` e os componentes. Em alterações do Magoo, siga o AGENTS.md do repositório e compare também os repositórios remotos e a versão publicada do pacote. Não presuma sincronização. Com divergência, informe quais fontes estão disponíveis e use explicitamente a fonte escolhida, sem misturar revisões. Não publique nem reconfigure integrações como consequência da revisão de design.
 
-A cópia local 1.5.0 contém guias rápidos na seção `interaction-design`, com IDs `*.designer-guide.*`. São adaptações; mantenha as orientações completas e suas condições. Não copie os guias para esta skill: leia a fonte atual para evitar versões paralelas.
+Os guias rápidos ficam na seção `interaction-design`, com IDs `*.designer-guide.*`. São adaptações; mantenha as orientações completas e suas condições. Não copie os guias para esta skill: leia a fonte atual para evitar versões paralelas.
+
+Em toda resposta que use conteúdo consultado do Magoo, inclusive resumos e buscas, inclua um crédito visível: `Fonte: Magoo, de Marcelo Sales — versão <contentVersion> — IDs <ids utilizados> — <URL da fonte>.` Use apenas a versão e os IDs efetivamente consultados. Preserve referências externas e identifique sugestões próprias como adaptações. O crédito deve aparecer também na documentação produzida no Figma quando houver escrita autorizada. Esta orientação para assistentes não acrescenta condições à licença MIT.
 
 ## Revisão e documentação
 

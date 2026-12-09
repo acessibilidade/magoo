@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Estados vazios | Magoo</title>
+    <meta name="description" content="Explicam a ausência de conteúdo e orientam o próximo passo, diferenciando primeiro uso, nenhum resultado e ausência de dados." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Magoo" />
+    <meta property="og:title" content="Estados vazios | Magoo" />
+    <meta property="og:description" content="Explicam a ausência de conteúdo e orientam o próximo passo, diferenciando primeiro uso, nenhum resultado e ausência de dados." />
+
+    <meta name="twitter:title" content="Estados vazios | Magoo" />
+    <meta name="twitter:description" content="Explicam a ausência de conteúdo e orientam o próximo passo, diferenciando primeiro uso, nenhum resultado e ausência de dados." />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <script src="/js/locales/pt-br.js" defer=""></script>
+    <script src="/js/main.js" defer=""></script>
+    <script src="/js/analytics.js" defer=""></script>
+    <script src="/js/translate.js" defer=""></script>
+    <meta property="og:url" content="https://magoo.cc/pt-br/componentes/mensagens/estados-vazios.html" />
+    <meta property="og:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:secure_url" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta name="twitter:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="author" content="Marcelo Sales" />
+    <link rel="canonical" href="https://magoo.cc/pt-br/componentes/mensagens/estados-vazios.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://magoo.cc/pt-br/componentes/mensagens/estados-vazios.html" />
+    <link rel="alternate" hreflang="en-US" href="https://magoo.cc/en/components/messages/empty-states.html" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <link rel="alternate" hreflang="x-default" href="https://magoo.cc/pt-br/componentes/mensagens/estados-vazios.html" />
+    <script src="/js/languages.js" defer=""></script>
+  </head>
+  <body class="component-page" lang="pt-BR">
+    <a class="skip-link" href="#conteudo">
+      Pular para o conteúdo
+      <span class="sr-only">na mesma página</span>
+    </a>
+    <header lang="pt-BR">
+      <div class="header-actions wrap utility-bar">
+        <nav>
+          <ul class="main-menu" aria-label="Menu principal" role="list">
+            <li>
+              <a href="https://github.com/acessibilidade/magoo" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <span class="sr-only">(link externo, abre em uma nova aba)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/@acessibilidade/magoo-mcp" target="_blank" rel="noopener noreferrer">
+                npm
+                <span class="sr-only">(link externo, abre em uma nova aba)</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="language-controls">
+          <div class="language-selector notranslate" translate="no">
+            <span id="language-label" class="language-label">Seleciona o idioma</span>
+            <ul class="language-options" aria-labelledby="language-label" role="list">
+              <li>
+                <form action="/pt-br/componentes/mensagens/estados-vazios.html" method="get">
+                  <button class="language-option" type="submit" data-url="/pt-br/componentes/mensagens/estados-vazios.html" aria-pressed="true" lang="pt-BR" data-language="pt-br"><span class="material-icons" aria-hidden="true">check</span><span class="language-option-label">Português (BR)</span></button>
+                </form>
+              </li>
+              <li>
+                <form action="/en/components/messages/empty-states.html" method="get">
+                  <button class="language-option" type="submit" data-url="/en/components/messages/empty-states.html" aria-pressed="false" lang="en-US" data-language="en"><span class="language-option-label">English (US)</span></button>
+                </form>
+              </li>
+            </ul>
+          </div>
+          <div class="translation-control" data-page-language="pt" data-other-label="Selecionar outros idiomas">
+            <span id="translation-label" class="sr-only">Selecionar outros idiomas</span>
+            <div id="google_translate_element"></div>
+            <p id="translation-note" class="sr-only">Tradução automática</p>
+            <p class="translation-status" role="status">Carregando tradutor…</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar wrap">
+        <a class="brand" href="/pt-br" aria-label="Magoo — início"><img src="/img/logo-magoo.svg" alt="Magoo" width="142" height="55" /></a>
+        <span class="brand-note">faça seus componentes funcionarem corretamente</span>
+        <a class="library-link back-link" href="/pt-br">
+          <span class="material-icons notranslate" aria-hidden="true" translate="no">arrow_back</span>
+          Voltar para página principal
+        </a>
+      </div>
+      <div class="component-heading wrap">
+        <nav class="page-breadcrumb" aria-label="Trilha de navegação">
+          <ol>
+            <li><a href="/pt-br">Índice geral</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span><a href="/pt-br/categorias/mensagens.html">Mensagens</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span><span aria-current="page">Estados vazios</span></li>
+          </ol>
+        </nav>
+        <h1>Estados vazios</h1>
+        <p>Explicam a ausência de conteúdo e orientam o próximo passo, diferenciando primeiro uso, nenhum resultado e ausência de dados.</p>
+        <p class="reference-shortcut">
+          Para ver exemplos funcionais e padrões de design deste componente,
+          <a href="#aba-ref-conteudo">
+            consulte a aba de referências
+            <span class="sr-only">(abre as referências na mesma página)</span>
+          </a>
+          .
+        </p>
+      </div>
+    </header>
+    <div class="documentation wrap">
+      <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="component-menu" hidden="">
+          <span class="material-icons notranslate" aria-hidden="true" translate="no">menu</span>
+          Índice de componentes
+        </button>
+        <div class="menu-panel" id="component-menu">
+          <button class="menu-close" type="button" hidden="">
+            <span class="material-icons notranslate" aria-hidden="true" translate="no">close</span>
+            Fechar índice
+          </button>
+          <h2 class="menu-title">Índice de componentes</h2>
+          <nav aria-label="Componentes">
+            <h3>Estrutura</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo</a></li>
+              <li><a href="/pt-br/componentes/estrutura/regioes-pagina.html">Regiões da página</a></li>
+              <li>
+                <a href="/pt-br/componentes/estrutura/titulos.html">Títulos (Cabeçalhos)</a>
+              </li>
+              <li><a href="/pt-br/componentes/estrutura/tabelas.html">Tabelas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/listas.html">Listas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a></li>
+              <li><a href="/pt-br/componentes/estrutura/cards.html">Cards</a></li>
+              <li><a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a></li>
+            </ul>
+            <h3>Mensagens</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/mensagens/alertas.html">Alertas</a></li>
+              <li><a href="/pt-br/componentes/mensagens/dialogs.html">Dialogs</a></li>
+              <li><a href="/pt-br/componentes/mensagens/validacao-formularios.html">Validação de formulários</a></li>
+              <li><a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a></li>
+              <li><a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a></li>
+              <li><a href="/pt-br/componentes/mensagens/estados-vazios.html" aria-current="page">Estados vazios</a></li>
+              <li><a href="/pt-br/componentes/mensagens/badge-status.html">Badge e indicador de status</a></li>
+            </ul>
+            <h3>Navegação</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/navegacao/breadcrumb.html">Breadcrumb</a></li>
+              <li><a href="/pt-br/componentes/navegacao/menu.html">Menu</a></li>
+              <li><a href="/pt-br/componentes/navegacao/links.html">Links</a></li>
+              <li><a href="/pt-br/componentes/navegacao/paginacao.html">Paginação</a></li>
+              <li><a href="/pt-br/componentes/navegacao/carrossel.html">Carrossel</a></li>
+              <li><a href="/pt-br/componentes/navegacao/drag-drop.html">Drag'n'Drop</a></li>
+              <li><a href="/pt-br/componentes/navegacao/indicador-etapas.html">Indicador de etapas</a></li>
+            </ul>
+            <h3>Elementos ocultos</h3>
+            <ul>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/accordion.html">Accordion</a>
+              </li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/detalhes-mais-informacoes.html">Detalhes e Mais informações</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/abas.html">Abas</a></li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/tooltip-popover.html">Tooltip e Popover</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/modal.html">Modal</a></li>
+            </ul>
+            <h3>Formulários</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/formularios/botao.html">Botão</a></li>
+              <li><a href="/pt-br/componentes/formularios/checkbox.html">Checkbox</a></li>
+              <li>
+                <a href="/pt-br/componentes/formularios/radio-button.html">Radio Button</a>
+              </li>
+              <li><a href="/pt-br/componentes/formularios/input-text.html">Input "text"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-email.html">Input "email"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-search.html">Input "search"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-password.html">Input "password"</a></li>
+              <li><a href="/pt-br/componentes/formularios/select.html">Select (Combo)</a></li>
+              <li><a href="/pt-br/componentes/formularios/slider.html">Slider</a></li>
+              <li>
+                <a href="/pt-br/componentes/formularios/switch.html">Switch</a>
+              </li>
+              <li><a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a></li>
+              <li><a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a></li>
+              <li><a href="/pt-br/componentes/formularios/datas-intervalos.html">Datas e intervalos</a></li>
+              <li><a href="/pt-br/componentes/formularios/textarea.html">Textarea</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main id="conteudo" class="component-content" lang="pt-BR">
+        <div class="content-intro">
+          <span class="eyebrow">GUIA DO COMPONENTE</span>
+          <p>Explore os comportamentos antes de definir a interface.</p>
+        </div>
+        <ul class="nav nav-tabs dir-mobile mt-4" id="instrucoes" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="aba-interacao" data-bs-toggle="tab" data-bs-target="#aba-interacao-conteudo" type="button" role="tab" aria-controls="aba-interacao-conteudo" aria-selected="true">Design de interação</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-metodo" data-bs-toggle="tab" data-bs-target="#aba-metodo-conteudo" type="button" role="tab" aria-controls="aba-metodo-conteudo" aria-selected="false">Métodos de interação</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-gherkin" data-bs-toggle="tab" data-bs-target="#aba-gherkin-conteudo" type="button" role="tab" aria-controls="aba-gherkin-conteudo" aria-selected="false">Gherkin</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-atencao" data-bs-toggle="tab" data-bs-target="#aba-atencao-conteudo" type="button" role="tab" aria-controls="aba-atencao-conteudo" aria-selected="false">Pontos de atenção</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="aba-ref" data-bs-toggle="tab" data-bs-target="#aba-ref-conteudo" type="button" role="tab" aria-controls="aba-ref-conteudo" aria-selected="false">Referências</button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="instrucoes-conteudo">
+          <div class="tab-pane fade show active" id="aba-interacao-conteudo" role="tabpanel" aria-labelledby="aba-interacao" tabindex="0">
+            <div class="designer-guide" role="region" aria-labelledby="estados-vazios-designer-guide-title">
+              <h3 id="estados-vazios-designer-guide-title">Guia rápido para designers</h3>
+              <h4>Quando usar</h4>
+              <p>Use quando uma área não tiver conteúdo para apresentar. Confirme se a causa é ausência real, busca sem resultados, carregamento, erro ou falta de permissão.</p>
+              <h4>O que desenhar</h4>
+              <p>Mostre título, explicação curta e ação útil quando existir. Inclua variantes de primeiro uso e busca sem resultados; ilustrações são opcionais.</p>
+              <h4>Como se comporta</h4>
+              <p>A mensagem é lida na sequência da página. Uma ação pode criar conteúdo, limpar filtros ou abrir ajuda, com resultado previsível e sem foco automático desnecessário.</p>
+              <h4>O que documentar no Figma</h4>
+              <p>Registre causa, texto, ação, permissões, preservação dos filtros e comunicação de atualizações após uma busca.</p>
+              <h4>Como revisar</h4>
+              <p>No desenho, confira clareza e utilidade da ação. Na implementação, teste leitura, busca sem resultados, retorno ao conteúdo e estados de erro separados.</p>
+              <p>Adaptação editorial das orientações desta página. O desenho registra decisões; a verificação do comportamento depende da implementação.</p>
+            </div>
+            <h3 class="destaque mt-4">Causa e próximo passo</h3>
+            <ol class="lista-detalhe link-padrao">
+              <li>No primeiro uso, explique o que aparecerá e como começar, quando a pessoa tiver permissão. Em busca sem resultados, mantenha a consulta e ofereça caminhos para ajustá-la.</li>
+              <li>Não apresente erro de conexão como “Nenhum item”. Não incentive criar conteúdo quando o problema for permissão ou indisponibilidade.</li>
+              <li>Prefira uma ação principal contextual, como “Criar primeiro projeto” ou “Limpar filtros”. Se não houver ação possível, explique a situação sem criar um botão sem utilidade.</li>
+            </ol>
+            <h3 class="destaque mt-4">Leitura e atualização</h3>
+            <ol class="lista-detalhe link-padrao">
+              <li>Mantenha a mensagem próxima da região vazia e preserve a hierarquia de títulos. Uma ilustração não substitui a explicação textual.</li>
+              <li>Após busca ou filtro na mesma página, mantenha o foco no controle de origem quando ele continuar disponível e comunique a ausência de resultados. Uma navegação para outra página segue o padrão de navegação do produto.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-metodo-conteudo" role="tabpanel" aria-labelledby="aba-metodo" tabindex="0">
+            <h2 class="titulo-mobile">Métodos de interação</h2>
+            <h3>Mouse e toque</h3>
+            <p>Leia a explicação na região sem conteúdo. Clique ou toque na ação disponível para criar um item, ajustar filtros ou obter ajuda. Sem ação, continue pela navegação da página.</p>
+            <h3>Teclado</h3>
+            <p>A mensagem não exige foco. Use <code data-interaction-label="true">Tab</code> e <code data-interaction-label="true">Shift + Tab</code> para alcançar ações existentes; <code data-interaction-label="true">Enter</code> ativa links, e <code data-interaction-label="true">Enter</code> ou <code data-interaction-label="true">Espaço</code> aciona botões. Continue a sequência para sair da região.</p>
+            <h3>Leitor de telas para desktop</h3>
+            <p>Localize a região ou o título pela navegação de leitura e ouça a causa da ausência. Percorra as ações disponíveis e acione a que corresponde à tarefa. Após uma busca sem resultados, acompanhe a mensagem e retorne à consulta para ajustá-la.</p>
+            <h3>Leitor de telas para dispositivos móveis</h3>
+            <p>Explore o título e a explicação ou use <code data-interaction-label="true">deslizar</code> para percorrer o conteúdo. Em uma ação disponível, use <code data-interaction-label="true">toque duplo</code> para continuar. A mensagem informativa é lida sem precisar ser ativada.</p>
+          </div>
+          <div class="tab-pane fade" id="aba-gherkin-conteudo" role="tabpanel" aria-labelledby="aba-gherkin" tabindex="0">
+            <h2 class="titulo-mobile">Gherkin</h2>
+            <p class="mt-3">Cenários BDD descrevem contexto, ação e resultados observáveis para orientar a revisão da implementação.</p>
+            <h3>Cenário: compreender a ausência de resultados e continuar</h3>
+            <h4 class="mt-4">Navegação por teclado</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que uma busca não encontrou itens e há a ação Limpar filtros.</li>
+              <li>QUANDO navego com <code data-interaction-label="true">Tab</code> até essa ação e pressiono <code data-interaction-label="true">Enter</code>.</li>
+              <li>ENTÃO VEJO os filtros removidos e a região de resultados atualizada; a mensagem informativa não cria uma parada de foco adicional.</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para desktop</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que pesquiso com leitor de telas na mesma página.</li>
+              <li>QUANDO a pesquisa retorna zero resultados.</li>
+              <li>ENTÃO OUÇO a ausência de resultados sem mudança inesperada de foco e consigo localizar orientações para revisar a busca.</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para dispositivos móveis</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que uma área está vazia no primeiro uso e posso criar um item.</li>
+              <li>QUANDO exploro seu título, explicação e ação com leitor de telas.</li>
+              <li>ENTÃO OUÇO o que aparecerá ali e identifico a ação para começar, sem depender de uma ilustração.</li>
+            </ol>
+            <h4 class="mt-4">Distinguir falha de ausência</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que a consulta depende de uma conexão.</li>
+              <li>QUANDO a conexão falha antes de retornar os dados.</li>
+              <li>ENTÃO VEJO uma mensagem de falha e recuperação, sem afirmar que não existem itens.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-atencao-conteudo" role="tabpanel" aria-labelledby="aba-atencao" tabindex="0">
+            <h2 class="titulo-mobile">Pontos de atenção</h2>
+            <ol class="lista-detalhe link-padrao">
+              <li>Use títulos e texto na ordem de leitura. Não atribua <code>tabindex</code> à mensagem apenas para torná-la perceptível. Ilustrações decorativas devem ter alternativa vazia.</li>
+              <li>Quando a ausência de resultados surgir dinamicamente após uma ação, use uma mensagem de status programaticamente identificável, como <code>role="status"</code>, sem mover o foco. Evite anunciar todo o bloco com seus links e ilustrações.</li>
+              <li>Não aplique anúncios automáticos indiscriminadamente a conteúdo estático. Verifique recuperação de erros, manutenção da consulta e disponibilidade real das ações conforme permissões.</li>
+            </ol>
+          </div>
+          <div class="tab-pane fade" id="aba-ref-conteudo" role="tabpanel" aria-labelledby="aba-ref" tabindex="0">
+            <h2 class="titulo-mobile">Referências</h2>
+            <p class="mt-3">
+              Referências adicionais sobre componentes do tipo
+              <span class="destaque">Estados vazios</span>.
+            </p>
+            <p><strong>Importante:</strong><br />A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material.</p>
+            <p><strong>Isenção de responsabilidade:</strong><br />Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de "copiar" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações.</p>
+            <p>
+              <a href="https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html" target="_blank" rel="noopener noreferrer">W3C — Status messages<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+            </p>
+            <p>
+              <a href="https://carbondesignsystem.com/patterns/empty-states-pattern/" target="_blank" rel="noopener noreferrer">Carbon — Empty states<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
+    <p class="source-note page-source-note wrap">
+      Conteúdo autoral de Marcelo Sales, originalmente utilizado nas aulas do
+      <a href="https://www.accessboost.com.br" target="_blank" rel="noopener noreferrer">
+        curso AccessBoost
+        <span class="sr-only">(link externo - abre em uma nova janela)</span>
+      </a>
+      <span class="material-icons notranslate" aria-hidden="true" translate="no">open_in_new</span>
+      . As interações representam o formato padrão da indústria, mas em casos específicos podem ser customizadas (desde que haja instruções suficientes para que as pessoas compreendam a mudança de comportamento).
+    </p>
+
+    <footer class="site-footer" lang="pt-BR">
+      <div class="wrap footer-main">
+        <div class="footer-about">
+          <p>
+            O
+            <strong>Magoo</strong>
+            é uma biblioteca de comportamentos interativos. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou para atualizar um sistema já construído).
+          </p>
+          <p>Explore comportamentos, métodos de interação e critérios de aceite para criar experiências mais acessíveis e inclusivas.</p>
+          <p class="footer-license">
+            <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">
+              Licença MIT
+              <span class="sr-only">(link externo, abre em uma nova aba)</span>
+            </a>
+            <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span>
+          </p>
+        </div>
+        <a class="initiative" href="https://www.tudoeacessibilidade.com.br/" target="_blank" rel="noopener noreferrer">
+          <img src="/img/iniciativa-tudo-off.svg" width="350" height="67" alt="Uma iniciativa Tudo é Acessibilidade" />
+          <span class="sr-only">(abre em uma nova aba)</span>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

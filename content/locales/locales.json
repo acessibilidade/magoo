@@ -56,7 +56,11 @@
         "cards": "cards",
         "indicador-etapas": "step-indicator",
         "regioes-pagina": "page-regions",
-        "layout-ordem-conteudo": "layout-content-order"
+        "layout-ordem-conteudo": "layout-content-order",
+        "textarea": "textarea",
+        "chips-tags": "chips-tags",
+        "estados-vazios": "empty-states",
+        "badge-status": "badge-status"
       },
       "initiativeImage": {
         "src": "/img/tudo-acessibilidade-logo.svg",
