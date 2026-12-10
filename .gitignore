@@ -3,3 +3,14 @@ node_modules/
 ._*
 *.log
 *.tgz
+
+# Local maintainer instructions and private working files
+AGENTS.md
+AGENTS.*.md
+.private/
+.codex/
+.agents/
+FTP-*.md
+PUBLICACAO-*.md
+MANIFESTO-FTP-*.txt
+examples/mcp.local.json
