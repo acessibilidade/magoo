@@ -32,6 +32,8 @@
         "mainMenu": "Main menu"
       },
       "routeSegments": {
+        "fundamentos": "foundations",
+        "foco-visivel": "visible-focus",
         "componentes": "components",
         "estrutura": "structure",
         "mensagens": "messages",
@@ -60,7 +62,12 @@
         "textarea": "textarea",
         "chips-tags": "chips-tags",
         "estados-vazios": "empty-states",
-        "badge-status": "badge-status"
+        "badge-status": "badge-status",
+        "areas-de-interacao": "target-areas",
+        "cores-e-contraste": "color-and-contrast",
+        "estados-e-feedback": "states-and-feedback",
+        "movimento-e-preferencias": "motion-and-preferences",
+        "tempo-de-interacao": "interaction-timing"
       },
       "initiativeImage": {
         "src": "/img/tudo-acessibilidade-logo.svg",

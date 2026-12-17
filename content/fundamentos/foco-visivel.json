@@ -1,0 +1,1132 @@
+{
+  "id": "foco-visivel",
+  "name": "Foco visível",
+  "path": "fundamentos/foco-visivel.html",
+  "summary": "Como identificar o elemento que recebe o foco durante a navegação por teclado.",
+  "author": "Marcelo Sales",
+  "contentVersion": "1.9.0",
+  "source": {
+    "originalUrl": "https://magoo.cc/pt-br/fundamentos/foco-visivel.html"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Visão geral",
+      "blocks": [
+        {
+          "id": "foco-visivel.overview.1",
+          "type": "h3",
+          "text": "Onde estou na interface?"
+        },
+        {
+          "id": "foco-visivel.overview.2",
+          "type": "p",
+          "text": "Ao usar `Tab` para percorrer uma página, você precisa saber qual controle receberá a próxima ação. Um contorno, uma mudança de fundo ou uma combinação de sinais pode indicar essa posição."
+        },
+        {
+          "id": "foco-visivel.overview.3",
+          "type": "p",
+          "text": "Sem essa indicação, uma pessoa pode ativar o botão errado, perder o campo em edição ou repetir uma sequência inteira para se localizar."
+        },
+        {
+          "id": "foco-visivel.overview.4",
+          "type": "h3",
+          "text": "Quem se beneficia?"
+        },
+        {
+          "id": "foco-visivel.overview.5",
+          "type": "p",
+          "text": "Pessoas com baixa visão, deficiência motora ou cognitiva, quem usa ampliação de tela, acionadores, teclado por preferência ou necessidade e quem combina visão e leitor de telas."
+        },
+        {
+          "id": "foco-visivel.overview.6",
+          "type": "h3",
+          "text": "Quando aplicar?"
+        },
+        {
+          "id": "foco-visivel.overview.7",
+          "type": "p",
+          "text": "Planeje uma indicação para cada elemento operável por teclado, nativo ou personalizado. Se o sistema mover o foco após uma ação, torne o destino perceptível."
+        },
+        {
+          "id": "foco-visivel.overview.8",
+          "type": "p",
+          "text": "Textos estáticos, imagens decorativas, contagens e ícones informativos dispensam paradas próprias. Em um botão com ícone e contagem, destaque o botão inteiro."
+        },
+        {
+          "id": "foco-visivel.overview.9",
+          "type": "h3",
+          "text": "Experimente na aba Design de interação"
+        },
+        {
+          "id": "foco-visivel.overview.10",
+          "type": "p",
+          "text": "Compare o indicador em quatro exemplos funcionais. Observe o que muda ao mover o foco e o que permanece após sair de um controle."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design de interação",
+      "blocks": [
+        {
+          "id": "foco-visivel.design.1",
+          "type": "h3",
+          "text": "Guia rápido para designers"
+        },
+        {
+          "id": "foco-visivel.design.2",
+          "type": "p",
+          "text": "Adaptação para o desenho de interfaces. Represente o estado padrão e o foco nas superfícies previstas, incluindo temas claros e escuros. Registre cor, espessura, distância, exceções e situações de recorte."
+        },
+        {
+          "id": "foco-visivel.design.3",
+          "type": "h4",
+          "text": "Estados que podem coexistir"
+        },
+        {
+          "id": "foco-visivel.design.4",
+          "type": "li",
+          "text": "Ao passar o ponteiro ou pressionar o controle, preserve a indicação do foco de teclado."
+        },
+        {
+          "id": "foco-visivel.design.5",
+          "type": "li",
+          "text": "Diferencie foco, seleção e marcação. Uma opção pode continuar marcada após o foco sair."
+        },
+        {
+          "id": "foco-visivel.design.6",
+          "type": "li",
+          "text": "Mantenha o erro e o estado expandido identificáveis quando o controle receber foco."
+        },
+        {
+          "id": "foco-visivel.design.7",
+          "type": "li",
+          "text": "Um campo somente para leitura pode receber foco. Um controle nativo desabilitado normalmente fica fora da sequência de teclado."
+        },
+        {
+          "id": "foco-visivel.design.8",
+          "type": "h3",
+          "text": "Exemplos funcionais"
+        },
+        {
+          "id": "foco-visivel.design.9",
+          "type": "p",
+          "text": "Use `Tab` e `Shift + Tab` para percorrer os exemplos. Compare o mesmo controle com e sem foco e passe o ponteiro sobre ele sem clicar."
+        },
+        {
+          "id": "foco-visivel.design.10",
+          "type": "h4",
+          "text": "1. Botão e ponteiro"
+        },
+        {
+          "id": "foco-visivel.design.11",
+          "type": "p",
+          "text": "Ative o botão com `Enter` ou `Espaço` e observe se ainda consegue localizar o foco após a mudança de estado."
+        },
+        {
+          "id": "foco-visivel.design.12",
+          "type": "demo",
+          "text": "button"
+        },
+        {
+          "id": "foco-visivel.design.13",
+          "type": "h4",
+          "text": "2. Campo com erro"
+        },
+        {
+          "id": "foco-visivel.design.14",
+          "type": "p",
+          "text": "Compare a borda de erro com o contorno de foco. Digite um nome e depois apague o conteúdo para rever a mensagem."
+        },
+        {
+          "id": "foco-visivel.design.15",
+          "type": "demo",
+          "text": "field"
+        },
+        {
+          "id": "foco-visivel.design.16",
+          "type": "h4",
+          "text": "3. Abas com ativação manual"
+        },
+        {
+          "id": "foco-visivel.design.17",
+          "type": "p",
+          "text": "Use as `setas horizontais` para mover o foco sem trocar o conteúdo. Pressione `Enter` ou `Espaço` para selecionar. Saia com `Tab`."
+        },
+        {
+          "id": "foco-visivel.design.18",
+          "type": "demo",
+          "text": "tabs"
+        },
+        {
+          "id": "foco-visivel.design.19",
+          "type": "h4",
+          "text": "4. Superfícies diferentes"
+        },
+        {
+          "id": "foco-visivel.design.20",
+          "type": "p",
+          "text": "Compare o contorno duplo sobre fundos claro, escuro, colorido, com imagem e com gradiente. Ative cada botão para marcar a superfície."
+        },
+        {
+          "id": "foco-visivel.design.21",
+          "type": "demo",
+          "text": "surfaces"
+        },
+        {
+          "id": "foco-visivel.design.22",
+          "type": "h3",
+          "text": "Revise o desenho"
+        },
+        {
+          "id": "foco-visivel.design.23",
+          "type": "p",
+          "text": "Há espaço para o contorno? Ele continua perceptível sobre todas as superfícies, com ampliação, em elementos próximos e quando um controle recebe foco e apresenta erro ao mesmo tempo?"
+        }
+      ]
+    },
+    {
+      "id": "tokens",
+      "title": "Design Tokens",
+      "blocks": [
+        {
+          "id": "foco-visivel.tokens.1",
+          "type": "h3",
+          "text": "Anatomia do indicador"
+        },
+        {
+          "id": "foco-visivel.tokens.2",
+          "type": "p",
+          "text": "O contorno envolve o componente. A distância separa os dois limites. A superfície adjacente influencia o contraste percebido."
+        },
+        {
+          "id": "foco-visivel.tokens.3",
+          "type": "demo",
+          "text": "anatomy"
+        },
+        {
+          "id": "foco-visivel.tokens.4",
+          "type": "h3",
+          "text": "Tokens semânticos sugeridos"
+        },
+        {
+          "id": "foco-visivel.tokens.notice",
+          "type": "p",
+          "text": "Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG."
+        },
+        {
+          "id": "foco-visivel.tokens.6",
+          "type": "demo",
+          "text": "tokens"
+        },
+        {
+          "id": "foco-visivel.tokens.7",
+          "type": "h3",
+          "text": "Do valor básico ao componente"
+        },
+        {
+          "id": "foco-visivel.tokens.8",
+          "type": "p",
+          "text": "Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão."
+        },
+        {
+          "id": "foco-visivel.tokens.9",
+          "type": "demo",
+          "text": "aliases"
+        },
+        {
+          "id": "foco-visivel.tokens.10",
+          "type": "h3",
+          "text": "Estratégias de apresentação"
+        },
+        {
+          "id": "foco-visivel.tokens.11",
+          "type": "li",
+          "text": "Um contorno externo preserva o espaço interno. Um contorno interno exige atenção à área visível."
+        },
+        {
+          "id": "foco-visivel.tokens.12",
+          "type": "li",
+          "text": "Um contorno duplo pode ajudar em fundos variados. Verifique as duas cores e a área efetivamente perceptível."
+        },
+        {
+          "id": "foco-visivel.tokens.13",
+          "type": "li",
+          "text": "Mudanças de borda podem deslocar o layout. Uma mudança de fundo precisa se distinguir dos estados de seleção e erro."
+        },
+        {
+          "id": "foco-visivel.tokens.14",
+          "type": "li",
+          "text": "Preserve o indicador nativo quando ele for adequado ao contexto."
+        },
+        {
+          "id": "foco-visivel.tokens.15",
+          "type": "h3",
+          "text": "Regras de comportamento do Magoo"
+        },
+        {
+          "id": "foco-visivel.tokens.16",
+          "type": "p",
+          "text": "Estas orientações complementam os tokens e não são tipos do DTCG."
+        },
+        {
+          "id": "foco-visivel.tokens.17",
+          "type": "demo",
+          "text": "patterns"
+        }
+      ]
+    },
+    {
+      "id": "acceptance-criteria",
+      "title": "Gherkin",
+      "blocks": [
+        {
+          "id": "foco-visivel.acceptance-criteria.1",
+          "type": "p",
+          "text": "Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade."
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.2",
+          "type": "h3",
+          "text": "Cenário: Identificar o elemento com foco"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.3",
+          "type": "h4",
+          "text": "Navegação por teclado"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.4",
+          "type": "step",
+          "text": "DADO que há vários controles na página"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.5",
+          "type": "step",
+          "text": "QUANDO uso `Tab` para avançar"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.6",
+          "type": "step",
+          "text": "ENTÃO VEJO o indicador acompanhar cada controle e permanecer até a próxima mudança de foco"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.7",
+          "type": "step",
+          "text": "QUANDO uso `Shift + Tab` para voltar"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.8",
+          "type": "step",
+          "text": "ENTÃO VEJO o indicador acompanhar o percurso inverso"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.9",
+          "type": "h4",
+          "text": "Leitor de telas para desktop"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.10",
+          "type": "step",
+          "text": "DADO que uso leitor de telas e teclado"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.11",
+          "type": "step",
+          "text": "QUANDO uso `Tab` para chegar a um controle"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.12",
+          "type": "step",
+          "text": "ENTÃO OUÇO o nome, a função e o estado aplicável"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.13",
+          "type": "step",
+          "text": "E VEJO o indicador no mesmo controle"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.14",
+          "type": "h4",
+          "text": "Leitor de telas para dispositivos móveis"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.15",
+          "type": "step",
+          "text": "DADO que uso um leitor de telas com o indicador visual de acessibilidade habilitado"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.16",
+          "type": "step",
+          "text": "QUANDO uso o gesto de `deslizar um dedo para a direita` para avançar"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.17",
+          "type": "step",
+          "text": "ENTÃO OUÇO o próximo elemento e VEJO o indicador da plataforma acompanhá-lo"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.18",
+          "type": "p",
+          "text": "O foco de acessibilidade pode diferir do foco de teclado. Repita a navegação com teclado físico para avaliar o segundo."
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.19",
+          "type": "h4",
+          "text": "Cenário: Diferenciar foco e seleção"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.20",
+          "type": "step",
+          "text": "DADO que a primeira aba está selecionada em um conjunto horizontal com ativação manual"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.21",
+          "type": "step",
+          "text": "QUANDO uso a `Seta para a direita`"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.22",
+          "type": "step",
+          "text": "ENTÃO VEJO foco na segunda aba e seleção na primeira"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.23",
+          "type": "step",
+          "text": "QUANDO pressiono `Enter`"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.24",
+          "type": "step",
+          "text": "ENTÃO VEJO a segunda aba selecionada e o painel correspondente"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.25",
+          "type": "h4",
+          "text": "Cenário: Preservar o erro"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.26",
+          "type": "step",
+          "text": "DADO que um campo apresenta erro"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.27",
+          "type": "step",
+          "text": "QUANDO uso `Tab` para acessar o campo"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.28",
+          "type": "step",
+          "text": "ENTÃO VEJO o foco, a mensagem e a orientação para corrigir o erro"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.29",
+          "type": "h4",
+          "text": "Cenário: Navegar entre elementos fixos (meta AAA)"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.30",
+          "type": "step",
+          "text": "DADO que há um cabeçalho e um rodapé fixos"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.31",
+          "type": "step",
+          "text": "QUANDO avanço ou volto com `Tab` ou `Shift + Tab`"
+        },
+        {
+          "id": "foco-visivel.acceptance-criteria.32",
+          "type": "step",
+          "text": "ENTÃO VEJO o controle inteiro e a indicação de foco sem sobreposição"
+        }
+      ]
+    },
+    {
+      "id": "considerations",
+      "title": "Pontos de atenção",
+      "blocks": [
+        {
+          "id": "foco-visivel.considerations.1",
+          "type": "h3",
+          "text": "Foco, ponteiro e seleção"
+        },
+        {
+          "id": "foco-visivel.considerations.2",
+          "type": "p",
+          "text": "O foco é a posição atual da interação. A seleção representa uma escolha que pode persistir. Evite que o ponteiro apague o foco de teclado ou que uma borda de erro seja a única indicação dos dois estados."
+        },
+        {
+          "id": "foco-visivel.considerations.3",
+          "type": "h3",
+          "text": "Contraste, recortes e sobreposições"
+        },
+        {
+          "id": "foco-visivel.considerations.4",
+          "type": "p",
+          "text": "Compare o indicador às cores adjacentes. Para avaliar a aparência no nível AAA, compare também os mesmos pixels antes e depois do foco."
+        },
+        {
+          "id": "foco-visivel.considerations.5",
+          "type": "p",
+          "text": "Examine carrosséis, tabelas, cartões e cantos arredondados com recorte. Teste cabeçalhos, rodapés, banners de cookies, mensagens flutuantes, painéis e teclado virtual em telas estreitas."
+        },
+        {
+          "id": "foco-visivel.considerations.6",
+          "type": "h3",
+          "text": "Na implementação"
+        },
+        {
+          "id": "foco-visivel.considerations.7",
+          "type": "li",
+          "text": "`:focus` identifica o elemento focado. Com `:focus-visible` o navegador considera quando apresentar a indicação, inclusive em campos de edição acionados pelo ponteiro."
+        },
+        {
+          "id": "foco-visivel.considerations.8",
+          "type": "li",
+          "text": "Preserve o `outline` ou forneça uma alternativa perceptível. Sombras com `box-shadow` podem desaparecer em cores forçadas."
+        },
+        {
+          "id": "foco-visivel.considerations.9",
+          "type": "li",
+          "text": "Confira recortes com `overflow: hidden` e `overflow: clip`. Avalie `scroll-padding` e `scroll-margin` para reservar espaço diante de barras fixas."
+        },
+        {
+          "id": "foco-visivel.considerations.10",
+          "type": "li",
+          "text": "Evite deslocar o layout ao receber foco. Teste diferentes navegadores, sistemas operacionais, ampliação e cores forçadas."
+        },
+        {
+          "id": "foco-visivel.considerations.11",
+          "type": "h3",
+          "text": "Evidências esperadas"
+        },
+        {
+          "id": "foco-visivel.considerations.12",
+          "type": "li",
+          "text": "No desenho, compare estados, espessura, afastamento e contraste previsto."
+        },
+        {
+          "id": "foco-visivel.considerations.13",
+          "type": "li",
+          "text": "Na documentação, registre a sequência esperada, as variantes e o comportamento em superfícies diferentes."
+        },
+        {
+          "id": "foco-visivel.considerations.14",
+          "type": "li",
+          "text": "Na implementação, percorra o fluxo nos dois sentidos. Verifique ordem real, recortes, rolagem e compatibilidade com tecnologias assistivas."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Componentes relacionados",
+      "blocks": [
+        {
+          "id": "foco-visivel.related.1",
+          "type": "p",
+          "text": "A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco."
+        },
+        {
+          "id": "foco-visivel.related.2",
+          "type": "demo",
+          "text": "relations"
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Referências",
+      "blocks": [
+        {
+          "id": "foco-visivel.references.1",
+          "type": "p",
+          "text": "Consulte as referências de Foco visível para avaliar os requisitos aplicáveis e suas exceções."
+        },
+        {
+          "id": "foco-visivel.references.course",
+          "type": "notice",
+          "label": "Importante:",
+          "text": "A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material."
+        },
+        {
+          "id": "foco-visivel.references.disclaimer",
+          "type": "notice",
+          "label": "Isenção de responsabilidade:",
+          "text": "Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de \"copiar\" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações."
+        },
+        {
+          "id": "foco-visivel.references.2",
+          "type": "h3",
+          "text": "WCAG 2.2"
+        },
+        {
+          "id": "foco-visivel.references.3",
+          "type": "demo",
+          "text": "wcag"
+        },
+        {
+          "id": "foco-visivel.references.4",
+          "type": "h3",
+          "text": "O contorno precisa ter exatamente 2 pixels?"
+        },
+        {
+          "id": "foco-visivel.references.5",
+          "type": "p",
+          "text": "Não. O nível AA não determina uma espessura universal. No critério 2.4.13, a área que alcança o contraste exigido deve ser ao menos equivalente à de um perímetro de 2 pixels CSS do componente ou subcomponente sem foco, ressalvadas as exceções. Um contorno externo contínuo é uma das soluções."
+        },
+        {
+          "id": "foco-visivel.references.6",
+          "type": "h3",
+          "text": "Referências complementares"
+        },
+        {
+          "id": "foco-visivel.references.7",
+          "type": "demo",
+          "text": "resources"
+        }
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "id": "focus.indicator.color",
+      "type": "color",
+      "example": "#005FCC",
+      "purpose": "Cor principal"
+    },
+    {
+      "id": "focus.indicator.width",
+      "type": "dimension",
+      "example": "2px",
+      "purpose": "Espessura do contorno"
+    },
+    {
+      "id": "focus.indicator.offset",
+      "type": "dimension",
+      "example": "2px",
+      "purpose": "Distância até o componente"
+    },
+    {
+      "id": "focus.indicator.style",
+      "type": "strokeStyle",
+      "example": "solid",
+      "purpose": "Estilo do contorno"
+    },
+    {
+      "id": "focus.indicator.radius",
+      "type": "dimension",
+      "example": "6px",
+      "purpose": "Raio do indicador"
+    },
+    {
+      "id": "focus.indicator.colorInverse",
+      "type": "color",
+      "example": "#FFFFFF",
+      "purpose": "Cor para superfícies inversas"
+    },
+    {
+      "id": "focus.indicator.secondaryColor",
+      "type": "color",
+      "example": "#FFFFFF",
+      "purpose": "Cor do segundo contorno"
+    },
+    {
+      "id": "focus.indicator.secondaryWidth",
+      "type": "dimension",
+      "example": "2px",
+      "purpose": "Espessura do segundo contorno"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "focus.visibility",
+      "guidance": "Identifique o controle que receberá a ação."
+    },
+    {
+      "id": "focus.persistence",
+      "guidance": "Mantenha a indicação enquanto o foco de teclado permanecer no elemento."
+    },
+    {
+      "id": "focus.clipping",
+      "guidance": "Evite recortar o indicador."
+    },
+    {
+      "id": "focus.obscuration",
+      "guidance": "Mantenha o controle livre de sobreposições."
+    },
+    {
+      "id": "focus.stateCombination",
+      "guidance": "Preserve os estados simultâneos."
+    },
+    {
+      "id": "focus.forcedColors",
+      "guidance": "Preserve a indicação em modos de cores forçadas."
+    }
+  ],
+  "references": [
+    {
+      "id": "non-text-contrast",
+      "group": "wcag",
+      "title": "1.4.11 · AA · Contraste não textual — 3:1 em relação às cores adjacentes para a informação visual necessária à identificação do estado, quando aplicável.",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+    },
+    {
+      "id": "focus-visible",
+      "group": "wcag",
+      "title": "2.4.7 · AA · Foco visível — disponibilize uma modalidade de operação por teclado com indicador visível.",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"
+    },
+    {
+      "id": "focus-not-obscured-minimum",
+      "group": "wcag",
+      "title": "2.4.11 · AA · Foco não obscurecido (mínimo) — conteúdo criado pelo autor não pode ocultar totalmente o componente com foco.",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+    },
+    {
+      "id": "focus-not-obscured-enhanced",
+      "group": "wcag",
+      "title": "2.4.12 · AAA · Foco não obscurecido (aprimorado) — nenhuma parte do componente pode ficar oculta por conteúdo criado pelo autor.",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-enhanced.html"
+    },
+    {
+      "id": "focus-appearance",
+      "group": "wcag",
+      "title": "2.4.13 · AAA · Aparência do foco — avalie a área mínima e o contraste de 3:1 entre os mesmos pixels com e sem foco.",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html"
+    },
+    {
+      "id": "keyboard",
+      "group": "resources",
+      "title": "W3C — Developing a Keyboard Interface",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/"
+    },
+    {
+      "id": "dtcg",
+      "group": "resources",
+      "title": "Design Tokens Community Group — Format Module",
+      "url": "https://www.designtokens.org/tr/2025.10/format/"
+    },
+    {
+      "id": ":focus-visible",
+      "group": "resources",
+      "title": "MDN — :focus-visible",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible"
+    },
+    {
+      "id": ":focus",
+      "group": "resources",
+      "title": "MDN — :focus",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:focus"
+    },
+    {
+      "id": "@media/forced-colors",
+      "group": "resources",
+      "title": "MDN — @media/forced-colors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors"
+    }
+  ],
+  "componentRelations": [
+    {
+      "id": "foco-visivel.abas",
+      "componentId": "abas",
+      "relationship": "direct",
+      "guidance": "Diferencie o foco da seleção nas abas com ativação manual.",
+      "sourceIds": [
+        "abas.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.accordion",
+      "componentId": "accordion",
+      "relationship": "direct",
+      "guidance": "Destaque o cabeçalho acionável mesmo quando o painel estiver aberto.",
+      "sourceIds": [
+        "accordion.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.detalhes-mais-informacoes",
+      "componentId": "detalhes-mais-informacoes",
+      "relationship": "direct",
+      "guidance": "Mantenha o acionador identificável ao revelar ou ocultar detalhes.",
+      "sourceIds": [
+        "detalhes-mais-informacoes.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.modal",
+      "componentId": "modal",
+      "relationship": "contextual",
+      "guidance": "Mostre o foco dentro da janela e no destino de retorno ao fechar.",
+      "sourceIds": [
+        "modal.interaction-design.31"
+      ]
+    },
+    {
+      "id": "foco-visivel.tooltip-popover",
+      "componentId": "tooltip-popover",
+      "relationship": "conditional",
+      "guidance": "Preserve o foco visível no acionador e nos controles do popover, quando existirem.",
+      "sourceIds": [
+        "tooltip-popover.interaction-methods.19"
+      ]
+    },
+    {
+      "id": "foco-visivel.listas",
+      "componentId": "listas",
+      "relationship": "conditional",
+      "guidance": "Destaque os controles dos itens sem criar paradas nos textos estáticos.",
+      "sourceIds": [
+        "listas.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.tabelas",
+      "componentId": "tabelas",
+      "relationship": "conditional",
+      "guidance": "Identifique links, ações de linha e controles de ordenação.",
+      "sourceIds": [
+        "tabelas.interaction-design.27"
+      ]
+    },
+    {
+      "id": "foco-visivel.titulos",
+      "componentId": "titulos",
+      "relationship": "conditional",
+      "guidance": "Destaque controles dentro do título. Se o título receber foco após uma mudança de contexto, torne o destino perceptível.",
+      "sourceIds": [
+        "titulos.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.botao",
+      "componentId": "botao",
+      "relationship": "direct",
+      "guidance": "Mostre qual botão será acionado mesmo com o ponteiro sobre ele.",
+      "sourceIds": [
+        "botao.interaction-methods.16"
+      ]
+    },
+    {
+      "id": "foco-visivel.checkbox",
+      "componentId": "checkbox",
+      "relationship": "direct",
+      "guidance": "Preserve a marca de seleção ao destacar a caixa com foco.",
+      "sourceIds": [
+        "checkbox.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.radio-button",
+      "componentId": "radio-button",
+      "relationship": "direct",
+      "guidance": "Diferencie a opção com foco da indicação de escolha.",
+      "sourceIds": [
+        "radio-button.acceptance-criteria.12"
+      ]
+    },
+    {
+      "id": "foco-visivel.select",
+      "componentId": "select",
+      "relationship": "direct",
+      "guidance": "Identifique o campo fechado e a opção ativa na lista aberta.",
+      "sourceIds": [
+        "select.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.slider",
+      "componentId": "slider",
+      "relationship": "direct",
+      "guidance": "Mostre qual marcador pode ser ajustado, especialmente em intervalos.",
+      "sourceIds": [
+        "slider.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.switch",
+      "componentId": "switch",
+      "relationship": "direct",
+      "guidance": "Mostre o foco sem ocultar o estado ligado ou desligado.",
+      "sourceIds": [
+        "switch.designer-guide.6"
+      ]
+    },
+    {
+      "id": "foco-visivel.alertas",
+      "componentId": "alertas",
+      "relationship": "conditional",
+      "guidance": "Destaque links e botões sem deslocar o foco para uma mensagem informativa.",
+      "sourceIds": [
+        "alertas.interaction-design.27"
+      ]
+    },
+    {
+      "id": "foco-visivel.dialogs",
+      "componentId": "dialogs",
+      "relationship": "contextual",
+      "guidance": "Deixe evidente onde a interação começa e qual ação receberá o comando.",
+      "sourceIds": [
+        "dialogs.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.toasts",
+      "componentId": "toasts",
+      "relationship": "conditional",
+      "guidance": "Destaque ações disponíveis e evite encobrir o controle em uso.",
+      "sourceIds": [
+        "toasts.interaction-design.26"
+      ]
+    },
+    {
+      "id": "foco-visivel.breadcrumb",
+      "componentId": "breadcrumb",
+      "relationship": "direct",
+      "guidance": "Evidencie os links sem confundir o foco com a página atual.",
+      "sourceIds": [
+        "breadcrumb.interaction-methods.17"
+      ]
+    },
+    {
+      "id": "foco-visivel.carrossel",
+      "componentId": "carrossel",
+      "relationship": "direct",
+      "guidance": "Evite cortar o contorno dos controles nas bordas dos slides.",
+      "sourceIds": [
+        "carrossel.interaction-design.39"
+      ]
+    },
+    {
+      "id": "foco-visivel.drag-drop",
+      "componentId": "drag-drop",
+      "relationship": "conditional",
+      "guidance": "Destaque o item manipulável e os controles alternativos ao arraste.",
+      "sourceIds": [
+        "drag-drop.interaction-methods.18"
+      ]
+    },
+    {
+      "id": "foco-visivel.links",
+      "componentId": "links",
+      "relationship": "direct",
+      "guidance": "Identifique o link que será aberto, inclusive quando ocupar várias linhas.",
+      "sourceIds": [
+        "links.designer-guide.6"
+      ]
+    },
+    {
+      "id": "foco-visivel.menu",
+      "componentId": "menu",
+      "relationship": "direct",
+      "guidance": "Acompanhe visualmente o percurso entre itens e submenus.",
+      "sourceIds": [
+        "menu.designer-guide.6"
+      ]
+    },
+    {
+      "id": "foco-visivel.paginacao",
+      "componentId": "paginacao",
+      "relationship": "direct",
+      "guidance": "Diferencie o destino com foco da página atual antes e depois da mudança.",
+      "sourceIds": [
+        "paginacao.interaction-design.41"
+      ]
+    },
+    {
+      "id": "foco-visivel.input-text",
+      "componentId": "input-text",
+      "relationship": "direct",
+      "guidance": "Identifique o campo em edição mesmo quando já estiver preenchido.",
+      "sourceIds": [
+        "input-text.designer-guide.6"
+      ]
+    },
+    {
+      "id": "foco-visivel.input-email",
+      "componentId": "input-email",
+      "relationship": "direct",
+      "guidance": "Preserve o indicador quando houver erro no endereço informado.",
+      "sourceIds": [
+        "input-email.block.11"
+      ]
+    },
+    {
+      "id": "foco-visivel.input-search",
+      "componentId": "input-search",
+      "relationship": "direct",
+      "guidance": "Diferencie o campo e as ações de buscar e limpar.",
+      "sourceIds": [
+        "input-search.block.11"
+      ]
+    },
+    {
+      "id": "foco-visivel.input-password",
+      "componentId": "input-password",
+      "relationship": "direct",
+      "guidance": "Diferencie o campo do botão que exibe ou oculta a senha.",
+      "sourceIds": [
+        "input-password.designer-guide.6"
+      ]
+    },
+    {
+      "id": "foco-visivel.validacao-formularios",
+      "componentId": "validacao-formularios",
+      "relationship": "contextual",
+      "guidance": "Ao direcionar o foco ao resumo ou ao campo inválido, preserve a mensagem de erro.",
+      "sourceIds": [
+        "validacao-formularios.block.19"
+      ]
+    },
+    {
+      "id": "foco-visivel.tabbar",
+      "componentId": "tabbar",
+      "relationship": "direct",
+      "guidance": "Diferencie o destino atual do item com foco e evite encobrir controles com a barra.",
+      "sourceIds": [
+        "tabbar.block.20"
+      ]
+    },
+    {
+      "id": "foco-visivel.upload-arquivos",
+      "componentId": "upload-arquivos",
+      "relationship": "direct",
+      "guidance": "Evidencie as ações de selecionar, enviar e remover arquivos.",
+      "sourceIds": [
+        "upload-arquivos.gherkin-standard.15"
+      ]
+    },
+    {
+      "id": "foco-visivel.autocomplete",
+      "componentId": "autocomplete",
+      "relationship": "direct",
+      "guidance": "Quando o foco permanecer no campo, destaque separadamente a sugestão ativa.",
+      "sourceIds": [
+        "autocomplete.gherkin-standard.15"
+      ]
+    },
+    {
+      "id": "foco-visivel.datas-intervalos",
+      "componentId": "datas-intervalos",
+      "relationship": "direct",
+      "guidance": "Diferencie o dia em foco, a data atual e o intervalo escolhido.",
+      "sourceIds": [
+        "datas-intervalos.gherkin-standard.15"
+      ]
+    },
+    {
+      "id": "foco-visivel.carregamento-progresso",
+      "componentId": "carregamento-progresso",
+      "relationship": "conditional",
+      "guidance": "Preserve o foco na tarefa e destaque ações como cancelar ou tentar novamente.",
+      "sourceIds": [
+        "carregamento-progresso.designer-guide.7"
+      ]
+    },
+    {
+      "id": "foco-visivel.cards",
+      "componentId": "cards",
+      "relationship": "conditional",
+      "guidance": "Diferencie a ação principal do cartão das ações internas independentes.",
+      "sourceIds": [
+        "cards.21"
+      ]
+    },
+    {
+      "id": "foco-visivel.indicador-etapas",
+      "componentId": "indicador-etapas",
+      "relationship": "conditional",
+      "guidance": "Diferencie a etapa atual das etapas acionáveis. Evite paradas em segmentos informativos.",
+      "sourceIds": [
+        "indicador-etapas.gherkin-standard.15"
+      ]
+    },
+    {
+      "id": "foco-visivel.regioes-pagina",
+      "componentId": "regioes-pagina",
+      "relationship": "contextual",
+      "guidance": "Evite que regiões fixas escondam o controle com foco em telas menores.",
+      "sourceIds": [
+        "regioes-pagina.block.31"
+      ]
+    },
+    {
+      "id": "foco-visivel.layout-ordem-conteudo",
+      "componentId": "layout-ordem-conteudo",
+      "relationship": "contextual",
+      "guidance": "Preserve a localização visual do foco ao reorganizar colunas e ampliar a tela.",
+      "sourceIds": [
+        "layout-ordem-conteudo.designer-guide.10"
+      ]
+    },
+    {
+      "id": "foco-visivel.textarea",
+      "componentId": "textarea",
+      "relationship": "direct",
+      "guidance": "Preserve o foco na edição, no erro e na leitura de conteúdo somente para consulta.",
+      "sourceIds": [
+        "textarea.18"
+      ]
+    },
+    {
+      "id": "foco-visivel.chips-tags",
+      "componentId": "chips-tags",
+      "relationship": "conditional",
+      "guidance": "Diferencie seleção e remoção. Após remover um item, mostre onde o foco ficou.",
+      "sourceIds": [
+        "chips-tags.designer-guide.5"
+      ]
+    },
+    {
+      "id": "foco-visivel.estados-vazios",
+      "componentId": "estados-vazios",
+      "relationship": "conditional",
+      "guidance": "Destaque ações para iniciar uma tarefa ou limpar filtros, sem focar a ilustração.",
+      "sourceIds": [
+        "estados-vazios.designer-guide.7"
+      ]
+    },
+    {
+      "id": "foco-visivel.badge-status",
+      "componentId": "badge-status",
+      "relationship": "conditional",
+      "guidance": "Mantenha o foco no controle associado. Uma contagem estática não precisa de uma parada própria.",
+      "sourceIds": [
+        "badge-status.designer-guide.11"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "primitive": "color.blue.700",
+      "example": "#005FCC",
+      "semantic": "focus.indicator.color",
+      "component": "button.focus.color"
+    },
+    {
+      "primitive": "dimension.2",
+      "example": "2px",
+      "semantic": "focus.indicator.width",
+      "component": "tabs.focus.width"
+    },
+    {
+      "primitive": "dimension.2",
+      "example": "2px",
+      "semantic": "focus.indicator.offset",
+      "component": "checkbox.focus.offset"
+    },
+    {
+      "primitive": "color.neutral.0",
+      "example": "#FFFFFF",
+      "semantic": "focus.indicator.colorInverse",
+      "component": "input.focus.colorInverse"
+    }
+  ],
+  "keywords": [
+    "visible focus",
+    "focus visible",
+    "keyboard focus"
+  ]
+}

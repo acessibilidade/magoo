@@ -2,12 +2,15 @@
 
 - ID: `drag-drop`
 - Categoria: navegacao
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-drag-drop.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite mover e reorganizar elementos, considerando alternativas ao gesto de arrastar e soltar.
+[Foco visível](../fundamentos/foco-visivel.md) — Destaque o item manipulável e os controles alternativos ao arraste. [foco-visivel.drag-drop]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Ofereça controles que permitam mover sem arraste. [areas-de-interacao.drag-drop]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Indique a posição final em texto após reordenar. [movimento-e-preferencias.drag-drop]
 
 <!-- id: interaction-design -->
 ## Design de interação

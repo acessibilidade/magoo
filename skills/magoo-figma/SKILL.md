@@ -1,9 +1,15 @@
 ---
 name: magoo-figma
-description: Revise e documente componentes no Figma usando as orientações do Magoo em linguagem simples para designers. Use para decisões de interação, estados e anotações de comportamento; não para certificar acessibilidade ou implementar código.
+description: Consulte os fundamentos de interação e acessibilidade e seus tokens de design. Revise e documente componentes no Figma usando as orientações do Magoo em linguagem simples para designers. Use para decisões de interação, estados e anotações de comportamento; não para certificar acessibilidade ou implementar código.
 ---
 
 # Magoo no Figma
+
+Em toda consulta, inclusive buscas e resumos, mostre este aviso uma única vez no idioma da pessoa, antes do crédito da fonte.
+
+> As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.
+
+Para Foco visível, Áreas de interação, Cores e contraste, Estados e feedback, Movimento e preferências e Tempo de interação, consulte `search_foundations` e use o ID retornado em `get_foundation`, `get_design_tokens` ou `get_related_components`. Para partir do componente, passe o ID dele a `get_component_foundations`. Se o MCP não oferecer essas ferramentas, informe a limitação. Diferencie exemplos de tokens, padrões de comportamento e requisitos WCAG. Preserve IDs, condições, versão e autoria.
 
 Transforme orientações educacionais de Marcelo Sales em decisões concretas de design. Consulte a versão e a quantidade de componentes na fonte disponível. Descubra os IDs e a cobertura disponíveis na fonte efetivamente consultada; um MCP antigo pode não conter os guias. Não invente cobertura.
 

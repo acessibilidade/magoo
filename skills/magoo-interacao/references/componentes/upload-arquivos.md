@@ -2,12 +2,15 @@
 
 - ID: `upload-arquivos`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/upload-arquivos.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite selecionar, enviar e gerenciar arquivos, com limites, estados e recuperação de falhas claros.
+[Foco visível](../fundamentos/foco-visivel.md) — Evidencie as ações de selecionar, enviar e remover arquivos. [foco-visivel.upload-arquivos]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Indique o resultado por arquivo e permita nova tentativa. [estados-e-feedback.upload-arquivos]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Permita acompanhar a espera e recuperar falhas sem repetir todo o envio. [tempo-de-interacao.upload-arquivos]
 
 <!-- id: interaction-design -->
 ## Design de interação

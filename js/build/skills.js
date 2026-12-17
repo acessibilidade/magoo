@@ -1,3 +1,4 @@
+import { foundations, foundationsFor } from "../lib/foundations.js";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { crc32, deflateRawSync, inflateRawSync } from "node:zlib";
@@ -161,6 +162,10 @@ export function componentMarkdown(component) {
     "- Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.",
     "",
     `Resumo: ${component.summary}`,
+    ...foundationsFor(component.id).map(
+      (f) =>
+        `[${f.name}](../fundamentos/${f.id}.md) — ${f.relation.guidance} [${f.relation.id}]`,
+    ),
   ].join("\n");
   const sections = component.sections
     .map(
@@ -189,6 +194,11 @@ export function catalogMarkdown(
     "# Catálogo Magoo",
     "",
     `Versão do conteúdo nesta cópia: ${contentCatalog.contentVersion}. Autoria: ${contentCatalog.author}.`,
+    "",
+    "## Fundamentos",
+    ...foundations.map(
+      (f) => `- ${f.name} (\`${f.id}\`) em references/fundamentos/${f.id}.md`,
+    ),
     "",
     "Use os IDs abaixo para abrir references/componentes/<id>.md.",
     "",
@@ -300,6 +310,48 @@ export function readZipEntries(buffer) {
   return entries;
 }
 
+export function foundationMarkdown(foundation) {
+  const md = [
+    `# ${foundation.name}`,
+    `${foundation.author} · Magoo ${foundation.contentVersion} · ${foundation.source.originalUrl}`,
+    foundation.summary,
+  ];
+  for (const section of foundation.sections) {
+    md.push("## " + section.title);
+    for (const b of section.blocks) {
+      const prefix = { h3: "### ", h4: "#### ", li: "- ", step: "1. ", p: "" };
+      if (b.type === "notice")
+        md.push(`<!-- id: ${b.id} -->\n**${b.label}** ${b.text}`);
+      else if (b.type !== "demo")
+        md.push(`<!-- id: ${b.id} -->\n${prefix[b.type]}${b.text}`);
+      else if (b.text === "tokens")
+        for (const t of foundation.tokens)
+          md.push(
+            `- \`${t.id}\` (${t.type}) — ${t.purpose}. Exemplo: ${t.example}`,
+          );
+      else if (b.text === "aliases")
+        for (const a of foundation.aliases)
+          md.push(
+            `- ${a.primitive} (${a.example}) → ${a.semantic} → ${a.component}`,
+          );
+      else if (b.text === "patterns")
+        for (const p of foundation.patterns)
+          md.push(`- ${p.id} — ${p.guidance}`);
+      else if (b.text === "relations")
+        for (const r of foundation.componentRelations)
+          md.push(
+            `- ${r.name} (${r.componentId}, ${r.relationship}) — ${r.guidance} [${r.id}, ${r.sourceIds.join(", ")}]`,
+          );
+      else
+        for (const ref of foundation.references.filter(
+          (r) => r.group === b.text,
+        ))
+          md.push(`- [${ref.title}](${ref.url})`);
+    }
+  }
+  return md.join("\n\n") + "\n";
+}
+
 export async function writeSkillReferences({
   outputRoot = root,
   entries = components,
@@ -317,6 +369,16 @@ export async function writeSkillReferences({
   }
   const catalogMd = catalogMarkdown(entries, contentCatalog);
   await writeFile(new URL("catalogo.md", refsDir), catalogMd);
+  const foundationFiles = [];
+  await mkdir(new URL("references/fundamentos/", skillDir), {
+    recursive: true,
+  });
+  for (const f of foundations) {
+    const path = `references/fundamentos/${f.id}.md`;
+    const content = foundationMarkdown(f);
+    await writeFile(new URL(path, skillDir), content);
+    foundationFiles.push({ name: "magoo-interacao/" + path, content });
+  }
   const componentFiles = [];
   for (const component of entries) {
     const md = componentMarkdown(component);
@@ -354,12 +416,25 @@ export async function writeSkillReferences({
   const licenseText = await readFile(new URL("LICENSE", root), "utf8");
   const downloadsDir = new URL("downloads/", outputRoot);
   await mkdir(downloadsDir, { recursive: true });
+  const figmaFiles = [];
+  for (const path of ["SKILL.md", "agents/openai.yaml", "LICENSE"]) {
+    const source = path === "LICENSE" ? path : `skills/magoo-figma/${path}`;
+    figmaFiles.push({
+      name: `magoo-figma/${path}`,
+      content: await readFile(new URL(source, root), "utf8"),
+    });
+  }
+  await writeFile(
+    new URL("magoo-figma.zip", downloadsDir),
+    createZipArchive(figmaFiles),
+  );
   const zipBuffer = createZipArchive([
     { name: "magoo-interacao/SKILL.md", content: updatedSkillText },
     {
       name: "magoo-interacao/references/catalogo.md",
       content: catalogMd,
     },
+    ...foundationFiles,
     ...componentFiles,
     { name: "magoo-interacao/LICENSE", content: licenseText },
   ]);

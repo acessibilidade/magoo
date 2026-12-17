@@ -2,12 +2,15 @@
 
 - ID: `slider`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-slider.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite ajustar um valor dentro de um intervalo por meio de um controle deslizante.
+[Foco visível](../fundamentos/foco-visivel.md) — Mostre qual marcador pode ser ajustado, especialmente em intervalos. [foco-visivel.slider]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Facilite o ajuste do marcador com toque. [areas-de-interacao.slider]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Exponha o valor atual e a unidade de medida. [estados-e-feedback.slider]
 
 <!-- id: interaction-design -->
 ## Design de interação

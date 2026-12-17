@@ -2,12 +2,14 @@
 
 - ID: `tabbar`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/estrutura/tabbar.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Barra de acesso às principais áreas de uma interface, com indicação do destino atual e navegação consistente.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie o destino atual do item com foco e evite encobrir controles com a barra. [foco-visivel.tabbar]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Reserve espaço para cada destino mesmo com rótulos longos. [areas-de-interacao.tabbar]
 
 <!-- id: interaction-design -->
 ## Design de interação

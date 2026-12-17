@@ -2,12 +2,14 @@
 
 - ID: `listas`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-listas.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Organizam conjuntos de informações e comunicam relações entre seus itens.
+[Foco visível](../fundamentos/foco-visivel.md) — Destaque os controles dos itens sem criar paradas nos textos estáticos. [foco-visivel.listas]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Informe o resultado ao remover ou reordenar um item. [estados-e-feedback.listas]
 
 <!-- id: interaction-design -->
 ## Design de interação

@@ -1,0 +1,596 @@
+{
+  "id": "areas-de-interacao",
+  "name": "Áreas de interação",
+  "path": "fundamentos/areas-de-interacao.html",
+  "summary": "Como dimensionar e separar alvos para que a pessoa acione o controle pretendido com toque, mouse ou caneta.",
+  "author": "Marcelo Sales",
+  "contentVersion": "1.9.0",
+  "source": {
+    "originalUrl": "https://magoo.cc/pt-br/fundamentos/areas-de-interacao.html"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Visão geral",
+      "blocks": [
+        {
+          "id": "areas-de-interacao.overview.1",
+          "type": "h3",
+          "text": "Onde a ação acontece?"
+        },
+        {
+          "id": "areas-de-interacao.overview.2",
+          "type": "p",
+          "text": "O alvo inclui toda a região que aceita o acionamento. Um ícone de 16 pixels pode ficar dentro de um botão de 44 pixels. Já o espaço vazio entre dois botões só conta como alvo se realmente responder à ação."
+        },
+        {
+          "id": "areas-de-interacao.overview.3",
+          "type": "h3",
+          "text": "Quem se beneficia?"
+        },
+        {
+          "id": "areas-de-interacao.overview.4",
+          "type": "p",
+          "text": "Alvos maiores e separados ajudam quem tem tremores, usa a interface com uma só mão ou encontra dificuldade para apontar com precisão. A proximidade entre excluir e editar aumenta o custo de um engano."
+        },
+        {
+          "id": "areas-de-interacao.overview.5",
+          "type": "h3",
+          "text": "Qual é a medida de referência?"
+        },
+        {
+          "id": "areas-de-interacao.overview.6",
+          "type": "p",
+          "text": "Nas WCAG 2.2, o critério 2.5.8 (AA) considera 24 × 24 pixels CSS, com exceções. O critério 2.5.5 (AAA) considera 44 × 44 pixels CSS e tem suas próprias exceções. Escolha a meta de projeto conforme a tarefa e o dispositivo."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design de interação",
+      "blocks": [
+        {
+          "id": "areas-de-interacao.design.1",
+          "type": "h3",
+          "text": "Guia rápido para designers"
+        },
+        {
+          "id": "areas-de-interacao.design.2",
+          "type": "p",
+          "text": "Desenhe o limite do ícone, o limite acionável e o espaço até o próximo alvo em camadas separadas. Em telas estreitas, permita que os controles mudem de linha antes de reduzir a área ativa."
+        },
+        {
+          "id": "areas-de-interacao.design.3",
+          "type": "h3",
+          "text": "1. Mesmo ícone, alvos diferentes"
+        },
+        {
+          "id": "areas-de-interacao.design.4",
+          "type": "p",
+          "text": "Mude a dimensão dos botões e ajuste a quantidade. Experimente acionar o espaço interno perto das bordas. O ícone mantém o mesmo tamanho."
+        },
+        {
+          "id": "areas-de-interacao.design.5",
+          "type": "demo",
+          "text": "targets"
+        },
+        {
+          "id": "areas-de-interacao.design.6",
+          "type": "h3",
+          "text": "2. Rótulo acionável"
+        },
+        {
+          "id": "areas-de-interacao.design.7",
+          "type": "p",
+          "text": "Toque no texto da opção ou na caixa. Em seguida, use `Tab` e `Espaço` para comparar o percurso por teclado. O conjunto oferece uma única parada."
+        },
+        {
+          "id": "areas-de-interacao.design.8",
+          "type": "demo",
+          "text": "label"
+        },
+        {
+          "id": "areas-de-interacao.design.9",
+          "type": "h3",
+          "text": "O que registrar"
+        },
+        {
+          "id": "areas-de-interacao.design.10",
+          "type": "li",
+          "text": "Anote as dimensões reais por variante e a separação entre ações adjacentes."
+        },
+        {
+          "id": "areas-de-interacao.design.11",
+          "type": "li",
+          "text": "Identifique quais áreas acionam o mesmo destino e quais executam ações independentes."
+        }
+      ]
+    },
+    {
+      "id": "tokens",
+      "title": "Design Tokens",
+      "blocks": [
+        {
+          "id": "areas-de-interacao.tokens.1",
+          "type": "h3",
+          "text": "Tokens semânticos sugeridos"
+        },
+        {
+          "id": "areas-de-interacao.tokens.notice",
+          "type": "p",
+          "text": "Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG."
+        },
+        {
+          "id": "areas-de-interacao.tokens.3",
+          "type": "demo",
+          "text": "tokens"
+        },
+        {
+          "id": "areas-de-interacao.tokens.4",
+          "type": "h3",
+          "text": "Do valor básico ao componente"
+        },
+        {
+          "id": "areas-de-interacao.tokens.5",
+          "type": "p",
+          "text": "Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão."
+        },
+        {
+          "id": "areas-de-interacao.tokens.6",
+          "type": "demo",
+          "text": "aliases"
+        },
+        {
+          "id": "areas-de-interacao.tokens.7",
+          "type": "h3",
+          "text": "Regras de comportamento do Magoo"
+        },
+        {
+          "id": "areas-de-interacao.tokens.8",
+          "type": "p",
+          "text": "Estas orientações complementam os tokens e não são tipos do DTCG."
+        },
+        {
+          "id": "areas-de-interacao.tokens.9",
+          "type": "demo",
+          "text": "patterns"
+        }
+      ]
+    },
+    {
+      "id": "acceptance-criteria",
+      "title": "Gherkin",
+      "blocks": [
+        {
+          "id": "areas-de-interacao.acceptance-criteria.1",
+          "type": "p",
+          "text": "Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade."
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.2",
+          "type": "h3",
+          "text": "Cenário: Ajustar uma quantidade"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.3",
+          "type": "h4",
+          "text": "Navegação por teclado"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.4",
+          "type": "step",
+          "text": "DADO que há uma quantidade disponível"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.5",
+          "type": "step",
+          "text": "QUANDO uso `Tab` e aciono Aumentar com `Enter`"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.6",
+          "type": "step",
+          "text": "ENTÃO VEJO a quantidade aumentar em uma unidade"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.7",
+          "type": "h4",
+          "text": "Leitor de telas para desktop"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.8",
+          "type": "step",
+          "text": "DADO que estou no controle de quantidade"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.9",
+          "type": "step",
+          "text": "QUANDO percorro os dois botões"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.10",
+          "type": "step",
+          "text": "ENTÃO OUÇO nomes distintos para diminuir e aumentar"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.11",
+          "type": "h4",
+          "text": "Leitor de telas para dispositivos móveis"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.12",
+          "type": "step",
+          "text": "DADO que localizei Aumentar"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.13",
+          "type": "step",
+          "text": "QUANDO ativo com `toque duplo`"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.14",
+          "type": "step",
+          "text": "ENTÃO OUÇO a nova quantidade"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.15",
+          "type": "h4",
+          "text": "Cenário: Acionar o rótulo"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.16",
+          "type": "step",
+          "text": "DADO que a caixa está desmarcada"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.17",
+          "type": "step",
+          "text": "QUANDO toco no texto associado"
+        },
+        {
+          "id": "areas-de-interacao.acceptance-criteria.18",
+          "type": "step",
+          "text": "ENTÃO VEJO somente essa caixa marcada"
+        }
+      ]
+    },
+    {
+      "id": "considerations",
+      "title": "Pontos de atenção",
+      "blocks": [
+        {
+          "id": "areas-de-interacao.considerations.1",
+          "type": "h3",
+          "text": "Como avaliar o espaçamento?"
+        },
+        {
+          "id": "areas-de-interacao.considerations.2",
+          "type": "p",
+          "text": "Na exceção de espaçamento do critério 2.5.8, centralize um círculo de 24 pixels CSS de diâmetro na caixa delimitadora de cada alvo menor. O círculo não pode intersectar outro alvo nem o círculo de outro alvo menor. Uma distância fixa entre ícones não resolve todos os casos."
+        },
+        {
+          "id": "areas-de-interacao.considerations.3",
+          "type": "p",
+          "text": "Examine também as exceções de controle equivalente, conteúdo em linha, controle definido pelo agente de usuário e apresentação essencial. A exceção de espaçamento não se aplica ao critério 2.5.5."
+        },
+        {
+          "id": "areas-de-interacao.considerations.4",
+          "type": "h3",
+          "text": "Na implementação"
+        },
+        {
+          "id": "areas-de-interacao.considerations.5",
+          "type": "li",
+          "text": "Meça a área acionável em pixels CSS. Teste centro, bordas e intervalos com ponteiro e toque. A margem externa não amplia o botão."
+        },
+        {
+          "id": "areas-de-interacao.considerations.6",
+          "type": "li",
+          "text": "Associe o rótulo ao controle e preserve uma única ativação. Verifique se camadas transparentes interceptam ações vizinhas."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Componentes relacionados",
+      "blocks": [
+        {
+          "id": "areas-de-interacao.related.1",
+          "type": "p",
+          "text": "A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco."
+        },
+        {
+          "id": "areas-de-interacao.related.2",
+          "type": "demo",
+          "text": "relations"
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Referências",
+      "blocks": [
+        {
+          "id": "areas-de-interacao.references.1",
+          "type": "p",
+          "text": "Consulte as referências de Áreas de interação e verifique as condições e exceções de cada critério."
+        },
+        {
+          "id": "areas-de-interacao.references.2",
+          "type": "notice",
+          "label": "Importante:",
+          "text": "A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material."
+        },
+        {
+          "id": "areas-de-interacao.references.3",
+          "type": "notice",
+          "label": "Isenção de responsabilidade:",
+          "text": "Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de \"copiar\" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações."
+        },
+        {
+          "id": "areas-de-interacao.references.4",
+          "type": "h3",
+          "text": "WCAG 2.2"
+        },
+        {
+          "id": "areas-de-interacao.references.5",
+          "type": "demo",
+          "text": "wcag"
+        },
+        {
+          "id": "areas-de-interacao.references.6",
+          "type": "h3",
+          "text": "Referências complementares"
+        },
+        {
+          "id": "areas-de-interacao.references.7",
+          "type": "demo",
+          "text": "resources"
+        }
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "id": "target.size.minimum",
+      "type": "dimension",
+      "example": "24px",
+      "purpose": "Referência de tamanho mínimo AA, sujeita a exceções"
+    },
+    {
+      "id": "target.size.comfortable",
+      "type": "dimension",
+      "example": "44px",
+      "purpose": "Meta para uso frequente"
+    },
+    {
+      "id": "target.gap",
+      "type": "dimension",
+      "example": "8px",
+      "purpose": "Distância inicial entre controles"
+    },
+    {
+      "id": "target.icon.size",
+      "type": "dimension",
+      "example": "16px",
+      "purpose": "Dimensão visual do ícone"
+    },
+    {
+      "id": "target.padding.inline",
+      "type": "dimension",
+      "example": "14px",
+      "purpose": "Preenchimento interno em cada lateral"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "target.hitTest",
+      "guidance": "Confira onde cada acionamento produz efeito."
+    },
+    {
+      "id": "target.separation",
+      "guidance": "Evite áreas sobrepostas entre ações diferentes."
+    },
+    {
+      "id": "target.alternative",
+      "guidance": "Ofereça uma ação simples para operações de arraste."
+    }
+  ],
+  "aliases": [
+    {
+      "primitive": "size.24",
+      "example": "24px",
+      "semantic": "target.size.minimum",
+      "component": "toolbar.target.size"
+    },
+    {
+      "primitive": "size.44",
+      "example": "44px",
+      "semantic": "target.size.comfortable",
+      "component": "button.target.size"
+    },
+    {
+      "primitive": "space.8",
+      "example": "8px",
+      "semantic": "target.gap",
+      "component": "pagination.gap"
+    }
+  ],
+  "references": [
+    {
+      "id": "target-size-minimum",
+      "group": "wcag",
+      "title": "2.5.8 · AA · Tamanho do alvo (mínimo)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
+    },
+    {
+      "id": "target-size-enhanced",
+      "group": "wcag",
+      "title": "2.5.5 · AAA · Tamanho do alvo (aprimorado)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html"
+    },
+    {
+      "id": "dragging-movements",
+      "group": "wcag",
+      "title": "2.5.7 · AA · Movimentos de arraste",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
+    },
+    {
+      "id": "dtcg",
+      "group": "resources",
+      "title": "Design Tokens Community Group — Format Module",
+      "url": "https://www.designtokens.org/tr/2025.10/format/"
+    }
+  ],
+  "componentRelations": [
+    {
+      "id": "areas-de-interacao.botao",
+      "componentId": "botao",
+      "relationship": "direct",
+      "guidance": "Amplie o botão sem precisar ampliar o ícone.",
+      "sourceIds": [
+        "botao.designer-guide.12"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.checkbox",
+      "componentId": "checkbox",
+      "relationship": "direct",
+      "guidance": "Inclua o texto da opção no alvo da caixa.",
+      "sourceIds": [
+        "checkbox.interaction-design.20"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.radio-button",
+      "componentId": "radio-button",
+      "relationship": "direct",
+      "guidance": "Separe as linhas para evitar a escolha de outra opção.",
+      "sourceIds": [
+        "radio-button.interaction-design.20"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.switch",
+      "componentId": "switch",
+      "relationship": "direct",
+      "guidance": "Permita alternar pelo rótulo associado.",
+      "sourceIds": [
+        "switch.interaction-design.20"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.slider",
+      "componentId": "slider",
+      "relationship": "direct",
+      "guidance": "Facilite o ajuste do marcador com toque.",
+      "sourceIds": [
+        "slider.interaction-design.20"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.select",
+      "componentId": "select",
+      "relationship": "direct",
+      "guidance": "Preserve o alvo do campo inteiro ao exibir o ícone de abertura.",
+      "sourceIds": [
+        "select.interaction-design.20"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.accordion",
+      "componentId": "accordion",
+      "relationship": "direct",
+      "guidance": "Faça o cabeçalho acionável responder além do ícone.",
+      "sourceIds": [
+        "accordion.interaction-design.20"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.paginacao",
+      "componentId": "paginacao",
+      "relationship": "direct",
+      "guidance": "Separe números e controles de avanço.",
+      "sourceIds": [
+        "paginacao.interaction-design.23"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.tabbar",
+      "componentId": "tabbar",
+      "relationship": "direct",
+      "guidance": "Reserve espaço para cada destino mesmo com rótulos longos.",
+      "sourceIds": [
+        "tabbar.block.15"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.input-password",
+      "componentId": "input-password",
+      "relationship": "direct",
+      "guidance": "Separe o botão de revelar senha da área de edição.",
+      "sourceIds": [
+        "input-password.block.14"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.input-search",
+      "componentId": "input-search",
+      "relationship": "direct",
+      "guidance": "Diferencie o alvo de limpar do alvo de pesquisar.",
+      "sourceIds": [
+        "input-search.block.14"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.chips-tags",
+      "componentId": "chips-tags",
+      "relationship": "conditional",
+      "guidance": "Separe remoção e seleção quando ambas existirem.",
+      "sourceIds": [
+        "chips-tags.designer-guide.11"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.cards",
+      "componentId": "cards",
+      "relationship": "conditional",
+      "guidance": "Preserve alvos independentes para as ações internas.",
+      "sourceIds": [
+        "cards.designer-guide.3"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.links",
+      "componentId": "links",
+      "relationship": "conditional",
+      "guidance": "Avalie a exceção de texto em linha conforme o contexto.",
+      "sourceIds": [
+        "links.designer-guide.6"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.drag-drop",
+      "componentId": "drag-drop",
+      "relationship": "direct",
+      "guidance": "Ofereça controles que permitam mover sem arraste.",
+      "sourceIds": [
+        "drag-drop.designer-guide.4"
+      ]
+    },
+    {
+      "id": "areas-de-interacao.layout-ordem-conteudo",
+      "componentId": "layout-ordem-conteudo",
+      "relationship": "contextual",
+      "guidance": "Confira a separação dos alvos após a reorganização em uma coluna.",
+      "sourceIds": [
+        "layout-ordem-conteudo.designer-guide.4"
+      ]
+    }
+  ],
+  "keywords": [
+    "target size",
+    "target areas",
+    "hit area",
+    "tamanho do alvo"
+  ]
+}

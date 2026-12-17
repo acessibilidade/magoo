@@ -134,7 +134,7 @@
           <label for="componente">Qual componente você quer explorar?</label>
           <div class="picker-row">
             <div class="select-control">
-              <select id="componente" name="componente" required="">
+              <select class="combo" id="componente" name="componente" required="">
                 <option value="">Selecione um componente</option>
                 <optgroup label="Estrutura">
                   <option value="/pt-br/componentes/estrutura/tabbar.html">Tabbar</option>
@@ -188,7 +188,6 @@
                   <option value="/pt-br/componentes/formularios/textarea.html">Textarea</option>
                 </optgroup>
               </select>
-              <span class="material-icons select-arrow notranslate" aria-hidden="true" translate="no"> expand_more </span>
             </div>
             <button type="submit">
               Explorar
@@ -213,12 +212,60 @@
             <p class="library-introduction">A interação dos componentes tem impacto direto na acessibilidade. Compreenda melhor o design de interação, os métodos de interagir, os pontos de atenção e como construir critérios de aceite adequados ao desenvolvimento mais assertivo de componentes.</p>
           </div>
         </div>
+        <section class="foundation-link" aria-labelledby="foundation-title">
+          <h3 id="foundation-title">Fundamentos</h3>
+          <ul>
+            <li>
+              <span class="material-icons notranslate" aria-hidden="true" translate="no">filter_center_focus</span>
+              <div>
+                <a href="/pt-br/fundamentos/foco-visivel.html">Foco visível</a>
+                <p>Identifique onde está o foco do teclado.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons notranslate" aria-hidden="true" translate="no">touch_app</span>
+              <div>
+                <a href="/pt-br/fundamentos/areas-de-interacao.html">Áreas de interação</a>
+                <p>Defina o tamanho e o espaço entre controles.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons notranslate" aria-hidden="true" translate="no">contrast</span>
+              <div>
+                <a href="/pt-br/fundamentos/cores-e-contraste.html">Cores e contraste</a>
+                <p>Compare as cores do texto e do fundo.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons notranslate" aria-hidden="true" translate="no">feedback</span>
+              <div>
+                <a href="/pt-br/fundamentos/estados-e-feedback.html">Estados e feedback</a>
+                <p>Mostre o que mudou após cada ação.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons notranslate" aria-hidden="true" translate="no">motion_photos_off</span>
+              <div>
+                <a href="/pt-br/fundamentos/movimento-e-preferencias.html">Movimento e preferências</a>
+                <p>Adapte as animações às preferências de quem usa a interface.</p>
+              </div>
+            </li>
+            <li>
+              <span class="material-icons notranslate" aria-hidden="true" translate="no">timer</span>
+              <div>
+                <a href="/pt-br/fundamentos/tempo-de-interacao.html">Tempo de interação</a>
+                <p>Dê tempo para ler, decidir e agir.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <h3 class="components-title">Componentes</h3>
         <div class="categories">
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> view_quilt </span>
-            <h3>
+            <h4>
               <a href="/pt-br/categorias/estrutura.html">Estrutura<span class="material-icons notranslate" aria-hidden="true" translate="no">north_east</span></a>
-            </h3>
+            </h4>
             <ul>
               <li>
                 <a href="/pt-br/componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo<span class="material-icons notranslate" aria-hidden="true" translate="no">north_east</span></a>
@@ -248,9 +295,9 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> chat_bubble_outline </span>
-            <h3>
+            <h4>
               <a href="/pt-br/categorias/mensagens.html">Mensagens<span class="material-icons notranslate" aria-hidden="true" translate="no">north_east</span></a>
-            </h3>
+            </h4>
             <ul>
               <li>
                 <a href="/pt-br/componentes/mensagens/alertas.html">Alertas<span class="material-icons notranslate" aria-hidden="true" translate="no"> north_east </span></a>
@@ -277,9 +324,9 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> near_me </span>
-            <h3>
+            <h4>
               <a href="/pt-br/categorias/navegacao.html">Navegação<span class="material-icons notranslate" aria-hidden="true" translate="no">north_east</span></a>
-            </h3>
+            </h4>
             <ul>
               <li>
                 <a href="/pt-br/componentes/navegacao/breadcrumb.html">Breadcrumb<span class="material-icons notranslate" aria-hidden="true" translate="no"> north_east </span></a>
@@ -306,9 +353,9 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> layers </span>
-            <h3>
+            <h4>
               <a href="/pt-br/categorias/elementos-ocultos.html">Elementos ocultos<span class="material-icons notranslate" aria-hidden="true" translate="no">north_east</span></a>
-            </h3>
+            </h4>
             <ul>
               <li>
                 <a href="/pt-br/componentes/elementos-ocultos/accordion.html">Accordion<span class="material-icons notranslate" aria-hidden="true" translate="no"> north_east </span></a>
@@ -329,9 +376,9 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> tune </span>
-            <h3>
+            <h4>
               <a href="/pt-br/categorias/formularios.html">Formulários<span class="material-icons notranslate" aria-hidden="true" translate="no">north_east</span></a>
-            </h3>
+            </h4>
             <ul>
               <li>
                 <a href="/pt-br/componentes/formularios/botao.html">Botão<span class="material-icons notranslate" aria-hidden="true" translate="no"> north_east </span></a>
@@ -379,7 +426,7 @@
           </section>
         </div>
         <div class="version-history">
-          <p class="material-version">Versão do material: 1.8.0</p>
+          <p class="material-version">Versão do material: 1.9.0</p>
           <button class="changelog-trigger" type="button" aria-haspopup="dialog" aria-controls="changelog" hidden="">
             Acessar registro de alterações
             <span class="sr-only"> (abre uma janela com conteúdo adicional nesta mesma página) </span>
@@ -398,6 +445,14 @@
           </div>
           <p id="changelog-description">Alterações do material, da mais recente para a mais antiga.</p>
           <div class="changelog-entries" role="region" aria-label="Histórico de versões" tabindex="0">
+            <section class="changelog-entry" aria-labelledby="version-1-9-0">
+              <h3 id="version-1-9-0">Versão 1.9.0</h3>
+              <ul>
+                <li>Adiciona seis fundamentos de acessibilidade com exemplos interativos, tokens, cenários Gherkin e relações com os 41 componentes para consulta no site, no MCP e nas skills.</li>
+                <li>Inclui uma calculadora de contraste com resultados das WCAG e do APCA e prévia de tamanhos e pesos de fonte.</li>
+                <li>Explica os limites das orientações automatizadas e a importância da revisão profissional em acessibilidade.</li>
+              </ul>
+            </section>
             <section class="changelog-entry" aria-labelledby="version-1-8-0">
               <h3 id="version-1-8-0">Versão 1.8.0</h3>
               <ul>
@@ -737,7 +792,7 @@
             </ol>
             <h4>Como saber se está pronto</h4>
             <p>Peça ao assistente para confirmar que encontra a skill, consulta o Magoo e consegue ler o componente do link. Se algo faltar, ele deve explicar qual conexão precisa de ajuste. Para escrever anotações no Figma, peça essa ação e indique o arquivo de destino.</p>
-            <p class="figma-availability">Os guias dos 41 componentes fazem parte da versão 1.8.0. Ao configurar o Magoo, use a versão indicada nesta página e peça ao assistente para confirmar a versão consultada. Conexões antigas precisam ser atualizadas e reiniciadas.</p>
+            <p class="figma-availability">Os guias dos 41 componentes fazem parte da versão 1.9.0. Ao configurar o Magoo, use a versão indicada nesta página e peça ao assistente para confirmar a versão consultada. Conexões antigas precisam ser atualizadas e reiniciadas.</p>
           </article>
           <div class="native-skill-column">
             <aside class="context-card native-skill-guide" aria-labelledby="native-skill-title">
@@ -838,12 +893,12 @@
             <div>
               <dt>Argumentos</dt>
               <dd>
-                <code>-y @acessibilidade/magoo-mcp@1.8.0</code>
+                <code>-y @acessibilidade/magoo-mcp@1.9.0</code>
                 <p>
                   Se o aplicativo pedir argumentos separados, adicione
                   <code>-y</code>
                   e
-                  <code>@acessibilidade/magoo-mcp@1.8.0</code>
+                  <code>@acessibilidade/magoo-mcp@1.9.0</code>
                   como dois itens.
                 </p>
               </dd>
@@ -978,7 +1033,7 @@
               </h3>
             </dt>
             <dd id="faq-answer-7" aria-labelledby="faq-trigger-7">
-              <p>Registre o componente, a URL, a versão consultada e a data. Ao adotar uma nova versão, revise as diferenças e os testes do seu sistema. A configuração MCP apresentada fixa a versão 1.8.0 e não troca automaticamente para uma versão futura.</p>
+              <p>Registre o componente, a URL, a versão consultada e a data. Ao adotar uma nova versão, revise as diferenças e os testes do seu sistema. A configuração MCP apresentada fixa a versão 1.9.0 e não troca automaticamente para uma versão futura.</p>
             </dd>
           </div>
           <div class="faq-item">
@@ -992,6 +1047,19 @@
             </dt>
             <dd id="faq-answer-8" aria-labelledby="faq-trigger-8">
               <p>Envie dicas, sugestões, melhorias para o e-mail oi@tudoeacessibilidade.com.br informando no assunto o projeto Magoo.</p>
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt>
+              <h3>
+                <button class="faq-trigger" id="faq-trigger-9" type="button" aria-expanded="true" aria-controls="faq-answer-9">
+                  O Magoo resolve meus problemas de acessibilidade sozinho?
+                  <span class="material-icons notranslate" translate="no" aria-hidden="true"> remove </span>
+                </button>
+              </h3>
+            </dt>
+            <dd id="faq-answer-9" aria-labelledby="faq-trigger-9">
+              <p>Não. As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.</p>
             </dd>
           </div>
         </dl>

@@ -1,0 +1,637 @@
+{
+  "id": "estados-e-feedback",
+  "name": "Estados e feedback",
+  "path": "fundamentos/estados-e-feedback.html",
+  "summary": "Como mostrar o que está disponível, o que mudou e qual ação a pessoa pode realizar em seguida.",
+  "author": "Marcelo Sales",
+  "contentVersion": "1.9.0",
+  "source": {
+    "originalUrl": "https://magoo.cc/pt-br/fundamentos/estados-e-feedback.html"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Visão geral",
+      "blocks": [
+        {
+          "id": "estados-e-feedback.overview.1",
+          "type": "h3",
+          "text": "Estado ou resposta a uma ação?"
+        },
+        {
+          "id": "estados-e-feedback.overview.2",
+          "type": "p",
+          "text": "O estado descreve uma condição atual, como marcado ou expandido. O feedback informa o resultado de uma ação. Ao salvar um favorito, a marca permanece no botão e uma mensagem pode confirmar a atualização."
+        },
+        {
+          "id": "estados-e-feedback.overview.3",
+          "type": "h3",
+          "text": "O que a pessoa precisa saber?"
+        },
+        {
+          "id": "estados-e-feedback.overview.4",
+          "type": "p",
+          "text": "Quem usa ampliação pode não ver uma mudança distante. Quem usa leitor de telas pode não perceber uma atualização apenas visual. Aproxime a resposta da ação e deixe uma forma de consultar o resultado."
+        },
+        {
+          "id": "estados-e-feedback.overview.5",
+          "type": "h3",
+          "text": "Quando combinar estados?"
+        },
+        {
+          "id": "estados-e-feedback.overview.6",
+          "type": "p",
+          "text": "Um campo pode ter foco e erro. Um filtro pode estar selecionado e sob o ponteiro. Preserve os sinais relevantes quando esses estados coincidirem."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design de interação",
+      "blocks": [
+        {
+          "id": "estados-e-feedback.design.1",
+          "type": "h3",
+          "text": "Guia rápido para designers"
+        },
+        {
+          "id": "estados-e-feedback.design.2",
+          "type": "p",
+          "text": "Para cada ação, desenhe a condição inicial, a espera, o resultado e a recuperação. Registre quem recebe foco e quais mensagens devem ser anunciadas sem interromper a tarefa."
+        },
+        {
+          "id": "estados-e-feedback.design.3",
+          "type": "h3",
+          "text": "1. Estado persistente"
+        },
+        {
+          "id": "estados-e-feedback.design.4",
+          "type": "p",
+          "text": "Marque o artigo como favorito. Mova o foco e volte ao botão. Confira se a mudança continua identificável sem depender de uma confirmação temporária."
+        },
+        {
+          "id": "estados-e-feedback.design.5",
+          "type": "demo",
+          "text": "favorite"
+        },
+        {
+          "id": "estados-e-feedback.design.6",
+          "type": "h3",
+          "text": "2. Falha e recuperação"
+        },
+        {
+          "id": "estados-e-feedback.design.7",
+          "type": "p",
+          "text": "Simule uma falha ao salvar um rascunho. Depois desmarque a falha e tente novamente. Observe a espera, o resultado e a permanência do texto. Nenhum dado é enviado ou gravado."
+        },
+        {
+          "id": "estados-e-feedback.design.8",
+          "type": "demo",
+          "text": "save"
+        },
+        {
+          "id": "estados-e-feedback.design.9",
+          "type": "h3",
+          "text": "O que documentar"
+        },
+        {
+          "id": "estados-e-feedback.design.10",
+          "type": "li",
+          "text": "Diferencie indisponível de somente leitura e seleção de ativação. Explique o motivo de um bloqueio e como prosseguir."
+        }
+      ]
+    },
+    {
+      "id": "tokens",
+      "title": "Design Tokens",
+      "blocks": [
+        {
+          "id": "estados-e-feedback.tokens.1",
+          "type": "h3",
+          "text": "Tokens semânticos sugeridos"
+        },
+        {
+          "id": "estados-e-feedback.tokens.notice",
+          "type": "p",
+          "text": "Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG."
+        },
+        {
+          "id": "estados-e-feedback.tokens.3",
+          "type": "demo",
+          "text": "tokens"
+        },
+        {
+          "id": "estados-e-feedback.tokens.4",
+          "type": "h3",
+          "text": "Do valor básico ao componente"
+        },
+        {
+          "id": "estados-e-feedback.tokens.5",
+          "type": "p",
+          "text": "Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão."
+        },
+        {
+          "id": "estados-e-feedback.tokens.6",
+          "type": "demo",
+          "text": "aliases"
+        },
+        {
+          "id": "estados-e-feedback.tokens.7",
+          "type": "h3",
+          "text": "Regras de comportamento do Magoo"
+        },
+        {
+          "id": "estados-e-feedback.tokens.8",
+          "type": "p",
+          "text": "Estas orientações complementam os tokens e não são tipos do DTCG."
+        },
+        {
+          "id": "estados-e-feedback.tokens.9",
+          "type": "demo",
+          "text": "patterns"
+        }
+      ]
+    },
+    {
+      "id": "acceptance-criteria",
+      "title": "Gherkin",
+      "blocks": [
+        {
+          "id": "estados-e-feedback.acceptance-criteria.1",
+          "type": "p",
+          "text": "Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade."
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.2",
+          "type": "h3",
+          "text": "Cenário: Salvar um rascunho"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.3",
+          "type": "h4",
+          "text": "Navegação por teclado"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.4",
+          "type": "step",
+          "text": "DADO que a simulação de falha está ativa"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.5",
+          "type": "step",
+          "text": "QUANDO aciono Salvar com `Enter`"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.6",
+          "type": "step",
+          "text": "ENTÃO VEJO a falha, o texto preservado e a orientação para tentar de novo"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.7",
+          "type": "h4",
+          "text": "Leitor de telas para desktop"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.8",
+          "type": "step",
+          "text": "DADO que estou no botão Salvar"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.9",
+          "type": "step",
+          "text": "QUANDO inicio a operação"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.10",
+          "type": "step",
+          "text": "ENTÃO OUÇO o resultado sem precisar procurar a mensagem"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.11",
+          "type": "h4",
+          "text": "Leitor de telas para dispositivos móveis"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.12",
+          "type": "step",
+          "text": "DADO que localizei o botão de favorito"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.13",
+          "type": "step",
+          "text": "QUANDO ativo o botão com `toque duplo`"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.14",
+          "type": "step",
+          "text": "ENTÃO OUÇO a mudança de estado do botão"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.15",
+          "type": "h4",
+          "text": "Cenário: Tentar novamente"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.16",
+          "type": "step",
+          "text": "DADO que o salvamento falhou"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.17",
+          "type": "step",
+          "text": "QUANDO desmarco a falha e aciono Salvar"
+        },
+        {
+          "id": "estados-e-feedback.acceptance-criteria.18",
+          "type": "step",
+          "text": "ENTÃO VEJO a confirmação no lugar do erro"
+        }
+      ]
+    },
+    {
+      "id": "considerations",
+      "title": "Pontos de atenção",
+      "blocks": [
+        {
+          "id": "estados-e-feedback.considerations.1",
+          "type": "h3",
+          "text": "Semântica de estado"
+        },
+        {
+          "id": "estados-e-feedback.considerations.2",
+          "type": "p",
+          "text": "Prefira controles nativos. Em um botão de alternância com nome estável, atualize `aria-pressed`. Para um acionador que revela conteúdo, sincronize `aria-expanded` com a apresentação do painel."
+        },
+        {
+          "id": "estados-e-feedback.considerations.3",
+          "type": "h3",
+          "text": "Mensagens e erros"
+        },
+        {
+          "id": "estados-e-feedback.considerations.4",
+          "type": "li",
+          "text": "Disponibilize a região de status antes de atualizar seu texto. Reserve alertas interruptivos para situações urgentes. Evite anunciar duas vezes a mesma informação."
+        },
+        {
+          "id": "estados-e-feedback.considerations.5",
+          "type": "li",
+          "text": "Identifique em texto o campo inválido e o problema. Associe a descrição ao campo e preserve a entrada durante a correção."
+        },
+        {
+          "id": "estados-e-feedback.considerations.6",
+          "type": "li",
+          "text": "Verifique ações repetidas durante a espera, falhas de conexão e recuperação com teclado e leitor de telas."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Componentes relacionados",
+      "blocks": [
+        {
+          "id": "estados-e-feedback.related.1",
+          "type": "p",
+          "text": "A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco."
+        },
+        {
+          "id": "estados-e-feedback.related.2",
+          "type": "demo",
+          "text": "relations"
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Referências",
+      "blocks": [
+        {
+          "id": "estados-e-feedback.references.1",
+          "type": "p",
+          "text": "Consulte as referências de Estados e feedback e verifique as condições e exceções de cada critério."
+        },
+        {
+          "id": "estados-e-feedback.references.2",
+          "type": "notice",
+          "label": "Importante:",
+          "text": "A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material."
+        },
+        {
+          "id": "estados-e-feedback.references.3",
+          "type": "notice",
+          "label": "Isenção de responsabilidade:",
+          "text": "Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de \"copiar\" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações."
+        },
+        {
+          "id": "estados-e-feedback.references.4",
+          "type": "h3",
+          "text": "WCAG 2.2"
+        },
+        {
+          "id": "estados-e-feedback.references.5",
+          "type": "demo",
+          "text": "wcag"
+        },
+        {
+          "id": "estados-e-feedback.references.6",
+          "type": "h3",
+          "text": "Referências complementares"
+        },
+        {
+          "id": "estados-e-feedback.references.7",
+          "type": "demo",
+          "text": "resources"
+        }
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "id": "state.selected.surface",
+      "type": "color",
+      "example": "#EDF2DF",
+      "purpose": "Fundo de seleção"
+    },
+    {
+      "id": "feedback.error.text",
+      "type": "color",
+      "example": "#981027",
+      "purpose": "Texto de erro"
+    },
+    {
+      "id": "feedback.success.text",
+      "type": "color",
+      "example": "#345125",
+      "purpose": "Confirmação"
+    },
+    {
+      "id": "feedback.message.gap",
+      "type": "dimension",
+      "example": "8px",
+      "purpose": "Distância entre campo e mensagem"
+    },
+    {
+      "id": "state.border.width",
+      "type": "dimension",
+      "example": "2px",
+      "purpose": "Espessura da borda de estado"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "state.sync",
+      "guidance": "Sincronize a indicação visual e o estado exposto."
+    },
+    {
+      "id": "feedback.priority",
+      "guidance": "Evite interromper a leitura com avisos rotineiros."
+    },
+    {
+      "id": "feedback.retry",
+      "guidance": "Preserve os dados para uma nova tentativa."
+    }
+  ],
+  "aliases": [
+    {
+      "primitive": "green.50",
+      "example": "#EDF2DF",
+      "semantic": "state.selected.surface",
+      "component": "tab.selected.surface"
+    },
+    {
+      "primitive": "red.800",
+      "example": "#981027",
+      "semantic": "feedback.error.text",
+      "component": "field.error.text"
+    }
+  ],
+  "references": [
+    {
+      "id": "name-role-value",
+      "group": "wcag",
+      "title": "4.1.2 · A · Nome, função e valor",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html"
+    },
+    {
+      "id": "status-messages",
+      "group": "wcag",
+      "title": "4.1.3 · AA · Mensagens de status",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+    },
+    {
+      "id": "error-identification",
+      "group": "wcag",
+      "title": "3.3.1 · A · Identificação do erro",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html"
+    },
+    {
+      "id": "dtcg",
+      "group": "resources",
+      "title": "Design Tokens Community Group — Format Module",
+      "url": "https://www.designtokens.org/tr/2025.10/format/"
+    }
+  ],
+  "componentRelations": [
+    {
+      "id": "estados-e-feedback.botao",
+      "componentId": "botao",
+      "relationship": "direct",
+      "guidance": "Distinga acionamento momentâneo e estado pressionado persistente.",
+      "sourceIds": [
+        "botao.designer-guide.12"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.alertas",
+      "componentId": "alertas",
+      "relationship": "direct",
+      "guidance": "Reserve interrupções para mensagens urgentes.",
+      "sourceIds": [
+        "alertas.designer-guide.6"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.toasts",
+      "componentId": "toasts",
+      "relationship": "direct",
+      "guidance": "Comunique o resultado sem retirar o foco da tarefa.",
+      "sourceIds": [
+        "toasts.designer-guide.10"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.badge-status",
+      "componentId": "badge-status",
+      "relationship": "direct",
+      "guidance": "Atualize a contagem sem repetir o nome do controle.",
+      "sourceIds": [
+        "badge-status.designer-guide.3"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.estados-vazios",
+      "componentId": "estados-vazios",
+      "relationship": "direct",
+      "guidance": "Diferencie ausência de dados, filtros sem resultados e falha.",
+      "sourceIds": [
+        "estados-vazios.designer-guide.7"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.validacao-formularios",
+      "componentId": "validacao-formularios",
+      "relationship": "direct",
+      "guidance": "Associe a causa do erro e a orientação de correção ao campo.",
+      "sourceIds": [
+        "validacao-formularios.designer-guide.6"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.carregamento-progresso",
+      "componentId": "carregamento-progresso",
+      "relationship": "direct",
+      "guidance": "Informe espera, conclusão, cancelamento ou falha.",
+      "sourceIds": [
+        "carregamento-progresso.designer-guide.7"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.upload-arquivos",
+      "componentId": "upload-arquivos",
+      "relationship": "direct",
+      "guidance": "Indique o resultado por arquivo e permita nova tentativa.",
+      "sourceIds": [
+        "upload-arquivos.designer-guide.5"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.checkbox",
+      "componentId": "checkbox",
+      "relationship": "direct",
+      "guidance": "Exponha também o estado misto quando aplicável.",
+      "sourceIds": [
+        "checkbox.designer-guide.6"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.switch",
+      "componentId": "switch",
+      "relationship": "direct",
+      "guidance": "Mantenha o nome da preferência estável ao alternar.",
+      "sourceIds": [
+        "switch.designer-guide.6"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.accordion",
+      "componentId": "accordion",
+      "relationship": "direct",
+      "guidance": "Sincronize a indicação de expansão com o painel.",
+      "sourceIds": [
+        "accordion.interaction-design.9"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.autocomplete",
+      "componentId": "autocomplete",
+      "relationship": "direct",
+      "guidance": "Informe resultados disponíveis e a sugestão ativa.",
+      "sourceIds": [
+        "autocomplete.designer-guide.3"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.input-password",
+      "componentId": "input-password",
+      "relationship": "direct",
+      "guidance": "Identifique a próxima ação ao revelar ou ocultar a senha.",
+      "sourceIds": [
+        "input-password.designer-guide.6"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.input-email",
+      "componentId": "input-email",
+      "relationship": "conditional",
+      "guidance": "Explique o formato esperado ao detectar erro.",
+      "sourceIds": [
+        "input-email.designer-guide.6"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.textarea",
+      "componentId": "textarea",
+      "relationship": "conditional",
+      "guidance": "Informe a proximidade do limite sem anunciar cada caractere.",
+      "sourceIds": [
+        "textarea.designer-guide.5"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.dialogs",
+      "componentId": "dialogs",
+      "relationship": "contextual",
+      "guidance": "Diferencie uma confirmação que exige decisão de uma mensagem de status.",
+      "sourceIds": [
+        "dialogs.designer-guide.4"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.radio-button",
+      "componentId": "radio-button",
+      "relationship": "direct",
+      "guidance": "Preserve a indicação da escolha ao mudar de grupo.",
+      "sourceIds": [
+        "radio-button.designer-guide.6"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.slider",
+      "componentId": "slider",
+      "relationship": "direct",
+      "guidance": "Exponha o valor atual e a unidade de medida.",
+      "sourceIds": [
+        "slider.designer-guide.4"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.datas-intervalos",
+      "componentId": "datas-intervalos",
+      "relationship": "direct",
+      "guidance": "Informe as datas escolhidas e os limites do intervalo.",
+      "sourceIds": [
+        "datas-intervalos.designer-guide.3"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.detalhes-mais-informacoes",
+      "componentId": "detalhes-mais-informacoes",
+      "relationship": "direct",
+      "guidance": "Expresse se a informação complementar está aberta ou fechada.",
+      "sourceIds": [
+        "detalhes-mais-informacoes.designer-guide.4"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.listas",
+      "componentId": "listas",
+      "relationship": "conditional",
+      "guidance": "Informe o resultado ao remover ou reordenar um item.",
+      "sourceIds": [
+        "listas.interaction-design.11"
+      ]
+    },
+    {
+      "id": "estados-e-feedback.breadcrumb",
+      "componentId": "breadcrumb",
+      "relationship": "contextual",
+      "guidance": "Destaque o destino atual sem sugerir outra ação.",
+      "sourceIds": [
+        "breadcrumb.designer-guide.4"
+      ]
+    }
+  ],
+  "keywords": [
+    "states and feedback",
+    "status messages"
+  ]
+}

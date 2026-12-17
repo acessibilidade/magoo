@@ -2,12 +2,17 @@
 
 - ID: `carregamento-progresso`
 - Categoria: mensagens
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/mensagens/carregamento-progresso.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Comunica espera e avanço de operações, distinguindo duração desconhecida, progresso mensurável, conclusão e falha.
+[Foco visível](../fundamentos/foco-visivel.md) — Preserve o foco na tarefa e destaque ações como cancelar ou tentar novamente. [foco-visivel.carregamento-progresso]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Ofereça texto para acompanhar a evolução da barra. [cores-e-contraste.carregamento-progresso]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Informe espera, conclusão, cancelamento ou falha. [estados-e-feedback.carregamento-progresso]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Preserve uma descrição textual ao remover o indicador animado. [movimento-e-preferencias.carregamento-progresso]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Diferencie espera da operação e prazo para uma ação. [tempo-de-interacao.carregamento-progresso]
 
 <!-- id: interaction-design -->
 ## Design de interação

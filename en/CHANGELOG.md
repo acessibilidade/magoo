@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.0
+
+- Adds six accessibility foundations with interactive examples, tokens, Gherkin scenarios and links to all 41 components on the website, in MCP and in the skills.
+- Adds a contrast calculator with WCAG and APCA results and a preview of font sizes and weights.
+- Explains the limits of automated guidance and the importance of review by an accessibility professional.
+
 ## 1.8.0
 
 - Adds Textarea, Chips and tags, Empty states, and Badge and status indicator, with interaction guides, scenarios, and references.

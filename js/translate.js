@@ -1,5 +1,40 @@
 "use strict";
 
+// Keep the native arrow until the icon font is available.
+const comboIcons = document.fonts
+  ? document.fonts.load('24px "Material Icons"').then(
+      (faces) => faces.length > 0,
+      () => false,
+    )
+  : Promise.resolve(false);
+
+function prepareCombo(select) {
+  if (!select.parentElement.classList.contains("select-control")) {
+    const wrapper = document.createElement("span");
+    wrapper.className = "select-control";
+    select.before(wrapper);
+    wrapper.append(select);
+  }
+  select.classList.add("combo");
+  comboIcons.then((available) => {
+    if (
+      !available ||
+      !select.isConnected ||
+      select.nextElementSibling?.classList.contains("select-arrow")
+    )
+      return;
+    const arrow = document.createElement("span");
+    arrow.className = "material-icons notranslate select-arrow";
+    arrow.setAttribute("translate", "no");
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.textContent = "expand_more";
+    select.after(arrow);
+    select.parentElement.classList.add("has-icon");
+  });
+}
+
+document.querySelectorAll("select.combo").forEach(prepareCombo);
+
 const translationHost = document.getElementById("google_translate_element");
 if (translationHost) {
   const status = document.querySelector(".translation-status");
@@ -8,18 +43,7 @@ if (translationHost) {
     if (!select) return;
     select.setAttribute("aria-labelledby", "translation-label");
     select.setAttribute("aria-describedby", "translation-note");
-    if (!select.parentElement.classList.contains("translation-select-wrap")) {
-      const wrapper = document.createElement("span");
-      wrapper.className = "translation-select-wrap";
-      select.before(wrapper);
-      wrapper.append(select);
-      const arrow = document.createElement("span");
-      arrow.className = "material-icons notranslate translation-arrow";
-      arrow.setAttribute("translate", "no");
-      arrow.setAttribute("aria-hidden", "true");
-      arrow.textContent = "expand_more";
-      wrapper.append(arrow);
-    }
+    prepareCombo(select);
     const placeholder = select.querySelector('option[value=""]');
     if (
       placeholder &&

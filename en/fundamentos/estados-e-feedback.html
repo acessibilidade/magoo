@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-US" data-route-redirect="/en/foundations/states-and-feedback.html">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>States and feedback | Magoo</title>
+    <meta name="description" content="How to show what is available, what changed and what the person can do next." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Magoo" />
+    <meta property="og:title" content="States and feedback | Magoo" />
+    <meta property="og:description" content="How to show what is available, what changed and what the person can do next." />
+
+    <meta name="twitter:title" content="States and feedback | Magoo" />
+    <meta name="twitter:description" content="How to show what is available, what changed and what the person can do next." />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <script src="/js/locales/en.js" defer=""></script>
+    <script src="/js/main.js" defer=""></script>
+    <script src="/js/analytics.js" defer=""></script>
+    <script src="/js/translate.js" defer=""></script>
+    <link rel="stylesheet" href="/css/focus.css" />
+    <script src="/js/focus.js" defer=""></script>
+    <script src="/js/foundation-demos.js" defer=""></script>
+    <meta property="og:url" content="https://magoo.cc/en/foundations/states-and-feedback.html" />
+    <meta property="og:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:secure_url" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Magoo — Your pre-design system library" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta name="twitter:image:alt" content="Magoo — Your pre-design system library" />
+    <meta name="author" content="Marcelo Sales" />
+    <link rel="canonical" href="https://magoo.cc/en/foundations/states-and-feedback.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://magoo.cc/pt-br/fundamentos/estados-e-feedback.html" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <link rel="alternate" hreflang="en-US" href="https://magoo.cc/en/foundations/states-and-feedback.html" />
+    <link rel="alternate" hreflang="x-default" href="https://magoo.cc/pt-br/fundamentos/estados-e-feedback.html" />
+    <script src="/js/languages.js" defer=""></script>
+    <meta name="robots" content="noindex, follow" />
+    <script src="/js/route-redirect.js" defer=""></script>
+  </head>
+  <body class="component-page" lang="en-US">
+    <a class="skip-link" href="#conteudo">Skip to content<span class="sr-only"> on this page</span></a>
+    <header lang="en-US">
+      <div class="header-actions wrap utility-bar">
+        <nav>
+          <ul class="main-menu" aria-label="Main menu" role="list">
+            <li>
+              <a href="https://github.com/acessibilidade/magoo" target="_blank" rel="noopener noreferrer">GitHub <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (external link, opens in a new tab)</span></a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/@acessibilidade/magoo-mcp" target="_blank" rel="noopener noreferrer">npm <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (external link, opens in a new tab)</span></a>
+            </li>
+          </ul>
+        </nav>
+        <div class="language-controls">
+          <div class="language-selector notranslate" translate="no">
+            <span id="language-label" class="language-label">Select your language</span>
+            <ul class="language-options" aria-labelledby="language-label" role="list">
+              <li>
+                <form action="/pt-br/fundamentos/estados-e-feedback.html" method="get">
+                  <button class="language-option" type="submit" data-url="/pt-br/fundamentos/estados-e-feedback.html" aria-pressed="false" lang="pt-BR" data-language="pt-br"><span class="language-option-label">Português (BR)</span></button>
+                </form>
+              </li>
+              <li>
+                <form action="/en/foundations/states-and-feedback.html" method="get">
+                  <button class="language-option" type="submit" data-url="/en/foundations/states-and-feedback.html" aria-pressed="true" lang="en-US" data-language="en"><span class="material-icons" aria-hidden="true">check</span><span class="language-option-label">English (US)</span></button>
+                </form>
+              </li>
+            </ul>
+          </div>
+          <div class="translation-control" data-page-language="en" data-other-label="Select other languages">
+            <span id="translation-label" class="sr-only">Select other languages</span>
+            <div id="google_translate_element"></div>
+            <p id="translation-note" class="sr-only">Automatic translation</p>
+            <p class="translation-status" role="status">Loading translator…</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar wrap">
+        <a class="brand" href="/en" aria-label="Magoo — home"><img src="/img/logo-magoo.svg" alt="Magoo" width="142" height="55" /></a><span class="brand-note">make your components work correctly</span><a class="library-link back-link" href="/en"><span class="material-icons notranslate" aria-hidden="true" translate="no">arrow_back</span>Back to homepage</a>
+      </div>
+      <div class="component-heading wrap">
+        <nav class="page-breadcrumb" aria-label="Breadcrumb navigation">
+          <ol>
+            <li><a href="/en">General index</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span>Foundations</li>
+          </ol>
+        </nav>
+        <h1>States and feedback</h1>
+        <p>How to show what is available, what changed and what the person can do next.</p>
+      </div>
+    </header>
+    <div class="documentation wrap">
+      <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="component-menu" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">menu</span>Component index</button>
+        <div class="menu-panel" id="component-menu">
+          <button class="menu-close" type="button" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">close</span>Close index</button>
+          <h2 class="menu-title">Component index</h2>
+          <nav aria-label="Components">
+            <h3>Foundations</h3>
+            <ul>
+              <li><a href="/en/foundations/visible-focus.html">Visible focus</a></li>
+              <li><a href="/en/foundations/target-areas.html">Target areas</a></li>
+              <li><a href="/en/foundations/color-and-contrast.html">Color and contrast</a></li>
+              <li><a href="/en/foundations/states-and-feedback.html" aria-current="page">States and feedback</a></li>
+              <li><a href="/en/foundations/motion-and-preferences.html">Motion and preferences</a></li>
+              <li><a href="/en/foundations/interaction-timing.html">Interaction timing</a></li>
+            </ul>
+            <h3>Structure</h3>
+            <ul>
+              <li><a href="/en/components/structure/layout-content-order.html">Layout and content order</a></li>
+              <li><a href="/en/components/structure/page-regions.html">Page regions</a></li>
+              <li>
+                <a href="/en/components/structure/headings.html">Headings</a>
+              </li>
+              <li><a href="/en/components/structure/tables.html">Tables</a></li>
+              <li><a href="/en/components/structure/lists.html">Lists</a></li>
+              <li><a href="/en/components/structure/tabbar.html">Tabbar</a></li>
+              <li><a href="/en/components/structure/cards.html">Cards</a></li>
+              <li><a href="/en/components/structure/chips-tags.html">Chips and tags</a></li>
+            </ul>
+            <h3>Messages</h3>
+            <ul>
+              <li><a href="/en/components/messages/alerts.html">Alerts</a></li>
+              <li><a href="/en/components/messages/dialogs.html">Dialogs</a></li>
+              <li><a href="/en/components/messages/form-validation.html">Form validation</a></li>
+              <li><a href="/en/components/messages/toasts.html">Toasts</a></li>
+              <li><a href="/en/components/messages/loading-progress.html">Loading and progress</a></li>
+              <li><a href="/en/components/messages/empty-states.html">Empty states</a></li>
+              <li><a href="/en/components/messages/badge-status.html">Badge and status indicator</a></li>
+            </ul>
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="/en/components/navigation/breadcrumb.html">Breadcrumb</a></li>
+              <li><a href="/en/components/navigation/menu.html">Menu</a></li>
+              <li>
+                <a href="/en/components/navigation/links.html">Links</a>
+              </li>
+              <li><a href="/en/components/navigation/pagination.html">Pagination</a></li>
+              <li><a href="/en/components/navigation/carousel.html">Carousel</a></li>
+              <li><a href="/en/components/navigation/drag-drop.html">Drag'n'Drop</a></li>
+              <li><a href="/en/components/navigation/step-indicator.html">Step indicator</a></li>
+            </ul>
+            <h3>Hidden elements</h3>
+            <ul>
+              <li>
+                <a href="/en/components/hidden-elements/accordion.html">Accordion</a>
+              </li>
+              <li>
+                <a href="/en/components/hidden-elements/details-more-information.html">Details and more information</a>
+              </li>
+              <li><a href="/en/components/hidden-elements/tabs.html">Tabs</a></li>
+              <li>
+                <a href="/en/components/hidden-elements/tooltip-popover.html">Tooltip and Popover</a>
+              </li>
+              <li><a href="/en/components/hidden-elements/modal.html">Modal</a></li>
+            </ul>
+            <h3>Forms</h3>
+            <ul>
+              <li><a href="/en/components/forms/button.html">Button</a></li>
+              <li><a href="/en/components/forms/checkbox.html">Checkbox</a></li>
+              <li>
+                <a href="/en/components/forms/radio-button.html">Radio Button</a>
+              </li>
+              <li><a href="/en/components/forms/input-text.html">Input "text"</a></li>
+              <li><a href="/en/components/forms/input-email.html">Input "email"</a></li>
+              <li><a href="/en/components/forms/input-search.html">Input "search"</a></li>
+              <li><a href="/en/components/forms/input-password.html">Input "password"</a></li>
+              <li><a href="/en/components/forms/select.html">Select (Combo)</a></li>
+              <li><a href="/en/components/forms/slider.html">Slider</a></li>
+              <li><a href="/en/components/forms/switch.html">Switch</a></li>
+              <li><a href="/en/components/forms/file-upload.html">File upload</a></li>
+              <li><a href="/en/components/forms/autocomplete.html">Autocomplete</a></li>
+              <li><a href="/en/components/forms/dates-ranges.html">Dates and date ranges</a></li>
+              <li><a href="/en/components/forms/textarea.html">Textarea</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main id="conteudo" class="component-content foundation" lang="en-US">
+        <div class="guidance-note" role="note">
+          <p><strong>Important: Professional review is essential</strong></p>
+          <p>Magoo’s guidance is helpful in most cases, but it is a starting point. Automated guidance cannot identify every accessibility issue. An experienced accessibility professional should review the recommendations and evaluate the interface in its context of use.</p>
+        </div>
+        <ul class="nav nav-tabs" role="tablist" aria-label="Foundation sections">
+          <li role="presentation"><button class="nav-link" type="button" id="tab-overview" role="tab" aria-controls="overview" aria-selected="true">Overview</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-design" role="tab" aria-controls="design" aria-selected="false">Design</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-tokens" role="tab" aria-controls="tokens" aria-selected="false">Tokens</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-acceptance-criteria" role="tab" aria-controls="acceptance-criteria" aria-selected="false">Gherkin</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-considerations" role="tab" aria-controls="considerations" aria-selected="false">Checks</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-related" role="tab" aria-controls="related" aria-selected="false">Components</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-references" role="tab" aria-controls="references" aria-selected="false">References</button></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane" id="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+            <h2 class="titulo-mobile">Overview</h2>
+            <h3 class="mt-3">A state or a response to an action?</h3>
+            <p>State describes a current condition such as checked or expanded. Feedback conveys the result of an action. When a favorite is saved, the button stays marked and a message may confirm the update.</p>
+            <h3>What does the person need to know?</h3>
+            <p>Someone using magnification may miss a distant change. A screen reader user may miss a purely visual update. Keep the response near the action and make the result available for review.</p>
+            <h3>When should states coexist?</h3>
+            <p>A field may have focus and an error. A selected filter may also be hovered. Preserve meaningful cues when these states coincide.</p>
+          </div>
+          <div class="tab-pane" id="design" role="tabpanel" aria-labelledby="tab-design" tabindex="0">
+            <h2 class="titulo-mobile">Interaction design</h2>
+            <h3 class="mt-3">Quick guide for designers</h3>
+            <p>For each action, draw the starting condition, pending state, outcome and recovery. Record where focus goes and which messages should be announced without interrupting the task.</p>
+            <h3>1. Persistent state</h3>
+            <p>Mark the article as a favorite. Move focus away and back. Check whether the change is still apparent without a temporary confirmation.</p>
+            <div class="focus-demo lab lab-favorite"><button type="button" aria-pressed="false">Favorite article</button></div>
+            <h3>2. Failure and recovery</h3>
+            <p>Simulate a failure while saving a draft. Then uncheck the failure option and retry. Observe the wait, result and retained text. No data is sent or stored.</p>
+            <div class="focus-demo lab lab-save">
+              <label>Draft <textarea rows="2"></textarea></label><label><input type="checkbox" checked="" /> Simulate failure</label> <button type="button">Save</button><output></output> <span hidden="" data-pending="">Saving…</span><span hidden="" data-error="">Save failed. Uncheck Simulate failure and try again.</span><span hidden="" data-saved="">Draft saved in the simulation.</span>
+            </div>
+            <h3>What to document</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li>Distinguish unavailable from read-only and selection from activation. Explain why an action is blocked and how to continue.</li>
+            </ul>
+          </div>
+          <div class="tab-pane" id="tokens" role="tabpanel" aria-labelledby="tab-tokens" tabindex="0">
+            <h2 class="titulo-mobile">Design Tokens</h2>
+            <h3 class="mt-3">Suggested semantic tokens</h3>
+            <p>Values illustrate design decisions. Evaluate each combination in context. Names are Magoo suggestions and types follow the DTCG format.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Token</th>
+                  <th role="columnheader" scope="col">Type</th>
+                  <th role="columnheader" scope="col">Purpose</th>
+                  <th role="columnheader" scope="col">Example</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>state.<wbr />selected.<wbr />surface</code>
+                  </th>
+                  <td role="cell"><code>color</code></td>
+                  <td role="cell">Selection background</td>
+                  <td role="cell"><code>#EDF2DF</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>feedback.<wbr />error.<wbr />text</code>
+                  </th>
+                  <td role="cell"><code>color</code></td>
+                  <td role="cell">Error text</td>
+                  <td role="cell"><code>#981027</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>feedback.<wbr />success.<wbr />text</code>
+                  </th>
+                  <td role="cell"><code>color</code></td>
+                  <td role="cell">Confirmation</td>
+                  <td role="cell"><code>#345125</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>feedback.<wbr />message.<wbr />gap</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Field to message gap</td>
+                  <td role="cell"><code>8px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>state.<wbr />border.<wbr />width</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">State border width</td>
+                  <td role="cell"><code>2px</code></td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>From base value to component</h3>
+            <p>A primitive token stores a value. A semantic token explains its purpose. Create a component token only when you need to specialize that decision.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Base value</th>
+                  <th role="columnheader" scope="col">Semantic use</th>
+                  <th role="columnheader" scope="col">Component use</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>green.<wbr />50</code> <code>#EDF2DF</code>
+                  </th>
+                  <td role="cell">
+                    <code>state.<wbr />selected.<wbr />surface</code>
+                  </td>
+                  <td role="cell">
+                    <code>tab.<wbr />selected.<wbr />surface</code>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>red.<wbr />800</code> <code>#981027</code>
+                  </th>
+                  <td role="cell">
+                    <code>feedback.<wbr />error.<wbr />text</code>
+                  </td>
+                  <td role="cell">
+                    <code>field.<wbr />error.<wbr />text</code>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Magoo behavior rules</h3>
+            <p>These guidelines complement tokens and are not DTCG types.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Pattern</th>
+                  <th role="columnheader" scope="col">Purpose</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>state.<wbr />sync</code>
+                  </th>
+                  <td role="cell">Keep visual and exposed states in sync.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>feedback.<wbr />priority</code>
+                  </th>
+                  <td role="cell">Avoid interrupting reading for routine updates.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>feedback.<wbr />retry</code>
+                  </th>
+                  <td role="cell">Keep data available for retry.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tab-pane" id="acceptance-criteria" role="tabpanel" aria-labelledby="tab-acceptance-criteria" tabindex="0">
+            <h2 class="titulo-mobile">Gherkin</h2>
+            <p class="mt-3">In BDD, describe the context, action and observable outcomes for each mode of interaction.</p>
+            <h3>Scenario: Save a draft</h3>
+            <h4 class="mt-4">Keyboard navigation</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN failure simulation is enabled</li>
+              <li>WHEN I activate Save with <code data-interaction-label="true">Enter</code></li>
+              <li>THEN I SEE the failure, retained text and guidance on retrying</li>
+            </ol>
+            <h4 class="mt-4">Screen reader on desktop</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN I am on Save</li>
+              <li>WHEN I start the operation</li>
+              <li>THEN I HEAR the result without searching for the message</li>
+            </ol>
+            <h4 class="mt-4">Screen reader on mobile devices</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN I have located the favorite button</li>
+              <li>WHEN I activate it with a <code data-interaction-label="true">double-tap</code></li>
+              <li>THEN I HEAR the button state change</li>
+            </ol>
+            <h4 class="mt-4">Scenario: Try again</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>GIVEN saving failed</li>
+              <li>WHEN I uncheck failure and activate Save</li>
+              <li>THEN I SEE confirmation in place of the error</li>
+            </ol>
+          </div>
+          <div class="tab-pane" id="considerations" role="tabpanel" aria-labelledby="tab-considerations" tabindex="0">
+            <h2 class="titulo-mobile">Points to consider</h2>
+            <h3 class="mt-3">State semantics</h3>
+            <p>Prefer native controls. For a toggle button with a stable name, update <code>aria-pressed</code>. For a disclosure trigger, keep <code>aria-expanded</code> in sync with panel visibility.</p>
+            <h3>Messages and errors</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li>Provide the status region before updating its text. Reserve interruptive alerts for urgent situations. Avoid announcing the same information twice.</li>
+              <li>Identify the invalid field and issue in text. Associate the description with the field and preserve input during correction.</li>
+              <li>Check repeated actions while pending, connection failures and recovery with a keyboard and screen reader.</li>
+            </ul>
+          </div>
+          <div class="tab-pane" id="related" role="tabpanel" aria-labelledby="tab-related" tabindex="0">
+            <h2 class="titulo-mobile">Related components</h2>
+            <p class="mt-3">A direct relationship involves the control itself. A conditional one depends on the variant or available actions. A contextual one describes how the surroundings affect focus.</p>
+            <div hidden="" id="relation-filter">
+              <label for="relationship">Filter by relationship</label>
+              <div class="select-control">
+                <select class="combo" id="relationship">
+                  <option value="">All relationships</option>
+                  <option value="direct">Direct</option>
+                  <option value="conditional">Conditional</option>
+                  <option value="contextual">Contextual</option>
+                </select>
+              </div>
+              <output id="relation-count"></output>
+            </div>
+            <section class="relation-group">
+              <h3>Structure</h3>
+              <ul>
+                <li data-relation="conditional">
+                  <a href="/en/components/structure/lists.html">Lists</a> · <strong>Conditional</strong>
+                  <p>Communicate the result of removing or reordering an item.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Messages</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/en/components/messages/alerts.html">Alerts</a> · <strong>Direct</strong>
+                  <p>Reserve interruptions for urgent messages.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/messages/toasts.html">Toasts</a> · <strong>Direct</strong>
+                  <p>Communicate results without moving focus away from the task.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/messages/badge-status.html">Badge and status indicator</a> · <strong>Direct</strong>
+                  <p>Update counts without repeating the control name.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/messages/empty-states.html">Empty states</a> · <strong>Direct</strong>
+                  <p>Distinguish no data, empty filter results and failure.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/messages/form-validation.html">Form validation</a> · <strong>Direct</strong>
+                  <p>Link the cause and correction to the field.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/messages/loading-progress.html">Loading and progress</a> · <strong>Direct</strong>
+                  <p>Communicate waiting, completion, cancellation or failure.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/en/components/messages/dialogs.html">Dialogs</a> · <strong>Contextual</strong>
+                  <p>Distinguish a confirmation requiring a decision from a status message.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Navigation</h3>
+              <ul>
+                <li data-relation="contextual">
+                  <a href="/en/components/navigation/breadcrumb.html">Breadcrumb</a> · <strong>Contextual</strong>
+                  <p>Identify the current destination without implying another action.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Hidden elements</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/en/components/hidden-elements/accordion.html">Accordion</a> · <strong>Direct</strong>
+                  <p>Keep the expansion cue in sync with the panel.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/hidden-elements/details-more-information.html">Details and more information</a> · <strong>Direct</strong>
+                  <p>Convey whether additional information is open or closed.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Forms</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/button.html">Button</a> · <strong>Direct</strong>
+                  <p>Distinguish momentary activation from a persistent pressed state.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/file-upload.html">File upload</a> · <strong>Direct</strong>
+                  <p>Show results per file and allow retry.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/checkbox.html">Checkbox</a> · <strong>Direct</strong>
+                  <p>Expose the mixed state where applicable.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/switch.html">Switch</a> · <strong>Direct</strong>
+                  <p>Keep the preference name stable when toggling.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/autocomplete.html">Autocomplete</a> · <strong>Direct</strong>
+                  <p>Communicate available results and the active suggestion.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/input-password.html">Input "password"</a> · <strong>Direct</strong>
+                  <p>Identify the next action after showing or hiding the password.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/en/components/forms/input-email.html">Input "email"</a> · <strong>Conditional</strong>
+                  <p>Explain the expected format when an error is found.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/en/components/forms/textarea.html">Textarea</a> · <strong>Conditional</strong>
+                  <p>Communicate proximity to the limit without announcing every character.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/radio-button.html">Radio Button</a> · <strong>Direct</strong>
+                  <p>Preserve the selection cue when leaving the group.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/slider.html">Slider</a> · <strong>Direct</strong>
+                  <p>Expose the current value and its unit.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/en/components/forms/dates-ranges.html">Dates and date ranges</a> · <strong>Direct</strong>
+                  <p>Communicate selected dates and range boundaries.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <div class="tab-pane" id="references" role="tabpanel" aria-labelledby="tab-references" tabindex="0">
+            <h2 class="titulo-mobile">References</h2>
+            <p class="mt-3">Read the references for States and feedback and check the conditions and exceptions of each criterion.</p>
+            <p><strong>Important:</strong> Most references are on the course platform alongside the lessons cited in this material.</p>
+            <p><strong>Disclaimer:</strong> The links listed here are a curated collection of references where you can find implemented components, rather than recommendations. There is no unified implementation format and no guarantee that these links follow every design pattern. Direct questions to the teams responsible for the linked materials. Before copying a model, remember that all materials are constantly updated and that patterns, particularly proprietary ones, may change.</p>
+            <h3>WCAG 2.2</h3>
+            <ul>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html" target="_blank" rel="noopener noreferrer">4.1.2 · A · Name, role, value<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html" target="_blank" rel="noopener noreferrer">4.1.3 · AA · Status messages<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html" target="_blank" rel="noopener noreferrer">3.3.1 · A · Error identification<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+            <h3>Further reading</h3>
+            <ul>
+              <li>
+                <a href="https://www.designtokens.org/tr/2025.10/format/" target="_blank" rel="noopener noreferrer">Design Tokens Community Group — Format Module<span class="sr-only"> (external link, opens in a new tab)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer" lang="en-US">
+      <div class="wrap footer-main">
+        <div class="footer-about">
+          <p>The <strong>Magoo</strong> is a library of interactive behaviors. The idea is to bring instructions together in one place to understand component interaction design before building a more robust system (or to update an existing one).</p>
+          <p>Explore behaviors, interaction methods, and acceptance criteria to create more accessible and inclusive experiences.</p>
+          <p class="footer-license">
+            <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">MIT license <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (external link, opens in a new tab)</span></a>
+          </p>
+        </div>
+        <a class="initiative initiative-logo-only" href="https://www.tudoeacessibilidade.com.br/" target="_blank" rel="noopener noreferrer"><img src="/img/tudo-acessibilidade-logo.svg" width="185" height="67" alt="Tudo é Acessibilidade" /><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

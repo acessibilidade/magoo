@@ -2,12 +2,14 @@
 
 - ID: `modal`
 - Categoria: elementos-ocultos
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-modal.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Exibe uma tarefa ou informação sobre a página, exigindo atenção à entrada, à permanência e à saída do foco.
+[Foco visível](../fundamentos/foco-visivel.md) — Mostre o foco dentro da janela e no destino de retorno ao fechar. [foco-visivel.modal]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Remova zoom de entrada sem alterar o foco inicial. [movimento-e-preferencias.modal]
 
 <!-- id: interaction-design -->
 ## Design de interação

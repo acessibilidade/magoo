@@ -2,12 +2,16 @@
 
 - ID: `validacao-formularios`
 - Categoria: mensagens
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/mensagens/validacao-formularios.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Mensagens que identificam erros de preenchimento, orientam a correção e comunicam o resultado do envio de formulários.
+[Foco visível](../fundamentos/foco-visivel.md) — Ao direcionar o foco ao resumo ou ao campo inválido, preserve a mensagem de erro. [foco-visivel.validacao-formularios]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Descreva o erro em texto além de mudar a borda. [cores-e-contraste.validacao-formularios]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Associe a causa do erro e a orientação de correção ao campo. [estados-e-feedback.validacao-formularios]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Mantenha o erro disponível durante a correção. [tempo-de-interacao.validacao-formularios]
 
 <!-- id: interaction-design -->
 ## Design de interação

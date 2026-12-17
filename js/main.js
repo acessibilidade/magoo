@@ -8,7 +8,7 @@ if (picker)
     if (destination) window.location.assign(destination);
   });
 const compact = window.matchMedia("(max-width: 1000px)");
-for (const tablist of document.querySelectorAll('[role="tablist"]')) {
+for (const tablist of document.querySelectorAll('[role="tablist"]:not([data-manual])')) {
   if (!tablist.hasAttribute("aria-label"))
     tablist.setAttribute(
       "aria-label",
@@ -27,7 +27,10 @@ for (const tablist of document.querySelectorAll('[role="tablist"]')) {
     button.id = `${tab.id}-accordion`;
     button.className = "accordion-trigger";
     button.setAttribute("aria-controls", panel.id);
-    button.append(document.createTextNode(tab.textContent.trim()));
+    const fullTitle = tablist.closest(".foundation")
+      ? panel.querySelector(":scope > .titulo-mobile")?.textContent
+      : null;
+    button.append(document.createTextNode((fullTitle ?? tab.textContent).trim()));
     const icon = document.createElement("span");
     icon.className = "material-icons";
     icon.setAttribute("aria-hidden", "true");
@@ -183,7 +186,7 @@ if (menu) {
 for (const [index, category] of [
   ...document.querySelectorAll(".home-page .category"),
 ].entries()) {
-  const heading = category.querySelector("h3");
+  const heading = category.querySelector("h4");
   const list = category.querySelector("ul");
   const categoryIcon = category.querySelector(".category-icon");
   const label = document.createElement("span");
@@ -294,4 +297,11 @@ if (
     document.body.classList.remove("changelog-open");
     changelogTrigger.focus({ preventScroll: true });
   });
+}
+
+if (document.body.classList.contains("home-page") && document.fonts) {
+  document.fonts.load('24px "Material Icons"').then(
+    (faces) => document.body.classList.toggle("icons-unavailable", !faces.length),
+    () => document.body.classList.add("icons-unavailable"),
+  );
 }

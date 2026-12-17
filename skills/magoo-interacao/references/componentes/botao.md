@@ -2,12 +2,16 @@
 
 - ID: `botao`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-botao.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Aciona uma tarefa ou altera um estado. Rótulos, feedback e comportamento tornam a ação previsível.
+[Foco visível](../fundamentos/foco-visivel.md) — Mostre qual botão será acionado mesmo com o ponteiro sobre ele. [foco-visivel.botao]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Amplie o botão sem precisar ampliar o ícone. [areas-de-interacao.botao]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Compare o texto com o fundo em cada estado disponível. [cores-e-contraste.botao]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Distinga acionamento momentâneo e estado pressionado persistente. [estados-e-feedback.botao]
 
 <!-- id: interaction-design -->
 ## Design de interação

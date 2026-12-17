@@ -2,12 +2,14 @@
 
 - ID: `input-text`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/input-text.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite inserir e editar texto em uma única linha.
+[Foco visível](../fundamentos/foco-visivel.md) — Identifique o campo em edição mesmo quando já estiver preenchido. [foco-visivel.input-text]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Confira instruções, texto digitado e limites do campo. [cores-e-contraste.input-text]
 
 <!-- id: interaction-design -->
 ## Design de interação

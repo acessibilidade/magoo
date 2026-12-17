@@ -2,12 +2,15 @@
 
 - ID: `abas`
 - Categoria: elementos-ocultos
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-abas.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Organizam conteúdos relacionados em painéis alternativos, exibidos a partir de uma navegação compartilhada.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie o foco da seleção nas abas com ativação manual. [foco-visivel.abas]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Distinga seleção e foco mesmo em tons de cinza. [cores-e-contraste.abas]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Troque o painel sem exigir que a pessoa acompanhe o deslocamento. [movimento-e-preferencias.abas]
 
 <!-- id: interaction-design -->
 ## Design de interação

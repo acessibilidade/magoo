@@ -1,3 +1,4 @@
+import { foundations } from "../js/lib/foundations.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -59,7 +60,10 @@ test("Todo componente fica acessível pelo seletor e pelos índices laterais nos
           .map((_, element) => $(element).attr("href"))
           .get()
           .sort(),
-        expected,
+        [
+          ...expected,
+          ...foundations.map((f) => localizedPath(locale.id, f.path)),
+        ].sort(),
         `${locale.id}/${component.id}`,
       );
     }
@@ -84,7 +88,7 @@ test("Categorias listam somente seus componentes e breadcrumbs seguem a hierarqu
           .map((_, element) => $(element).attr("href"))
           .get()
           .sort(),
-        components
+        [...foundations, ...components]
           .map((component) => localizedPath(locale.id, component.path))
           .sort(),
       );

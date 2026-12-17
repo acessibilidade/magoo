@@ -2,12 +2,16 @@
 
 - ID: `toasts`
 - Categoria: mensagens
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-toasts.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Comunicam retornos breves sobre ações e atualizações sem bloquear a tarefa em andamento.
+[Foco visível](../fundamentos/foco-visivel.md) — Destaque ações disponíveis e evite encobrir o controle em uso. [foco-visivel.toasts]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Comunique o resultado sem retirar o foco da tarefa. [estados-e-feedback.toasts]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Evite que a entrada da mensagem atravesse a tela. [movimento-e-preferencias.toasts]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Mantenha a informação recuperável e as ações importantes disponíveis. [tempo-de-interacao.toasts]
 
 <!-- id: interaction-design -->
 ## Design de interação

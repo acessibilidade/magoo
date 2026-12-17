@@ -125,13 +125,14 @@ function rewriteLocalUrls($, path, locale) {
       target === "index.html" ||
       target === "404.html" ||
       target === "CHANGELOG.md" ||
+      target.startsWith("fundamentos/") ||
       target.startsWith("componentes/") ||
       target.startsWith("categorias/")
     )
       return localizedPath(locale.id, target) + url.search + url.hash;
     return url.pathname + url.search + url.hash;
   };
-  $("a[href],link[href],form[action],script[src],img[src],option[value]").each(
+  $("a[href],link[href],form[action],script[src],img[src],.component-picker option[value]").each(
     (_, element) => {
       const attributes = element.attribs;
       const attribute =

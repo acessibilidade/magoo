@@ -2,12 +2,14 @@
 
 - ID: `paginacao`
 - Categoria: navegacao
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-paginacao.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Divide conjuntos extensos de conteúdo em páginas e permite navegar entre elas.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie o destino com foco da página atual antes e depois da mudança. [foco-visivel.paginacao]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Separe números e controles de avanço. [areas-de-interacao.paginacao]
 
 <!-- id: interaction-design -->
 ## Design de interação

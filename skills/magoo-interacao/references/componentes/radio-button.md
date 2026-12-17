@@ -2,12 +2,15 @@
 
 - ID: `radio-button`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-radio-button.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite escolher uma única alternativa em um conjunto de opções relacionadas.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie a opção com foco da indicação de escolha. [foco-visivel.radio-button]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Separe as linhas para evitar a escolha de outra opção. [areas-de-interacao.radio-button]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Preserve a indicação da escolha ao mudar de grupo. [estados-e-feedback.radio-button]
 
 <!-- id: interaction-design -->
 ## Design de interação

@@ -2,12 +2,15 @@
 
 - ID: `cards`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/estrutura/cards.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Agrupam conteúdo sobre um assunto, com hierarquia clara e distinção entre informação, navegação e ações.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie a ação principal do cartão das ações internas independentes. [foco-visivel.cards]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Preserve alvos independentes para as ações internas. [areas-de-interacao.cards]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Proteja o contraste do texto sobre imagens variáveis. [cores-e-contraste.cards]
 
 <!-- id: interaction-design -->
 ## Design de interação

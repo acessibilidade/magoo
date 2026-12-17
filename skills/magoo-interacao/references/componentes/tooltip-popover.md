@@ -2,12 +2,14 @@
 
 - ID: `tooltip-popover`
 - Categoria: elementos-ocultos
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-tooltip-popover.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Apresentam informações adicionais associadas a um elemento da interface.
+[Foco visível](../fundamentos/foco-visivel.md) — Preserve o foco visível no acionador e nos controles do popover, quando existirem. [foco-visivel.tooltip-popover]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Em variantes abertas pelo ponteiro, preserve a dica durante o percurso até ela. [tempo-de-interacao.tooltip-popover]
 
 <!-- id: interaction-design -->
 ## Design de interação

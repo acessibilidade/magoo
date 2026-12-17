@@ -2,12 +2,15 @@
 
 - ID: `carrossel`
 - Categoria: navegacao
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-carrossel.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Apresenta uma sequência de conteúdos em um espaço compartilhado, com controles para navegar entre eles.
+[Foco visível](../fundamentos/foco-visivel.md) — Evite cortar o contorno dos controles nas bordas dos slides. [foco-visivel.carrossel]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Permita controlar a rotação e trocar slides sem deslocamento animado. [movimento-e-preferencias.carrossel]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Permita interromper a troca automática para concluir a leitura. [tempo-de-interacao.carrossel]
 
 <!-- id: interaction-design -->
 ## Design de interação

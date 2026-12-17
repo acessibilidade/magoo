@@ -1,3 +1,4 @@
+import { foundations } from "../js/lib/foundations.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
@@ -18,12 +19,17 @@ test("MCP real via stdio: descoberta, busca, leitura, referências e erros", asy
     await client.connect(transport);
     assert.equal(client.getServerVersion().version, catalog.contentVersion);
     const { tools } = await client.listTools();
-    assert.equal(tools.length, 4);
+    assert.equal(tools.length, 9);
     assert.ok(tools.every((t) => t.annotations.readOnlyHint));
     assert.match(client.getInstructions(), /Marcelo Sales/);
     assert.ok(tools.every((t) => t.description.includes("Marcelo Sales")));
     const assertCredit = (response) => {
       const data = response.structuredContent;
+      assert.match(data.disclaimer.pt, /Nenhuma orientação automatizada/);
+      assert.match(
+        data.disclaimer.en,
+        /experienced accessibility professional/,
+      );
       assert.equal(data.author, catalog.author);
       // Preserve machine-readable JSON alongside the visible source credit.
       assert.deepEqual(JSON.parse(response.content[0].text), data);
@@ -56,13 +62,102 @@ test("MCP real via stdio: descoberta, busca, leitura, referências e erros", asy
     assertCredit(empty);
     assert.deepEqual(empty.structuredContent.components, []);
     const resources = await client.listResources();
-    assert.equal(resources.resources.length, components.length + 1);
+    assert.equal(
+      resources.resources.length,
+      components.length + 1 + foundations.length,
+    );
+    const query = async (name, args) => {
+      const result = await client.callTool({ name, arguments: args });
+      assert.ok(!result.isError, name);
+      assert.match(result.structuredContent.disclaimer.pt, /revisar/);
+      assert.equal(
+        result.structuredContent.contentVersion,
+        catalog.contentVersion,
+      );
+      return result.structuredContent;
+    };
+    assert.equal((await query("search_foundations", {})).foundations.length, 6);
+    for (const f of foundations) {
+      const args = { id: f.id };
+      assert.equal(
+        (await query("search_foundations", { query: f.name })).foundations[0]
+          .id,
+        f.id,
+      );
+      assert.equal((await query("get_foundation", args)).name, f.name);
+      assert.deepEqual(
+        (await query("get_design_tokens", args)).tokens,
+        f.tokens,
+      );
+      assert.deepEqual(
+        (await query("get_related_components", args)).componentRelations,
+        f.componentRelations,
+      );
+      const componentId = f.componentRelations[0].componentId;
+      assert.ok(
+        (
+          await query("get_component_foundations", { id: componentId })
+        ).foundations.some((a) => a.id === f.id),
+      );
+      const resource = await client.readResource({
+        uri: "magoo://foundations/" + f.id,
+      });
+      assert.equal(JSON.parse(resource.contents[0].text).name, f.name);
+    }
+    const id = "foco-visivel";
+    assert.equal(
+      (await query("search_foundations", { query: "FOCO VISIVEL" }))
+        .foundations[0].id,
+      id,
+    );
+    assert.deepEqual(
+      (await query("search_foundations", { query: "zzzz" })).foundations,
+      [],
+    );
+    const foundation = await query("get_foundation", { id });
+    assert.equal(foundation.sections.length, 7);
+    const json = await client.readResource({
+      uri: "magoo://foundations/" + id,
+    });
+    assert.deepEqual(JSON.parse(json.contents[0].text), foundation);
+    assert.equal((await query("get_design_tokens", { id })).tokens.length, 8);
+    const direct = await query("get_related_components", {
+      id,
+      relationship: "direct",
+    });
+    assert.ok(
+      direct.componentRelations.every((r) => r.relationship === "direct"),
+    );
+    assert.ok(direct.componentRelations.some((r) => r.componentId === "botao"));
+    assert.equal(
+      (await query("get_related_components", { id })).componentRelations.length,
+      components.length,
+    );
+    const association = await query("get_component_foundations", {
+      id: "badge-status",
+    });
+    assert.equal(
+      association.foundations[0].relation.relationship,
+      "conditional",
+    );
+    assert.ok(
+      (
+        await client.callTool({
+          name: "get_foundation",
+          arguments: { id: "inexistente" },
+        })
+      ).isError,
+    );
     for (const c of components) {
       const r = await client.callTool({
         name: "get_component",
         arguments: { id: c.id },
       });
       assert.equal(r.structuredContent.id, c.id);
+      assert.equal(
+        r.structuredContent.foundations[0].relation.componentId,
+        c.id,
+      );
       assertCredit(r);
       assert.equal(r.structuredContent.sections.length, 5);
       assert.equal(r.structuredContent.contentVersion, catalog.contentVersion);

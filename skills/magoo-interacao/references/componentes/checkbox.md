@@ -2,12 +2,16 @@
 
 - ID: `checkbox`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-checkbox.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite selecionar uma ou mais opções independentes, com estados claramente identificáveis.
+[Foco visível](../fundamentos/foco-visivel.md) — Preserve a marca de seleção ao destacar a caixa com foco. [foco-visivel.checkbox]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Inclua o texto da opção no alvo da caixa. [areas-de-interacao.checkbox]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Preserve o contraste da marca sobre o fundo da caixa. [cores-e-contraste.checkbox]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Exponha também o estado misto quando aplicável. [estados-e-feedback.checkbox]
 
 <!-- id: interaction-design -->
 ## Design de interação

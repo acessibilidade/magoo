@@ -98,7 +98,7 @@
           <label for="componente">Qual componente você quer explorar?</label>
           <div class="picker-row">
             <div class="select-control">
-              <select id="componente" name="componente" required="">
+              <select class="combo" id="componente" name="componente" required="">
                 <option value="">Selecione um componente</option>
                 <optgroup label="Estrutura">
                   <option value="componentes/estrutura/tabbar.html">Tabbar</option>
@@ -140,7 +140,6 @@
                   <option value="componentes/formularios/switch.html">Switch</option>
                 </optgroup>
               </select>
-              <span class="material-icons select-arrow notranslate" aria-hidden="true" translate="no"> expand_more </span>
             </div>
             <button type="submit">
               Explorar
@@ -165,10 +164,15 @@
             <p class="library-introduction">A interação dos componentes tem impacto direto na acessibilidade. Compreenda melhor o design de interação, os métodos de interagir, os pontos de atenção e como construir critérios de aceite adequados ao desenvolvimento mais assertivo de componentes.</p>
           </div>
         </div>
+        <section class="foundation-link" aria-labelledby="foundation-title">
+          <h3 id="foundation-title">Fundamentos</h3>
+          <ul></ul>
+        </section>
+        <h3 class="components-title">Componentes</h3>
         <div class="categories">
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> view_quilt </span>
-            <h3>Estrutura</h3>
+            <h4>Estrutura</h4>
             <ul>
               <li><a href="componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo</a></li>
               <li><a href="componentes/estrutura/regioes-pagina.html">Regiões da página</a></li>
@@ -200,7 +204,7 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> chat_bubble_outline </span>
-            <h3>Mensagens</h3>
+            <h4>Mensagens</h4>
             <ul>
               <li>
                 <a href="componentes/mensagens/alertas.html">
@@ -230,7 +234,7 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> near_me </span>
-            <h3>Navegação</h3>
+            <h4>Navegação</h4>
             <ul>
               <li>
                 <a href="componentes/navegacao/breadcrumb.html">
@@ -272,7 +276,7 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> layers </span>
-            <h3>Elementos ocultos</h3>
+            <h4>Elementos ocultos</h4>
             <ul>
               <li>
                 <a href="componentes/elementos-ocultos/accordion.html">
@@ -308,7 +312,7 @@
           </section>
           <section class="category">
             <span class="material-icons category-icon notranslate" aria-hidden="true" translate="no"> tune </span>
-            <h3>Formulários</h3>
+            <h4>Formulários</h4>
             <ul>
               <li>
                 <a href="componentes/formularios/botao.html">
@@ -671,7 +675,7 @@
             </ol>
             <h4>Como saber se está pronto</h4>
             <p>Peça ao assistente para confirmar que encontra a skill, consulta o Magoo e consegue ler o componente do link. Se algo faltar, ele deve explicar qual conexão precisa de ajuste. Para escrever anotações no Figma, peça essa ação e indique o arquivo de destino.</p>
-            <p class="figma-availability">Os guias dos 41 componentes fazem parte da versão 1.8.0. Ao configurar o Magoo, use a versão indicada nesta página e peça ao assistente para confirmar a versão consultada. Conexões antigas precisam ser atualizadas e reiniciadas.</p>
+            <p class="figma-availability">Os guias dos 41 componentes fazem parte da versão 1.9.0. Ao configurar o Magoo, use a versão indicada nesta página e peça ao assistente para confirmar a versão consultada. Conexões antigas precisam ser atualizadas e reiniciadas.</p>
           </article>
           <div class="native-skill-column">
             <aside class="context-card native-skill-guide" aria-labelledby="native-skill-title">
@@ -770,12 +774,12 @@
             <div>
               <dt>Argumentos</dt>
               <dd>
-                <code>-y @acessibilidade/magoo-mcp@1.8.0</code>
+                <code>-y @acessibilidade/magoo-mcp@1.9.0</code>
                 <p>
                   Se o aplicativo pedir argumentos separados, adicione
                   <code>-y</code>
                   e
-                  <code>@acessibilidade/magoo-mcp@1.8.0</code>
+                  <code>@acessibilidade/magoo-mcp@1.9.0</code>
                   como dois itens.
                 </p>
               </dd>
@@ -910,7 +914,7 @@
               </h3>
             </dt>
             <dd id="faq-answer-7" aria-labelledby="faq-trigger-7">
-              <p>Registre o componente, a URL, a versão consultada e a data. Ao adotar uma nova versão, revise as diferenças e os testes do seu sistema. A configuração MCP apresentada fixa a versão 1.8.0 e não troca automaticamente para uma versão futura.</p>
+              <p>Registre o componente, a URL, a versão consultada e a data. Ao adotar uma nova versão, revise as diferenças e os testes do seu sistema. A configuração MCP apresentada fixa a versão 1.9.0 e não troca automaticamente para uma versão futura.</p>
             </dd>
           </div>
           <div class="faq-item">
@@ -924,6 +928,19 @@
             </dt>
             <dd id="faq-answer-8" aria-labelledby="faq-trigger-8">
               <p>Envie dicas, sugestões, melhorias para o e-mail oi@tudoeacessibilidade.com.br informando no assunto o projeto Magoo.</p>
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt>
+              <h3>
+                <button class="faq-trigger" id="faq-trigger-9" type="button" aria-expanded="true" aria-controls="faq-answer-9">
+                  O Magoo resolve meus problemas de acessibilidade sozinho?
+                  <span class="material-icons notranslate" translate="no" aria-hidden="true"> remove </span>
+                </button>
+              </h3>
+            </dt>
+            <dd id="faq-answer-9" aria-labelledby="faq-trigger-9">
+              <p>Não. As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.</p>
             </dd>
           </div>
         </dl>

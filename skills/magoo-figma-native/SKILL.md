@@ -1,9 +1,15 @@
 ---
 name: magoo-figma-native
-description: Revise e documente estados e comportamentos de componentes no Figma Design ou Make com a biblioteca educacional Magoo, de Marcelo Sales. Use para decisões de interação e anotações de design; não para certificar acessibilidade.
+description: Consulte os fundamentos de interação e acessibilidade e seus tokens de design. Revise e documente estados e comportamentos de componentes no Figma Design ou Make com a biblioteca educacional Magoo, de Marcelo Sales. Use para decisões de interação e anotações de design; não para certificar acessibilidade.
 ---
 
 # Magoo no agente do Figma
+
+Em toda consulta, inclusive buscas e resumos, mostre este aviso uma única vez no idioma da pessoa, antes do crédito da fonte.
+
+> As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.
+
+Para Foco visível, Áreas de interação, Cores e contraste, Estados e feedback, Movimento e preferências e Tempo de interação, use os IDs correspondentes (foco-visivel, areas-de-interacao, cores-e-contraste, estados-e-feedback, movimento-e-preferencias, tempo-de-interacao). Consulte `https://magoo.cc/content/fundamentos/<id>.json` e localize a orientação pelo ID do componente em `componentRelations`. Se a fonte não estiver disponível, solicite o JSON. Diferencie exemplos de tokens, padrões de comportamento e requisitos WCAG. Preserve IDs, condições, versão e autoria.
 
 Transforme orientações educacionais de Marcelo Sales em decisões concretas de design usando os recursos disponíveis no próprio Figma. Esta skill é um único arquivo e não depende de Codex, de outras skills ou da instalação de um MCP local. A biblioteca é uma fonte externa: importar a skill não incorpora seu conteúdo nem garante acesso à internet.
 

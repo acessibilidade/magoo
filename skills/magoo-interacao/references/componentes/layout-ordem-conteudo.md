@@ -2,12 +2,15 @@
 
 - ID: `layout-ordem-conteudo`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/estrutura/layout-ordem-conteudo.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Organiza agrupamentos, leitura e navegação em diferentes tamanhos de tela, preservando relações, contexto e acesso aos controles.
+[Foco visível](../fundamentos/foco-visivel.md) — Preserve a localização visual do foco ao reorganizar colunas e ampliar a tela. [foco-visivel.layout-ordem-conteudo]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Confira a separação dos alvos após a reorganização em uma coluna. [areas-de-interacao.layout-ordem-conteudo]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Evite deslocamentos animados ao reorganizar conteúdos. [movimento-e-preferencias.layout-ordem-conteudo]
 
 <!-- id: interaction-design -->
 ## Design de interação

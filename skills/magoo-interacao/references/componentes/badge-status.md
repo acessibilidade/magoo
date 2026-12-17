@@ -2,12 +2,15 @@
 
 - ID: `badge-status`
 - Categoria: mensagens
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/mensagens/badge-status.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Comunicam contagens e estados associados a um item, com significado textual e atualizações compreensíveis.
+[Foco visível](../fundamentos/foco-visivel.md) — Mantenha o foco no controle associado. Uma contagem estática não precisa de uma parada própria. [foco-visivel.badge-status]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Inclua uma indicação textual junto à cor do status. [cores-e-contraste.badge-status]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Atualize a contagem sem repetir o nome do controle. [estados-e-feedback.badge-status]
 
 <!-- id: interaction-design -->
 ## Design de interação

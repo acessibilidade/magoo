@@ -1,0 +1,539 @@
+{
+  "id": "movimento-e-preferencias",
+  "name": "Movimento e preferências",
+  "path": "fundamentos/movimento-e-preferencias.html",
+  "summary": "Como preservar o sentido de uma mudança quando a pessoa reduz animações ou interrompe uma reprodução.",
+  "author": "Marcelo Sales",
+  "contentVersion": "1.9.0",
+  "source": {
+    "originalUrl": "https://magoo.cc/pt-br/fundamentos/movimento-e-preferencias.html"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Visão geral",
+      "blocks": [
+        {
+          "id": "movimento-e-preferencias.overview.1",
+          "type": "h3",
+          "text": "Para que serve o movimento?"
+        },
+        {
+          "id": "movimento-e-preferencias.overview.2",
+          "type": "p",
+          "text": "Uma transição pode explicar de onde veio um painel ou para onde foi um item. Deslocamentos amplos, zoom e paralaxe também podem provocar desconforto vestibular, desorientação ou distração."
+        },
+        {
+          "id": "movimento-e-preferencias.overview.3",
+          "type": "h3",
+          "text": "O que precisa permanecer?"
+        },
+        {
+          "id": "movimento-e-preferencias.overview.4",
+          "type": "p",
+          "text": "Desenhe primeiro os estados inicial e final. Uma mudança de posição pode ser comunicada por texto, uma seleção por uma marca e uma operação em andamento por uma mensagem de progresso."
+        },
+        {
+          "id": "movimento-e-preferencias.overview.5",
+          "type": "p",
+          "text": "Diferencie movimento iniciado pela pessoa, reprodução automática e flashes. Cada situação tem riscos e critérios próprios."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design de interação",
+      "blocks": [
+        {
+          "id": "movimento-e-preferencias.design.1",
+          "type": "h3",
+          "text": "Guia rápido para designers"
+        },
+        {
+          "id": "movimento-e-preferencias.design.2",
+          "type": "p",
+          "text": "Para cada transição, indique gatilho, duração, distância, efeito, alternativa reduzida e ponto de repouso. Remova o deslocamento dispensável em vez de apenas acelerá-lo."
+        },
+        {
+          "id": "movimento-e-preferencias.design.3",
+          "type": "h3",
+          "text": "1. Movimento opcional"
+        },
+        {
+          "id": "movimento-e-preferencias.design.4",
+          "type": "p",
+          "text": "Acione Mover e observe o destino indicado em texto. Ative a redução local e repita. Se o sistema já solicitar menos movimento, a troca será imediata nos dois casos."
+        },
+        {
+          "id": "movimento-e-preferencias.design.5",
+          "type": "demo",
+          "text": "motion"
+        },
+        {
+          "id": "movimento-e-preferencias.design.6",
+          "type": "h3",
+          "text": "2. Conteúdo sob controle"
+        },
+        {
+          "id": "movimento-e-preferencias.design.7",
+          "type": "p",
+          "text": "Inicie a sequência de dicas, pause e avance manualmente. A preferência de movimento não substitui o controle de atualizações. A sequência começa parada."
+        },
+        {
+          "id": "movimento-e-preferencias.design.8",
+          "type": "demo",
+          "text": "tips"
+        },
+        {
+          "id": "movimento-e-preferencias.design.9",
+          "type": "h3",
+          "text": "O que revisar"
+        },
+        {
+          "id": "movimento-e-preferencias.design.10",
+          "type": "li",
+          "text": "Confira se a tarefa continua compreensível sem assistir à transição. Preserve o foco e o acesso ao controle de pausa."
+        }
+      ]
+    },
+    {
+      "id": "tokens",
+      "title": "Design Tokens",
+      "blocks": [
+        {
+          "id": "movimento-e-preferencias.tokens.1",
+          "type": "h3",
+          "text": "Tokens semânticos sugeridos"
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.notice",
+          "type": "p",
+          "text": "Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG."
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.3",
+          "type": "demo",
+          "text": "tokens"
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.4",
+          "type": "h3",
+          "text": "Do valor básico ao componente"
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.5",
+          "type": "p",
+          "text": "Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão."
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.6",
+          "type": "demo",
+          "text": "aliases"
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.7",
+          "type": "h3",
+          "text": "Regras de comportamento do Magoo"
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.8",
+          "type": "p",
+          "text": "Estas orientações complementam os tokens e não são tipos do DTCG."
+        },
+        {
+          "id": "movimento-e-preferencias.tokens.9",
+          "type": "demo",
+          "text": "patterns"
+        }
+      ]
+    },
+    {
+      "id": "acceptance-criteria",
+      "title": "Gherkin",
+      "blocks": [
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.1",
+          "type": "p",
+          "text": "Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade."
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.2",
+          "type": "h3",
+          "text": "Cenário: Mudar de posição com menos movimento"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.3",
+          "type": "h4",
+          "text": "Navegação por teclado"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.4",
+          "type": "step",
+          "text": "DADO que a redução local está ativa"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.5",
+          "type": "step",
+          "text": "QUANDO aciono Mover com `Enter`"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.6",
+          "type": "step",
+          "text": "ENTÃO VEJO a nova posição sem deslocamento animado"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.7",
+          "type": "h4",
+          "text": "Leitor de telas para desktop"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.8",
+          "type": "step",
+          "text": "DADO que estou no botão Mover"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.9",
+          "type": "step",
+          "text": "QUANDO aciono o botão"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.10",
+          "type": "step",
+          "text": "ENTÃO OUÇO o destino sem mudança de foco"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.11",
+          "type": "h4",
+          "text": "Leitor de telas para dispositivos móveis"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.12",
+          "type": "step",
+          "text": "DADO que a opção de redução está disponível"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.13",
+          "type": "step",
+          "text": "QUANDO ativo a opção com `toque duplo`"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.14",
+          "type": "step",
+          "text": "ENTÃO OUÇO a opção marcada"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.15",
+          "type": "h4",
+          "text": "Cenário: Pausar dicas"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.16",
+          "type": "step",
+          "text": "DADO que a sequência está em andamento"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.17",
+          "type": "step",
+          "text": "QUANDO aciono Pausar"
+        },
+        {
+          "id": "movimento-e-preferencias.acceptance-criteria.18",
+          "type": "step",
+          "text": "ENTÃO VEJO a dica atual permanecer até solicitar outra mudança"
+        }
+      ]
+    },
+    {
+      "id": "considerations",
+      "title": "Pontos de atenção",
+      "blocks": [
+        {
+          "id": "movimento-e-preferencias.considerations.1",
+          "type": "h3",
+          "text": "Preferências do sistema"
+        },
+        {
+          "id": "movimento-e-preferencias.considerations.2",
+          "type": "p",
+          "text": "Consulte `prefers-reduced-motion: reduce` também quando a preferência mudar durante o uso. Aplique a alternativa a transições, rolagem suave e animações controladas por script. Evite depender do fim de uma animação para concluir a tarefa."
+        },
+        {
+          "id": "movimento-e-preferencias.considerations.3",
+          "type": "h3",
+          "text": "Reprodução e flashes"
+        },
+        {
+          "id": "movimento-e-preferencias.considerations.4",
+          "type": "p",
+          "text": "Para movimento, piscadas ou rolagem que começam automaticamente, duram mais de cinco segundos e aparecem junto a outro conteúdo, ofereça pausa, parada ou ocultação, salvo quando essenciais. Atualizações automáticas em paralelo têm regra própria, sem esse limite de cinco segundos."
+        },
+        {
+          "id": "movimento-e-preferencias.considerations.5",
+          "type": "p",
+          "text": "Evite flashes. O critério 2.3.1 trata da frequência e dos limites de flash geral e vermelho. A preferência de movimento reduzido não elimina esse risco."
+        },
+        {
+          "id": "movimento-e-preferencias.considerations.6",
+          "type": "h3",
+          "text": "Na implementação"
+        },
+        {
+          "id": "movimento-e-preferencias.considerations.7",
+          "type": "li",
+          "text": "Teste com redução ligada e desligada, inclusive durante a transição. Ao pausar, confirme que o conteúdo permanece disponível e que o foco não muda sozinho."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Componentes relacionados",
+      "blocks": [
+        {
+          "id": "movimento-e-preferencias.related.1",
+          "type": "p",
+          "text": "A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco."
+        },
+        {
+          "id": "movimento-e-preferencias.related.2",
+          "type": "demo",
+          "text": "relations"
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Referências",
+      "blocks": [
+        {
+          "id": "movimento-e-preferencias.references.1",
+          "type": "p",
+          "text": "Consulte as referências de Movimento e preferências e verifique as condições e exceções de cada critério."
+        },
+        {
+          "id": "movimento-e-preferencias.references.2",
+          "type": "notice",
+          "label": "Importante:",
+          "text": "A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material."
+        },
+        {
+          "id": "movimento-e-preferencias.references.3",
+          "type": "notice",
+          "label": "Isenção de responsabilidade:",
+          "text": "Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de \"copiar\" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações."
+        },
+        {
+          "id": "movimento-e-preferencias.references.4",
+          "type": "h3",
+          "text": "WCAG 2.2"
+        },
+        {
+          "id": "movimento-e-preferencias.references.5",
+          "type": "demo",
+          "text": "wcag"
+        },
+        {
+          "id": "movimento-e-preferencias.references.6",
+          "type": "h3",
+          "text": "Referências complementares"
+        },
+        {
+          "id": "movimento-e-preferencias.references.7",
+          "type": "demo",
+          "text": "resources"
+        }
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "id": "motion.duration.standard",
+      "type": "duration",
+      "example": "300ms",
+      "purpose": "Duração de transição opcional"
+    },
+    {
+      "id": "motion.duration.reduced",
+      "type": "duration",
+      "example": "0ms",
+      "purpose": "Mudança imediata"
+    },
+    {
+      "id": "motion.distance.short",
+      "type": "dimension",
+      "example": "8px",
+      "purpose": "Deslocamento curto"
+    },
+    {
+      "id": "motion.distance.reduced",
+      "type": "dimension",
+      "example": "0px",
+      "purpose": "Sem deslocamento"
+    },
+    {
+      "id": "motion.duration.feedback",
+      "type": "duration",
+      "example": "150ms",
+      "purpose": "Retorno breve"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "motion.preference",
+      "guidance": "Respeite a preferência do sistema e a redução local."
+    },
+    {
+      "id": "motion.equivalence",
+      "guidance": "Preserve a informação sem animação."
+    },
+    {
+      "id": "motion.pause",
+      "guidance": "Permita pausar e retomar de forma previsível."
+    }
+  ],
+  "aliases": [
+    {
+      "primitive": "duration.medium",
+      "example": "300ms",
+      "semantic": "motion.duration.standard",
+      "component": "panel.transition.duration"
+    },
+    {
+      "primitive": "duration.none",
+      "example": "0ms",
+      "semantic": "motion.duration.reduced",
+      "component": "panel.reduced.duration"
+    }
+  ],
+  "references": [
+    {
+      "id": "animation-from-interactions",
+      "group": "wcag",
+      "title": "2.3.3 · AAA · Animação de interações — permita desativar movimento não essencial.",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html"
+    },
+    {
+      "id": "pause-stop-hide",
+      "group": "wcag",
+      "title": "2.2.2 · A · Pausar, parar, ocultar",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html"
+    },
+    {
+      "id": "three-flashes-or-below-threshold",
+      "group": "wcag",
+      "title": "2.3.1 · A · Três flashes ou abaixo do limite",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+    },
+    {
+      "id": "dtcg",
+      "group": "resources",
+      "title": "Design Tokens Community Group — Format Module",
+      "url": "https://www.designtokens.org/tr/2025.10/format/"
+    }
+  ],
+  "componentRelations": [
+    {
+      "id": "movimento-e-preferencias.carrossel",
+      "componentId": "carrossel",
+      "relationship": "direct",
+      "guidance": "Permita controlar a rotação e trocar slides sem deslocamento animado.",
+      "sourceIds": [
+        "carrossel.designer-guide.6"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.carregamento-progresso",
+      "componentId": "carregamento-progresso",
+      "relationship": "direct",
+      "guidance": "Preserve uma descrição textual ao remover o indicador animado.",
+      "sourceIds": [
+        "carregamento-progresso.designer-guide.11"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.accordion",
+      "componentId": "accordion",
+      "relationship": "conditional",
+      "guidance": "Mostre o painel imediatamente na variante reduzida.",
+      "sourceIds": [
+        "accordion.interaction-design.9"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.modal",
+      "componentId": "modal",
+      "relationship": "conditional",
+      "guidance": "Remova zoom de entrada sem alterar o foco inicial.",
+      "sourceIds": [
+        "modal.designer-guide.8"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.abas",
+      "componentId": "abas",
+      "relationship": "conditional",
+      "guidance": "Troque o painel sem exigir que a pessoa acompanhe o deslocamento.",
+      "sourceIds": [
+        "abas.designer-guide.6"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.switch",
+      "componentId": "switch",
+      "relationship": "conditional",
+      "guidance": "Preserve a posição final e o estado mesmo sem transição.",
+      "sourceIds": [
+        "switch.designer-guide.6"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.toasts",
+      "componentId": "toasts",
+      "relationship": "conditional",
+      "guidance": "Evite que a entrada da mensagem atravesse a tela.",
+      "sourceIds": [
+        "toasts.designer-guide.6"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.drag-drop",
+      "componentId": "drag-drop",
+      "relationship": "conditional",
+      "guidance": "Indique a posição final em texto após reordenar.",
+      "sourceIds": [
+        "drag-drop.designer-guide.8"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.menu",
+      "componentId": "menu",
+      "relationship": "conditional",
+      "guidance": "Preserve a identificação do submenu aberto sem animação.",
+      "sourceIds": [
+        "menu.designer-guide.6"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.layout-ordem-conteudo",
+      "componentId": "layout-ordem-conteudo",
+      "relationship": "contextual",
+      "guidance": "Evite deslocamentos animados ao reorganizar conteúdos.",
+      "sourceIds": [
+        "layout-ordem-conteudo.designer-guide.10"
+      ]
+    },
+    {
+      "id": "movimento-e-preferencias.regioes-pagina",
+      "componentId": "regioes-pagina",
+      "relationship": "contextual",
+      "guidance": "Preserve o destino de navegação mesmo sem rolagem suave.",
+      "sourceIds": [
+        "regioes-pagina.designer-guide.text-4"
+      ]
+    }
+  ],
+  "keywords": [
+    "motion and preferences",
+    "reduced motion",
+    "animações"
+  ]
+}

@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tempo de interação | Magoo</title>
+    <meta name="description" content="Como oferecer tempo para ler, decidir, concluir uma tarefa e recuperar informações após uma interrupção." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Magoo" />
+    <meta property="og:title" content="Tempo de interação | Magoo" />
+    <meta property="og:description" content="Como oferecer tempo para ler, decidir, concluir uma tarefa e recuperar informações após uma interrupção." />
+
+    <meta name="twitter:title" content="Tempo de interação | Magoo" />
+    <meta name="twitter:description" content="Como oferecer tempo para ler, decidir, concluir uma tarefa e recuperar informações após uma interrupção." />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <script src="/js/locales/pt-br.js" defer=""></script>
+    <script src="/js/main.js" defer=""></script>
+    <script src="/js/analytics.js" defer=""></script>
+    <script src="/js/translate.js" defer=""></script>
+    <link rel="stylesheet" href="/css/focus.css" />
+    <script src="/js/focus.js" defer=""></script>
+    <script src="/js/foundation-demos.js" defer=""></script>
+    <meta property="og:url" content="https://magoo.cc/pt-br/fundamentos/tempo-de-interacao.html" />
+    <meta property="og:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:secure_url" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta name="twitter:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="author" content="Marcelo Sales" />
+    <link rel="canonical" href="https://magoo.cc/pt-br/fundamentos/tempo-de-interacao.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://magoo.cc/pt-br/fundamentos/tempo-de-interacao.html" />
+    <link rel="alternate" hreflang="en-US" href="https://magoo.cc/en/foundations/interaction-timing.html" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <link rel="alternate" hreflang="x-default" href="https://magoo.cc/pt-br/fundamentos/tempo-de-interacao.html" />
+    <script src="/js/languages.js" defer=""></script>
+  </head>
+  <body class="component-page" lang="pt-BR">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo<span class="sr-only"> na mesma página</span></a>
+    <header lang="pt-BR">
+      <div class="header-actions wrap utility-bar">
+        <nav>
+          <ul class="main-menu" aria-label="Menu principal" role="list">
+            <li>
+              <a href="https://github.com/acessibilidade/magoo" target="_blank" rel="noopener noreferrer">GitHub <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/@acessibilidade/magoo-mcp" target="_blank" rel="noopener noreferrer">npm <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+            </li>
+          </ul>
+        </nav>
+        <div class="language-controls">
+          <div class="language-selector notranslate" translate="no">
+            <span id="language-label" class="language-label">Seleciona o idioma</span>
+            <ul class="language-options" aria-labelledby="language-label" role="list">
+              <li>
+                <form action="/pt-br/fundamentos/tempo-de-interacao.html" method="get">
+                  <button class="language-option" type="submit" data-url="/pt-br/fundamentos/tempo-de-interacao.html" aria-pressed="true" lang="pt-BR" data-language="pt-br"><span class="material-icons" aria-hidden="true">check</span><span class="language-option-label">Português (BR)</span></button>
+                </form>
+              </li>
+              <li>
+                <form action="/en/foundations/interaction-timing.html" method="get">
+                  <button class="language-option" type="submit" data-url="/en/foundations/interaction-timing.html" aria-pressed="false" lang="en-US" data-language="en"><span class="language-option-label">English (US)</span></button>
+                </form>
+              </li>
+            </ul>
+          </div>
+          <div class="translation-control" data-page-language="pt" data-other-label="Selecionar outros idiomas">
+            <span id="translation-label" class="sr-only">Selecionar outros idiomas</span>
+            <div id="google_translate_element"></div>
+            <p id="translation-note" class="sr-only">Tradução automática</p>
+            <p class="translation-status" role="status">Carregando tradutor…</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar wrap">
+        <a class="brand" href="/pt-br" aria-label="Magoo — início"><img src="/img/logo-magoo.svg" alt="Magoo" width="142" height="55" /></a><span class="brand-note">faça seus componentes funcionarem corretamente</span><a class="library-link back-link" href="/pt-br"><span class="material-icons notranslate" aria-hidden="true" translate="no">arrow_back</span>Voltar para página principal</a>
+      </div>
+      <div class="component-heading wrap">
+        <nav class="page-breadcrumb" aria-label="Trilha de navegação">
+          <ol>
+            <li><a href="/pt-br">Índice geral</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span>Fundamentos</li>
+          </ol>
+        </nav>
+        <h1>Tempo de interação</h1>
+        <p>Como oferecer tempo para ler, decidir, concluir uma tarefa e recuperar informações após uma interrupção.</p>
+      </div>
+    </header>
+    <div class="documentation wrap">
+      <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="component-menu" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">menu</span>Índice de componentes</button>
+        <div class="menu-panel" id="component-menu">
+          <button class="menu-close" type="button" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">close</span>Fechar índice</button>
+          <h2 class="menu-title">Índice de componentes</h2>
+          <nav aria-label="Componentes">
+            <h3>Fundamentos</h3>
+            <ul>
+              <li><a href="/pt-br/fundamentos/foco-visivel.html">Foco visível</a></li>
+              <li><a href="/pt-br/fundamentos/areas-de-interacao.html">Áreas de interação</a></li>
+              <li><a href="/pt-br/fundamentos/cores-e-contraste.html">Cores e contraste</a></li>
+              <li><a href="/pt-br/fundamentos/estados-e-feedback.html">Estados e feedback</a></li>
+              <li><a href="/pt-br/fundamentos/movimento-e-preferencias.html">Movimento e preferências</a></li>
+              <li><a href="/pt-br/fundamentos/tempo-de-interacao.html" aria-current="page">Tempo de interação</a></li>
+            </ul>
+            <h3>Estrutura</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo</a></li>
+              <li><a href="/pt-br/componentes/estrutura/regioes-pagina.html">Regiões da página</a></li>
+              <li>
+                <a href="/pt-br/componentes/estrutura/titulos.html">Títulos (Cabeçalhos)</a>
+              </li>
+              <li><a href="/pt-br/componentes/estrutura/tabelas.html">Tabelas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/listas.html">Listas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a></li>
+              <li><a href="/pt-br/componentes/estrutura/cards.html">Cards</a></li>
+              <li><a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a></li>
+            </ul>
+            <h3>Mensagens</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/mensagens/alertas.html">Alertas</a></li>
+              <li><a href="/pt-br/componentes/mensagens/dialogs.html">Dialogs</a></li>
+              <li><a href="/pt-br/componentes/mensagens/validacao-formularios.html">Validação de formulários</a></li>
+              <li><a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a></li>
+              <li><a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a></li>
+              <li><a href="/pt-br/componentes/mensagens/estados-vazios.html">Estados vazios</a></li>
+              <li><a href="/pt-br/componentes/mensagens/badge-status.html">Badge e indicador de status</a></li>
+            </ul>
+            <h3>Navegação</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/navegacao/breadcrumb.html">Breadcrumb</a></li>
+              <li><a href="/pt-br/componentes/navegacao/menu.html">Menu</a></li>
+              <li>
+                <a href="/pt-br/componentes/navegacao/links.html">Links</a>
+              </li>
+              <li><a href="/pt-br/componentes/navegacao/paginacao.html">Paginação</a></li>
+              <li><a href="/pt-br/componentes/navegacao/carrossel.html">Carrossel</a></li>
+              <li><a href="/pt-br/componentes/navegacao/drag-drop.html">Drag'n'Drop</a></li>
+              <li><a href="/pt-br/componentes/navegacao/indicador-etapas.html">Indicador de etapas</a></li>
+            </ul>
+            <h3>Elementos ocultos</h3>
+            <ul>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/accordion.html">Accordion</a>
+              </li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/detalhes-mais-informacoes.html">Detalhes e Mais informações</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/abas.html">Abas</a></li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/tooltip-popover.html">Tooltip e Popover</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/modal.html">Modal</a></li>
+            </ul>
+            <h3>Formulários</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/formularios/botao.html">Botão</a></li>
+              <li><a href="/pt-br/componentes/formularios/checkbox.html">Checkbox</a></li>
+              <li>
+                <a href="/pt-br/componentes/formularios/radio-button.html">Radio Button</a>
+              </li>
+              <li><a href="/pt-br/componentes/formularios/input-text.html">Input "text"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-email.html">Input "email"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-search.html">Input "search"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-password.html">Input "password"</a></li>
+              <li><a href="/pt-br/componentes/formularios/select.html">Select (Combo)</a></li>
+              <li><a href="/pt-br/componentes/formularios/slider.html">Slider</a></li>
+              <li><a href="/pt-br/componentes/formularios/switch.html">Switch</a></li>
+              <li><a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a></li>
+              <li><a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a></li>
+              <li><a href="/pt-br/componentes/formularios/datas-intervalos.html">Datas e intervalos</a></li>
+              <li><a href="/pt-br/componentes/formularios/textarea.html">Textarea</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main id="conteudo" class="component-content foundation" lang="pt-BR">
+        <div class="guidance-note" role="note">
+          <p><strong>Importante: A revisão profissional é essencial</strong></p>
+          <p>As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.</p>
+        </div>
+        <ul class="nav nav-tabs" role="tablist" aria-label="Seções do fundamento">
+          <li role="presentation"><button class="nav-link" type="button" id="tab-overview" role="tab" aria-controls="overview" aria-selected="true">Visão geral</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-design" role="tab" aria-controls="design" aria-selected="false">Design</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-tokens" role="tab" aria-controls="tokens" aria-selected="false">Tokens</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-acceptance-criteria" role="tab" aria-controls="acceptance-criteria" aria-selected="false">Gherkin</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-considerations" role="tab" aria-controls="considerations" aria-selected="false">Cuidados</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-related" role="tab" aria-controls="related" aria-selected="false">Componentes</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-references" role="tab" aria-controls="references" aria-selected="false">Referências</button></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane" id="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+            <h2 class="titulo-mobile">Visão geral</h2>
+            <h3 class="mt-3">Quem controla o tempo?</h3>
+            <p>Ler com ampliação, preencher dados por voz ou navegar por acionadores pode exigir mais tempo. Um aviso curto pode desaparecer antes de ser localizado. Um limite de sessão pode apagar o trabalho de vários minutos.</p>
+            <h3>Duração, espera ou limite?</h3>
+            <p>Diferencie o atraso para mostrar uma dica, a duração de uma mensagem e o prazo para decidir. Identifique o que se perde quando cada período termina e como a pessoa pode continuar.</p>
+            <p>Se não houver motivo para limitar o tempo, mantenha a ação disponível até a pessoa concluir ou dispensar o conteúdo.</p>
+          </div>
+          <div class="tab-pane" id="design" role="tabpanel" aria-labelledby="tab-design" tabindex="0">
+            <h2 class="titulo-mobile">Design de interação</h2>
+            <h3 class="mt-3">Guia rápido para designers</h3>
+            <p>Desenhe o aviso prévio, as opções de extensão ou desativação, o fim do prazo e o retorno à tarefa. Registre se os dados serão preservados.</p>
+            <h3>1. Prazo simulado</h3>
+            <p>Inicie uma contagem de 30 segundos. Acrescente tempo ou desligue o limite. O exemplo fica nesta página e não encerra nenhuma sessão. O aviso já aparece no início.</p>
+            <div class="focus-demo lab lab-timer">
+              <div><span>Tempo restante em segundos</span> <strong role="timer" aria-live="off">30</strong></div>
+              <div class="lab-actions"><button type="button">Iniciar contagem</button><button type="button" aria-disabled="true">Adicionar 30 segundos</button><button type="button" aria-disabled="true">Desligar limite</button></div>
+              <output></output>
+              <span hidden="" data-start="">Você tem 30 segundos. Adicione tempo ou desligue o limite.</span>
+              <span hidden="" data-added="">Mais 30 segundos disponíveis.</span>
+              <span hidden="" data-off="">Limite desligado.</span>
+              <span hidden="" data-expired="">Prazo encerrado. Inicie outra contagem quando quiser.</span>
+            </div>
+            <h3>2. Mensagem recuperável</h3>
+            <p>Mostre o aviso e aguarde cinco segundos. A confirmação temporária desaparece, mas a mesma informação continua no histórico. O intervalo serve para demonstrar a recuperação.</p>
+            <div class="focus-demo lab lab-history">
+              <button type="button">Mostrar aviso</button><output></output>
+              <details>
+                <summary>Histórico</summary>
+                <p>Nenhum aviso até agora.</p>
+              </details>
+              <span hidden="" data-report="">Relatório disponível para consulta.</span>
+            </div>
+            <h3>O que documentar</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li>Defina o início da contagem, o que reinicia o prazo, quais ações permanecem disponíveis e o destino do foco após uma interrupção.</li>
+            </ul>
+          </div>
+          <div class="tab-pane" id="tokens" role="tabpanel" aria-labelledby="tab-tokens" tabindex="0">
+            <h2 class="titulo-mobile">Design Tokens</h2>
+            <h3 class="mt-3">Tokens semânticos sugeridos</h3>
+            <p>Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Token</th>
+                  <th role="columnheader" scope="col">Tipo</th>
+                  <th role="columnheader" scope="col">Finalidade</th>
+                  <th role="columnheader" scope="col">Exemplo</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />warning.<wbr />lead</code>
+                  </th>
+                  <td role="cell"><code>duration</code></td>
+                  <td role="cell">Antecedência ilustrativa do aviso</td>
+                  <td role="cell"><code>30000ms</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />extension</code>
+                  </th>
+                  <td role="cell"><code>duration</code></td>
+                  <td role="cell">Acréscimo por solicitação no exemplo</td>
+                  <td role="cell"><code>30000ms</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />notice.<wbr />duration</code>
+                  </th>
+                  <td role="cell"><code>duration</code></td>
+                  <td role="cell">Permanência do aviso recuperável</td>
+                  <td role="cell"><code>5000ms</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />hint.<wbr />delay</code>
+                  </th>
+                  <td role="cell"><code>duration</code></td>
+                  <td role="cell">Espera para exibir uma dica</td>
+                  <td role="cell"><code>300ms</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />search.<wbr />delay</code>
+                  </th>
+                  <td role="cell"><code>duration</code></td>
+                  <td role="cell">Espera após digitação na busca</td>
+                  <td role="cell"><code>400ms</code></td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Do valor básico ao componente</h3>
+            <p>Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Valor básico</th>
+                  <th role="columnheader" scope="col">Uso semântico</th>
+                  <th role="columnheader" scope="col">Uso no componente</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>duration.<wbr />30s</code> <code>30000ms</code>
+                  </th>
+                  <td role="cell">
+                    <code>timing.<wbr />warning.<wbr />lead</code>
+                  </td>
+                  <td role="cell">
+                    <code>session.<wbr />warning.<wbr />lead</code>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>duration.<wbr />30s</code> <code>30000ms</code>
+                  </th>
+                  <td role="cell">
+                    <code>timing.<wbr />extension</code>
+                  </td>
+                  <td role="cell">
+                    <code>session.<wbr />extension</code>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Regras de comportamento do Magoo</h3>
+            <p>Estas orientações complementam os tokens e não são tipos do DTCG.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Padrão</th>
+                  <th role="columnheader" scope="col">Finalidade</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />control</code>
+                  </th>
+                  <td role="cell">Permita desligar, ajustar ou estender o limite quando aplicável.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />recovery</code>
+                  </th>
+                  <td role="cell">Preserve a informação e a possibilidade de concluir a tarefa.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>timing.<wbr />announcement</code>
+                  </th>
+                  <td role="cell">Anuncie avisos relevantes sem narrar cada segundo.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tab-pane" id="acceptance-criteria" role="tabpanel" aria-labelledby="tab-acceptance-criteria" tabindex="0">
+            <h2 class="titulo-mobile">Gherkin</h2>
+            <p class="mt-3">Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade.</p>
+            <h3>Cenário: Controlar o prazo</h3>
+            <h4 class="mt-4">Navegação por teclado</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que a contagem está ativa</li>
+              <li>QUANDO aciono o acréscimo com <code data-interaction-label="true">Enter</code></li>
+              <li>ENTÃO VEJO o tempo restante aumentar em 30 segundos</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para desktop</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que o leitor está ativo</li>
+              <li>QUANDO inicio a contagem</li>
+              <li>ENTÃO OUÇO o aviso inicial sem anúncios a cada segundo</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para dispositivos móveis</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que o limite está ativo</li>
+              <li>QUANDO desligo o limite com <code data-interaction-label="true">toque duplo</code></li>
+              <li>ENTÃO OUÇO que a contagem foi desativada</li>
+            </ol>
+            <h4 class="mt-4">Cenário: Consultar o histórico</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que a confirmação temporária desapareceu</li>
+              <li>QUANDO abro o histórico</li>
+              <li>ENTÃO VEJO a mesma informação disponível</li>
+            </ol>
+          </div>
+          <div class="tab-pane" id="considerations" role="tabpanel" aria-labelledby="tab-considerations" tabindex="0">
+            <h2 class="titulo-mobile">Pontos de atenção</h2>
+            <h3 class="mt-3">Alternativas do critério 2.2.1</h3>
+            <p>Para um limite definido pelo conteúdo, permita desligá-lo antes de encontrá-lo ou ajustá-lo previamente em uma faixa de pelo menos dez vezes o padrão. Outra opção é avisar antes do fim, dar ao menos 20 segundos para uma ação simples de extensão e permitir pelo menos dez extensões.</p>
+            <p>Verifique separadamente as exceções de evento em tempo real sem alternativa, limite essencial e prazo superior a 20 horas. Os valores de tokens não determinam se uma exceção se aplica.</p>
+            <h3>Inatividade e recuperação</h3>
+            <p>No nível AAA, avise sobre a duração da inatividade que pode causar perda de dados, salvo quando os dados forem preservados por mais de 20 horas sem ação. Teste a retomada após expiração real, inclusive em outra aba do navegador.</p>
+            <ul class="lista-detalhe link-padrao">
+              <li>Em dicas abertas por foco ou ponteiro, confira dispensa, permanência e acesso ao conteúdo adicional conforme o critério 1.4.13. Um atraso fixo não resolve essas condições.</li>
+            </ul>
+          </div>
+          <div class="tab-pane" id="related" role="tabpanel" aria-labelledby="tab-related" tabindex="0">
+            <h2 class="titulo-mobile">Componentes relacionados</h2>
+            <p class="mt-3">A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco.</p>
+            <div hidden="" id="relation-filter">
+              <label for="relationship">Filtrar por relação</label>
+              <div class="select-control">
+                <select class="combo" id="relationship">
+                  <option value="">Todas as relações</option>
+                  <option value="direct">Direta</option>
+                  <option value="conditional">Condicional</option>
+                  <option value="contextual">Contextual</option>
+                </select>
+              </div>
+              <output id="relation-count"></output>
+            </div>
+            <section class="relation-group">
+              <h3>Mensagens</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a> · <strong>Direta</strong>
+                  <p>Mantenha a informação recuperável e as ações importantes disponíveis.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/mensagens/alertas.html">Alertas</a> · <strong>Direta</strong>
+                  <p>Dê tempo para ler e agir sobre o aviso.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/mensagens/dialogs.html">Dialogs</a> · <strong>Condicional</strong>
+                  <p>Avise sobre o prazo e ofereça extensão antes da expiração.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/mensagens/validacao-formularios.html">Validação de formulários</a> · <strong>Contextual</strong>
+                  <p>Mantenha o erro disponível durante a correção.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a> · <strong>Contextual</strong>
+                  <p>Diferencie espera da operação e prazo para uma ação.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Navegação</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/carrossel.html">Carrossel</a> · <strong>Direta</strong>
+                  <p>Permita interromper a troca automática para concluir a leitura.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/navegacao/menu.html">Menu</a> · <strong>Condicional</strong>
+                  <p>Preserve o submenu durante o percurso do ponteiro.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Elementos ocultos</h3>
+              <ul>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/elementos-ocultos/tooltip-popover.html">Tooltip e Popover</a> · <strong>Condicional</strong>
+                  <p>Em variantes abertas pelo ponteiro, preserve a dica durante o percurso até ela.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Formulários</h3>
+              <ul>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/formularios/input-search.html">Input "search"</a> · <strong>Condicional</strong>
+                  <p>Ao atualizar durante a digitação, evite interromper a entrada.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a> · <strong>Condicional</strong>
+                  <p>Ignore resultados atrasados para um termo anterior.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a> · <strong>Condicional</strong>
+                  <p>Permita acompanhar a espera e recuperar falhas sem repetir todo o envio.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <div class="tab-pane" id="references" role="tabpanel" aria-labelledby="tab-references" tabindex="0">
+            <h2 class="titulo-mobile">Referências</h2>
+            <p class="mt-3">Consulte as referências de Tempo de interação e verifique as condições e exceções de cada critério.</p>
+            <p><strong>Importante:</strong> A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material.</p>
+            <p><strong>Isenção de responsabilidade:</strong> Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de "copiar" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações.</p>
+            <h3>WCAG 2.2</h3>
+            <ul>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html" target="_blank" rel="noopener noreferrer">2.2.1 · A · Tempo ajustável<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html" target="_blank" rel="noopener noreferrer">2.2.6 · AAA · Limites por inatividade<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html" target="_blank" rel="noopener noreferrer">2.2.2 · A · Pausar, parar, ocultar<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html" target="_blank" rel="noopener noreferrer">1.4.13 · AA · Conteúdo ao passar o ponteiro ou receber foco<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+            <h3>Referências complementares</h3>
+            <ul>
+              <li>
+                <a href="https://www.designtokens.org/tr/2025.10/format/" target="_blank" rel="noopener noreferrer">Design Tokens Community Group — Format Module<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer" lang="pt-BR">
+      <div class="wrap footer-main">
+        <div class="footer-about">
+          <p>O <strong>Magoo</strong> é uma biblioteca de comportamentos interativos. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou para atualizar um sistema já construído).</p>
+          <p>Explore comportamentos, métodos de interação e critérios de aceite para criar experiências mais acessíveis e inclusivas.</p>
+          <p class="footer-license">
+            <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Licença MIT <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+          </p>
+        </div>
+        <a class="initiative" href="https://www.tudoeacessibilidade.com.br/" target="_blank" rel="noopener noreferrer"><img src="/img/iniciativa-tudo-off.svg" width="350" height="67" alt="Uma iniciativa Tudo é Acessibilidade" /><span class="sr-only"> (abre em uma nova aba)</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,6 +1,14 @@
 # Catálogo Magoo
 
-Versão do conteúdo nesta cópia: 1.8.0. Autoria: Marcelo Sales.
+Versão do conteúdo nesta cópia: 1.9.0. Autoria: Marcelo Sales.
+
+## Fundamentos
+- Foco visível (`foco-visivel`) em references/fundamentos/foco-visivel.md
+- Áreas de interação (`areas-de-interacao`) em references/fundamentos/areas-de-interacao.md
+- Cores e contraste (`cores-e-contraste`) em references/fundamentos/cores-e-contraste.md
+- Estados e feedback (`estados-e-feedback`) em references/fundamentos/estados-e-feedback.md
+- Movimento e preferências (`movimento-e-preferencias`) em references/fundamentos/movimento-e-preferencias.md
+- Tempo de interação (`tempo-de-interacao`) em references/fundamentos/tempo-de-interacao.md
 
 Use os IDs abaixo para abrir references/componentes/<id>.md.
 

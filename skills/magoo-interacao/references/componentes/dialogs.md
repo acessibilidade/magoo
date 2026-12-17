@@ -2,12 +2,15 @@
 
 - ID: `dialogs`
 - Categoria: mensagens
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-dialogs.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Apresentam mensagens e decisões em um contexto de diálogo com a pessoa.
+[Foco visível](../fundamentos/foco-visivel.md) — Deixe evidente onde a interação começa e qual ação receberá o comando. [foco-visivel.dialogs]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Diferencie uma confirmação que exige decisão de uma mensagem de status. [estados-e-feedback.dialogs]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Avise sobre o prazo e ofereça extensão antes da expiração. [tempo-de-interacao.dialogs]
 
 <!-- id: interaction-design -->
 ## Design de interação

@@ -1,3 +1,4 @@
+import { validateFoundation } from "../lib/foundations.js";
 import Ajv from "ajv";
 import { readFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
@@ -167,6 +168,7 @@ export function validateReferenceLinks(component) {
 }
 
 export function validateContent() {
+  validateFoundation();
   if (
     [
       catalog.contentVersion,

@@ -1,3 +1,4 @@
+import { foundations } from "../lib/foundations.js";
 import { categoryPaths } from "./categories.js";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
@@ -26,7 +27,12 @@ export async function writeDiscovery({
   contentCatalog = catalog,
 } = {}) {
   const pkg = JSON.parse(await readFile(new URL("package.json", root), "utf8"));
-  const paths = ["", ...categoryPaths(entries), ...entries.map((c) => c.path)];
+  const paths = [
+    "",
+    ...foundations.map((f) => f.path),
+    ...categoryPaths(entries),
+    ...entries.map((c) => c.path),
+  ];
   const urls = locales.flatMap((locale) =>
     paths.map((path) => localizedUrl(locale.id, path)),
   );
@@ -47,13 +53,18 @@ export async function writeDiscovery({
     attributionInstructions.en;
   await writeFile(
     new URL("llms.txt", outputRoot),
-    `# Magoo\n\n> Biblioteca educacional de comportamentos de interação de componentes, de Marcelo Sales.\n\nVersão do conteúdo: ${contentCatalog.contentVersion}. Idioma: ${contentCatalog.language}. Licença MIT para o conteúdo autoral; referências externas conservam suas próprias licenças.\n\n${instructions}\n\nOs arquivos JSON dos ${entries.length} componentes publicados contêm a fonte completa das cinco seções, com IDs estáveis e referências. O MCP é somente de leitura, executado localmente por STDIO; não há endpoint HTTP MCP. Instalação: Node.js 20.19 ou superior, comando npx, argumentos -y ${pkg.name}@${pkg.version}.\n\n## Catálogo e integração\n\n- [Magoo Interação (ZIP)](https://magoo.cc/downloads/magoo-interacao.zip): instruções e referências em português para consulta sem servidor MCP; preserve a pasta completa.\n- [Magoo para Codex com Figma (ZIP)](https://magoo.cc/downloads/magoo-figma.zip): requer o MCP Magoo e a integração com o Figma para atuar no arquivo.\n- [Magoo para o agente do Figma Design ou Make em português](https://magoo.cc/downloads/magoo-figma-native.md) e [em inglês](https://magoo.cc/downloads/magoo-figma-native.en.md): importe o arquivo do idioma escolhido no Figma.\n- [Catálogo JSON](https://magoo.cc/content/catalog.json): componentes publicados, versão e itens planejados.\n- [Manifesto ARD](https://magoo.cc/.well-known/ard.json): descoberta do MCP local e instruções de instalação.\n- [Documentação do projeto](https://github.com/acessibilidade/magoo/blob/master/README.md): desenvolvimento, MCP e autoria.\n\n## Componentes — fonte estruturada\n\n${entries.map((c) => `- [${label(c.name)}](https://magoo.cc/content/componentes/${c.id}.json): ${label(c.summary)} Versão ${c.contentVersion}.`).join("\n")}\n\n## Optional\n\n- [Biblioteca em português](https://magoo.cc/pt-br) e [em inglês](https://magoo.cc/en).\n- [Histórico](https://github.com/acessibilidade/magoo/blob/master/CHANGELOG.md): revisões do conteúdo.\n- [Licença](https://github.com/acessibilidade/magoo/blob/master/LICENSE): condições de uso.\n`,
+    `# Magoo\n\n> Biblioteca educacional de comportamentos de interação de componentes, de Marcelo Sales.\n\nVersão do conteúdo: ${contentCatalog.contentVersion}. Idioma: ${contentCatalog.language}. Licença MIT para o conteúdo autoral; referências externas conservam suas próprias licenças.\n\n${instructions}\n\nOs arquivos JSON dos ${entries.length} componentes publicados contêm a fonte completa das cinco seções, com IDs estáveis e referências. O MCP é somente de leitura, executado localmente por STDIO; não há endpoint HTTP MCP. Instalação: Node.js 20.19 ou superior, comando npx, argumentos -y ${pkg.name}@${pkg.version}.\n\n## Fundamentos\n\n${foundations.map((f) => `- [${f.name}](https://magoo.cc/content/fundamentos/${f.id}.json) — ${f.summary}`).join("\n")}\n\n## Catálogo e integração\n\n- [Magoo Interação (ZIP)](https://magoo.cc/downloads/magoo-interacao.zip): instruções e referências em português para consulta sem servidor MCP; preserve a pasta completa.\n- [Magoo para Codex com Figma (ZIP)](https://magoo.cc/downloads/magoo-figma.zip): requer o MCP Magoo e a integração com o Figma para atuar no arquivo.\n- [Magoo para o agente do Figma Design ou Make em português](https://magoo.cc/downloads/magoo-figma-native.md) e [em inglês](https://magoo.cc/downloads/magoo-figma-native.en.md): importe o arquivo do idioma escolhido no Figma.\n- [Catálogo JSON](https://magoo.cc/content/catalog.json): componentes publicados, versão e itens planejados.\n- [Manifesto ARD](https://magoo.cc/.well-known/ard.json): descoberta do MCP local e instruções de instalação.\n- [Documentação do projeto](https://github.com/acessibilidade/magoo/blob/master/README.md): desenvolvimento, MCP e autoria.\n\n## Componentes — fonte estruturada\n\n${entries.map((c) => `- [${label(c.name)}](https://magoo.cc/content/componentes/${c.id}.json): ${label(c.summary)} Versão ${c.contentVersion}.`).join("\n")}\n\n## Optional\n\n- [Biblioteca em português](https://magoo.cc/pt-br) e [em inglês](https://magoo.cc/en).\n- [Histórico](https://github.com/acessibilidade/magoo/blob/master/CHANGELOG.md): revisões do conteúdo.\n- [Licença](https://github.com/acessibilidade/magoo/blob/master/LICENSE): condições de uso.\n`,
   );
   const tools = [
     "search_components",
     "get_component",
     "get_acceptance_criteria",
     "get_references",
+    "search_foundations",
+    "get_foundation",
+    "get_design_tokens",
+    "get_related_components",
+    "get_component_foundations",
   ];
   const manifest = {
     specVersion: "1.0",
@@ -91,7 +102,11 @@ export async function writeDiscovery({
             args: ["-y", `${pkg.name}@${pkg.version}`],
           },
           tools,
-          resources: ["magoo://catalog", "magoo://components/{id}"],
+          resources: [
+            "magoo://catalog",
+            "magoo://components/{id}",
+            "magoo://foundations/{id}",
+          ],
           instructions,
           documentation:
             "https://github.com/acessibilidade/magoo/blob/master/README.md",

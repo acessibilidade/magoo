@@ -123,7 +123,7 @@ test("Home mostra contagem do catálogo e setas em todos os links de componentes
   );
   const links = $(".category ul a[href]");
   assert.equal(
-    $(".category > h3 > a[href]").length,
+    $(".category > h4 > a[href]").length,
     new Set(catalog.components.map((c) => c.category)).size,
   );
   assert.equal(links.length, catalog.components.length);

@@ -2,12 +2,15 @@
 
 - ID: `menu`
 - Categoria: navegacao
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-menu.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Reúne opções de navegação ou ações em uma estrutura organizada e previsível.
+[Foco visível](../fundamentos/foco-visivel.md) — Acompanhe visualmente o percurso entre itens e submenus. [foco-visivel.menu]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Preserve a identificação do submenu aberto sem animação. [movimento-e-preferencias.menu]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Preserve o submenu durante o percurso do ponteiro. [tempo-de-interacao.menu]
 
 <!-- id: interaction-design -->
 ## Design de interação

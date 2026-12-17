@@ -2,12 +2,14 @@
 
 - ID: `regioes-pagina`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/estrutura/regioes-pagina.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Organizam cabeçalho, conteúdo principal, navegações, conteúdo complementar e rodapé para orientar a leitura e o acesso à página.
+[Foco visível](../fundamentos/foco-visivel.md) — Evite que regiões fixas escondam o controle com foco em telas menores. [foco-visivel.regioes-pagina]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Preserve o destino de navegação mesmo sem rolagem suave. [movimento-e-preferencias.regioes-pagina]
 
 <!-- id: interaction-design -->
 ## Design de interação

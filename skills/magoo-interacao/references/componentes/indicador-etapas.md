@@ -2,12 +2,14 @@
 
 - ID: `indicador-etapas`
 - Categoria: navegacao
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/navegacao/indicador-etapas.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Mostra a posição em uma jornada com etapas, diferenciando etapa atual, concluída e pendente.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie a etapa atual das etapas acionáveis. Evite paradas em segmentos informativos. [foco-visivel.indicador-etapas]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Diferencie a etapa atual das concluídas com texto ou forma. [cores-e-contraste.indicador-etapas]
 
 <!-- id: interaction-design -->
 ## Design de interação

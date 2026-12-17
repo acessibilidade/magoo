@@ -2,12 +2,16 @@
 
 - ID: `accordion`
 - Categoria: elementos-ocultos
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-accordion.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Agrupa seções de conteúdo que podem ser expandidas e recolhidas conforme a necessidade.
+[Foco visível](../fundamentos/foco-visivel.md) — Destaque o cabeçalho acionável mesmo quando o painel estiver aberto. [foco-visivel.accordion]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Faça o cabeçalho acionável responder além do ícone. [areas-de-interacao.accordion]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Sincronize a indicação de expansão com o painel. [estados-e-feedback.accordion]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Mostre o painel imediatamente na variante reduzida. [movimento-e-preferencias.accordion]
 
 <!-- id: interaction-design -->
 ## Design de interação

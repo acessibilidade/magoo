@@ -1,9 +1,15 @@
 ---
 name: "magoo-interacao"
-description: Use para entender como um elemento de interface deve funcionar durante a interação, mesmo quando a pessoa não usa o nome técnico, como menu suspenso, janela de confirmação, aviso que surge sozinho, painel que abre e fecha, abas, lista de opções, formulário ou tabela. Cobre foco, teclas para usar (Tab, setas, Enter, Espaço, Esc), o que o leitor de telas deve anunciar e critérios de aceite em Gherkin, com base na biblioteca Magoo, de Marcelo Sales. Use também para perguntas sobre a versão ou as referências do Magoo. Não use para certificar acessibilidade, auditar ou implementar código, nem para estilo visual ou design systems em geral.
+description: Use para entender como um elemento de interface deve funcionar durante a interação, mesmo quando a pessoa não usa o nome técnico, como menu suspenso, janela de confirmação, aviso que surge sozinho, painel que abre e fecha, abas, lista de opções, formulário ou tabela. Cobre foco, teclas para usar (Tab, setas, Enter, Espaço, Esc), o que o leitor de telas deve anunciar e critérios de aceite em Gherkin, com base na biblioteca Magoo, de Marcelo Sales. Use também para consultar os fundamentos de interação e acessibilidade, seus tokens, exemplos e componentes relacionados e para perguntas sobre a versão ou as referências do Magoo. Não use para certificar acessibilidade, auditar ou implementar código, nem para estilo visual ou design systems em geral.
 ---
 
 # Magoo
+
+Em toda consulta, inclusive buscas e resumos, mostre este aviso uma única vez no idioma da pessoa, antes do crédito da fonte.
+
+> As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.
+
+Para consultas sobre Foco visível, Áreas de interação, Cores e contraste, Estados e feedback, Movimento e preferências e Tempo de interação, encontre o ID em `references/catalogo.md` e leia `references/fundamentos/<id>.md` antes do roteiro por componente. Localize a relação pelo ID do componente e use os IDs de origem para aprofundar a consulta. Para o fundamento, cite o nome e a URL do fundamento no crédito. Diferencie exemplos de tokens, padrões de comportamento e requisitos WCAG. Preserve IDs, condições, versão e autoria.
 
 Magoo é uma biblioteca educacional de comportamentos de interação de componentes, escrita em português brasileiro por Marcelo Sales e distribuída sob licença MIT. Ela descreve como um componente deve se comportar para as pessoas que o usam com teclado, leitor de telas ou toque. Sua função é apoiar decisões de design e a conversa entre design, desenvolvimento e QA.
 
@@ -12,7 +18,7 @@ Use esta skill para responder com base na biblioteca, e não no conhecimento ger
 ## Fontes
 
 O conteúdo da biblioteca está guardado nesta skill, na pasta `references/`. Essa cópia permite consultar a biblioteca sem servidor MCP, em assistentes que consigam ler instruções e arquivos de referência. O suporte a importação de skills e ZIP varia por plataforma; não prometa compatibilidade sem verificar.
-- `references/catalogo.md`: lista de componentes, categorias e IDs, com a versão do conteúdo (1.8.0).
+- `references/catalogo.md`: lista de componentes, categorias e IDs, com a versão do conteúdo (1.9.0).
 - `references/componentes/<id>.md`: o conteúdo completo de cada componente, com design de interação, métodos de interação, critérios Gherkin, pontos de atenção e referências.
 
 Como usar:
@@ -20,7 +26,7 @@ Como usar:
 2. Leia somente o arquivo do componente necessário. Não leia todos.
 3. Não use conhecimento geral no lugar do conteúdo da biblioteca. Se o componente não estiver no catálogo, diga que a biblioteca não cobre esse caso.
 
-A versão deste conteúdo é 1.8.0. Se a pessoa perguntar pela versão mais recente, informe a versão guardada e, se a web estiver disponível, confira a página do pacote em `https://www.npmjs.com/package/@acessibilidade/magoo-mcp`. Se não for possível verificar, diga isso.
+A versão deste conteúdo é 1.9.0. Se a pessoa perguntar pela versão mais recente, informe a versão guardada e, se a web estiver disponível, confira a página do pacote em `https://www.npmjs.com/package/@acessibilidade/magoo-mcp`. Se não for possível verificar, diga isso.
 
 Não misture versões. Use um único conjunto coerente, que é o conteúdo guardado nesta skill.
 
@@ -39,7 +45,7 @@ As referências são Markdown gerado dos JSONs originais. Os comentários `<!-- 
 ## Como responder
 
 1. **Identifique o componente** pelo catálogo em `references/catalogo.md`. Se houver mais de um candidato, pergunte qual é.
-2. **Leia só o arquivo do componente** em `references/componentes/<id>.md`, e use apenas as seções pertinentes à pergunta.
+2. Para consultas de fundamentos, siga o roteiro de fundamentos acima. Para os demais casos, **leia só o arquivo do componente** em `references/componentes/<id>.md`, e use apenas as seções pertinentes à pergunta.
 3. **Use títulos para criar hierarquia.** O nome do componente vai como título principal (`##`). Cada seção da resposta vai como subtítulo (`###`): Quando usar, Teclado, Leitor de telas, Critérios de aceite, Pontos de atenção e, se for o caso, Classificação para revisão. Não use títulos para respostas curtas de uma ou duas frases. Não utilize dois pontos ao final de títulos.
 4. **Organize as seções nesta ordem**, usando tabelas quando elas deixarem a leitura mais clara:
    - **Quando usar**: uma ou duas frases, incluindo quando não usar.

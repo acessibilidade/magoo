@@ -2,12 +2,14 @@
 
 - ID: `detalhes-mais-informacoes`
 - Categoria: elementos-ocultos
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-detalhes-mais-informacoes.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Oferece informações complementares sem interromper o caminho principal de leitura.
+[Foco visível](../fundamentos/foco-visivel.md) — Mantenha o acionador identificável ao revelar ou ocultar detalhes. [foco-visivel.detalhes-mais-informacoes]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Expresse se a informação complementar está aberta ou fechada. [estados-e-feedback.detalhes-mais-informacoes]
 
 <!-- id: interaction-design -->
 ## Design de interação

@@ -2,12 +2,14 @@
 
 - ID: `titulos`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-titulos.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Estabelecem a hierarquia do conteúdo e ajudam a localizar e compreender as seções de uma página.
+[Foco visível](../fundamentos/foco-visivel.md) — Destaque controles dentro do título. Se o título receber foco após uma mudança de contexto, torne o destino perceptível. [foco-visivel.titulos]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Confira o tamanho e o peso reais antes de aplicar o limite de texto grande. [cores-e-contraste.titulos]
 
 <!-- id: interaction-design -->
 ## Design de interação

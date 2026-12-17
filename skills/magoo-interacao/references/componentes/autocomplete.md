@@ -2,12 +2,15 @@
 
 - ID: `autocomplete`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/autocomplete.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Oferece sugestões durante a digitação, distinguindo texto em edição, opção ativa e valor confirmado.
+[Foco visível](../fundamentos/foco-visivel.md) — Quando o foco permanecer no campo, destaque separadamente a sugestão ativa. [foco-visivel.autocomplete]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Informe resultados disponíveis e a sugestão ativa. [estados-e-feedback.autocomplete]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Ignore resultados atrasados para um termo anterior. [tempo-de-interacao.autocomplete]
 
 <!-- id: interaction-design -->
 ## Design de interação

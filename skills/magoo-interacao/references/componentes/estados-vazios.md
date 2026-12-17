@@ -2,12 +2,14 @@
 
 - ID: `estados-vazios`
 - Categoria: mensagens
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/mensagens/estados-vazios.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Explicam a ausência de conteúdo e orientam o próximo passo, diferenciando primeiro uso, nenhum resultado e ausência de dados.
+[Foco visível](../fundamentos/foco-visivel.md) — Destaque ações para iniciar uma tarefa ou limpar filtros, sem focar a ilustração. [foco-visivel.estados-vazios]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Diferencie ausência de dados, filtros sem resultados e falha. [estados-e-feedback.estados-vazios]
 
 <!-- id: interaction-design -->
 ## Design de interação

@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Áreas de interação | Magoo</title>
+    <meta name="description" content="Como dimensionar e separar alvos para que a pessoa acione o controle pretendido com toque, mouse ou caneta." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Magoo" />
+    <meta property="og:title" content="Áreas de interação | Magoo" />
+    <meta property="og:description" content="Como dimensionar e separar alvos para que a pessoa acione o controle pretendido com toque, mouse ou caneta." />
+
+    <meta name="twitter:title" content="Áreas de interação | Magoo" />
+    <meta name="twitter:description" content="Como dimensionar e separar alvos para que a pessoa acione o controle pretendido com toque, mouse ou caneta." />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <script src="/js/locales/pt-br.js" defer=""></script>
+    <script src="/js/main.js" defer=""></script>
+    <script src="/js/analytics.js" defer=""></script>
+    <script src="/js/translate.js" defer=""></script>
+    <link rel="stylesheet" href="/css/focus.css" />
+    <script src="/js/focus.js" defer=""></script>
+    <script src="/js/foundation-demos.js" defer=""></script>
+    <meta property="og:url" content="https://magoo.cc/pt-br/fundamentos/areas-de-interacao.html" />
+    <meta property="og:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:secure_url" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta name="twitter:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="author" content="Marcelo Sales" />
+    <link rel="canonical" href="https://magoo.cc/pt-br/fundamentos/areas-de-interacao.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://magoo.cc/pt-br/fundamentos/areas-de-interacao.html" />
+    <link rel="alternate" hreflang="en-US" href="https://magoo.cc/en/foundations/target-areas.html" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <link rel="alternate" hreflang="x-default" href="https://magoo.cc/pt-br/fundamentos/areas-de-interacao.html" />
+    <script src="/js/languages.js" defer=""></script>
+  </head>
+  <body class="component-page" lang="pt-BR">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo<span class="sr-only"> na mesma página</span></a>
+    <header lang="pt-BR">
+      <div class="header-actions wrap utility-bar">
+        <nav>
+          <ul class="main-menu" aria-label="Menu principal" role="list">
+            <li>
+              <a href="https://github.com/acessibilidade/magoo" target="_blank" rel="noopener noreferrer">GitHub <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/@acessibilidade/magoo-mcp" target="_blank" rel="noopener noreferrer">npm <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+            </li>
+          </ul>
+        </nav>
+        <div class="language-controls">
+          <div class="language-selector notranslate" translate="no">
+            <span id="language-label" class="language-label">Seleciona o idioma</span>
+            <ul class="language-options" aria-labelledby="language-label" role="list">
+              <li>
+                <form action="/pt-br/fundamentos/areas-de-interacao.html" method="get">
+                  <button class="language-option" type="submit" data-url="/pt-br/fundamentos/areas-de-interacao.html" aria-pressed="true" lang="pt-BR" data-language="pt-br"><span class="material-icons" aria-hidden="true">check</span><span class="language-option-label">Português (BR)</span></button>
+                </form>
+              </li>
+              <li>
+                <form action="/en/foundations/target-areas.html" method="get">
+                  <button class="language-option" type="submit" data-url="/en/foundations/target-areas.html" aria-pressed="false" lang="en-US" data-language="en"><span class="language-option-label">English (US)</span></button>
+                </form>
+              </li>
+            </ul>
+          </div>
+          <div class="translation-control" data-page-language="pt" data-other-label="Selecionar outros idiomas">
+            <span id="translation-label" class="sr-only">Selecionar outros idiomas</span>
+            <div id="google_translate_element"></div>
+            <p id="translation-note" class="sr-only">Tradução automática</p>
+            <p class="translation-status" role="status">Carregando tradutor…</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar wrap">
+        <a class="brand" href="/pt-br" aria-label="Magoo — início"><img src="/img/logo-magoo.svg" alt="Magoo" width="142" height="55" /></a><span class="brand-note">faça seus componentes funcionarem corretamente</span><a class="library-link back-link" href="/pt-br"><span class="material-icons notranslate" aria-hidden="true" translate="no">arrow_back</span>Voltar para página principal</a>
+      </div>
+      <div class="component-heading wrap">
+        <nav class="page-breadcrumb" aria-label="Trilha de navegação">
+          <ol>
+            <li><a href="/pt-br">Índice geral</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span>Fundamentos</li>
+          </ol>
+        </nav>
+        <h1>Áreas de interação</h1>
+        <p>Como dimensionar e separar alvos para que a pessoa acione o controle pretendido com toque, mouse ou caneta.</p>
+      </div>
+    </header>
+    <div class="documentation wrap">
+      <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="component-menu" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">menu</span>Índice de componentes</button>
+        <div class="menu-panel" id="component-menu">
+          <button class="menu-close" type="button" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">close</span>Fechar índice</button>
+          <h2 class="menu-title">Índice de componentes</h2>
+          <nav aria-label="Componentes">
+            <h3>Fundamentos</h3>
+            <ul>
+              <li><a href="/pt-br/fundamentos/foco-visivel.html">Foco visível</a></li>
+              <li><a href="/pt-br/fundamentos/areas-de-interacao.html" aria-current="page">Áreas de interação</a></li>
+              <li><a href="/pt-br/fundamentos/cores-e-contraste.html">Cores e contraste</a></li>
+              <li><a href="/pt-br/fundamentos/estados-e-feedback.html">Estados e feedback</a></li>
+              <li><a href="/pt-br/fundamentos/movimento-e-preferencias.html">Movimento e preferências</a></li>
+              <li><a href="/pt-br/fundamentos/tempo-de-interacao.html">Tempo de interação</a></li>
+            </ul>
+            <h3>Estrutura</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo</a></li>
+              <li><a href="/pt-br/componentes/estrutura/regioes-pagina.html">Regiões da página</a></li>
+              <li>
+                <a href="/pt-br/componentes/estrutura/titulos.html">Títulos (Cabeçalhos)</a>
+              </li>
+              <li><a href="/pt-br/componentes/estrutura/tabelas.html">Tabelas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/listas.html">Listas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a></li>
+              <li><a href="/pt-br/componentes/estrutura/cards.html">Cards</a></li>
+              <li><a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a></li>
+            </ul>
+            <h3>Mensagens</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/mensagens/alertas.html">Alertas</a></li>
+              <li><a href="/pt-br/componentes/mensagens/dialogs.html">Dialogs</a></li>
+              <li><a href="/pt-br/componentes/mensagens/validacao-formularios.html">Validação de formulários</a></li>
+              <li><a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a></li>
+              <li><a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a></li>
+              <li><a href="/pt-br/componentes/mensagens/estados-vazios.html">Estados vazios</a></li>
+              <li><a href="/pt-br/componentes/mensagens/badge-status.html">Badge e indicador de status</a></li>
+            </ul>
+            <h3>Navegação</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/navegacao/breadcrumb.html">Breadcrumb</a></li>
+              <li><a href="/pt-br/componentes/navegacao/menu.html">Menu</a></li>
+              <li>
+                <a href="/pt-br/componentes/navegacao/links.html">Links</a>
+              </li>
+              <li><a href="/pt-br/componentes/navegacao/paginacao.html">Paginação</a></li>
+              <li><a href="/pt-br/componentes/navegacao/carrossel.html">Carrossel</a></li>
+              <li><a href="/pt-br/componentes/navegacao/drag-drop.html">Drag'n'Drop</a></li>
+              <li><a href="/pt-br/componentes/navegacao/indicador-etapas.html">Indicador de etapas</a></li>
+            </ul>
+            <h3>Elementos ocultos</h3>
+            <ul>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/accordion.html">Accordion</a>
+              </li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/detalhes-mais-informacoes.html">Detalhes e Mais informações</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/abas.html">Abas</a></li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/tooltip-popover.html">Tooltip e Popover</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/modal.html">Modal</a></li>
+            </ul>
+            <h3>Formulários</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/formularios/botao.html">Botão</a></li>
+              <li><a href="/pt-br/componentes/formularios/checkbox.html">Checkbox</a></li>
+              <li>
+                <a href="/pt-br/componentes/formularios/radio-button.html">Radio Button</a>
+              </li>
+              <li><a href="/pt-br/componentes/formularios/input-text.html">Input "text"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-email.html">Input "email"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-search.html">Input "search"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-password.html">Input "password"</a></li>
+              <li><a href="/pt-br/componentes/formularios/select.html">Select (Combo)</a></li>
+              <li><a href="/pt-br/componentes/formularios/slider.html">Slider</a></li>
+              <li><a href="/pt-br/componentes/formularios/switch.html">Switch</a></li>
+              <li><a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a></li>
+              <li><a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a></li>
+              <li><a href="/pt-br/componentes/formularios/datas-intervalos.html">Datas e intervalos</a></li>
+              <li><a href="/pt-br/componentes/formularios/textarea.html">Textarea</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main id="conteudo" class="component-content foundation" lang="pt-BR">
+        <div class="guidance-note" role="note">
+          <p><strong>Importante: A revisão profissional é essencial</strong></p>
+          <p>As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.</p>
+        </div>
+        <ul class="nav nav-tabs" role="tablist" aria-label="Seções do fundamento">
+          <li role="presentation"><button class="nav-link" type="button" id="tab-overview" role="tab" aria-controls="overview" aria-selected="true">Visão geral</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-design" role="tab" aria-controls="design" aria-selected="false">Design</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-tokens" role="tab" aria-controls="tokens" aria-selected="false">Tokens</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-acceptance-criteria" role="tab" aria-controls="acceptance-criteria" aria-selected="false">Gherkin</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-considerations" role="tab" aria-controls="considerations" aria-selected="false">Cuidados</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-related" role="tab" aria-controls="related" aria-selected="false">Componentes</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-references" role="tab" aria-controls="references" aria-selected="false">Referências</button></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane" id="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+            <h2 class="titulo-mobile">Visão geral</h2>
+            <h3 class="mt-3">Onde a ação acontece?</h3>
+            <p>O alvo inclui toda a região que aceita o acionamento. Um ícone de 16 pixels pode ficar dentro de um botão de 44 pixels. Já o espaço vazio entre dois botões só conta como alvo se realmente responder à ação.</p>
+            <h3>Quem se beneficia?</h3>
+            <p>Alvos maiores e separados ajudam quem tem tremores, usa a interface com uma só mão ou encontra dificuldade para apontar com precisão. A proximidade entre excluir e editar aumenta o custo de um engano.</p>
+            <h3>Qual é a medida de referência?</h3>
+            <p>Nas WCAG 2.2, o critério 2.5.8 (AA) considera 24 × 24 pixels CSS, com exceções. O critério 2.5.5 (AAA) considera 44 × 44 pixels CSS e tem suas próprias exceções. Escolha a meta de projeto conforme a tarefa e o dispositivo.</p>
+          </div>
+          <div class="tab-pane" id="design" role="tabpanel" aria-labelledby="tab-design" tabindex="0">
+            <h2 class="titulo-mobile">Design de interação</h2>
+            <h3 class="mt-3">Guia rápido para designers</h3>
+            <p>Desenhe o limite do ícone, o limite acionável e o espaço até o próximo alvo em camadas separadas. Em telas estreitas, permita que os controles mudem de linha antes de reduzir a área ativa.</p>
+            <h3>1. Mesmo ícone, alvos diferentes</h3>
+            <p>Mude a dimensão dos botões e ajuste a quantidade. Experimente acionar o espaço interno perto das bordas. O ícone mantém o mesmo tamanho.</p>
+            <div class="focus-demo lab lab-targets">
+              <label for="target-size">Dimensão do alvo</label>
+              <div class="select-control">
+                <select class="combo" id="target-size">
+                  <option value="44">44 × 44 px</option>
+                  <option value="24">24 × 24 px</option>
+                </select>
+              </div>
+              <div class="quantity" data-size="44">
+                <button type="button" aria-label="Diminuir" translate="yes"><span aria-hidden="true" translate="no">−</span></button>
+                <output aria-label="Quantidade">1</output>
+                <button type="button" aria-label="Aumentar"><span aria-hidden="true" translate="no">+</span></button>
+              </div>
+            </div>
+            <h3>2. Rótulo acionável</h3>
+            <p>Toque no texto da opção ou na caixa. Em seguida, use <code data-interaction-label="true">Tab</code> e <code data-interaction-label="true">Espaço</code> para comparar o percurso por teclado. O conjunto oferece uma única parada.</p>
+            <div class="focus-demo lab lab-label">
+              <label class="target-label"><input type="checkbox" /> Receber novidades</label>
+            </div>
+            <h3>O que registrar</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li>Anote as dimensões reais por variante e a separação entre ações adjacentes.</li>
+              <li>Identifique quais áreas acionam o mesmo destino e quais executam ações independentes.</li>
+            </ul>
+          </div>
+          <div class="tab-pane" id="tokens" role="tabpanel" aria-labelledby="tab-tokens" tabindex="0">
+            <h2 class="titulo-mobile">Design Tokens</h2>
+            <h3 class="mt-3">Tokens semânticos sugeridos</h3>
+            <p>Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Token</th>
+                  <th role="columnheader" scope="col">Tipo</th>
+                  <th role="columnheader" scope="col">Finalidade</th>
+                  <th role="columnheader" scope="col">Exemplo</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />size.<wbr />minimum</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Referência de tamanho mínimo AA, sujeita a exceções</td>
+                  <td role="cell"><code>24px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />size.<wbr />comfortable</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Meta para uso frequente</td>
+                  <td role="cell"><code>44px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />gap</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Distância inicial entre controles</td>
+                  <td role="cell"><code>8px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />icon.<wbr />size</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Dimensão visual do ícone</td>
+                  <td role="cell"><code>16px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />padding.<wbr />inline</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Preenchimento interno em cada lateral</td>
+                  <td role="cell"><code>14px</code></td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Do valor básico ao componente</h3>
+            <p>Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Valor básico</th>
+                  <th role="columnheader" scope="col">Uso semântico</th>
+                  <th role="columnheader" scope="col">Uso no componente</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>size.<wbr />24</code> <code>24px</code>
+                  </th>
+                  <td role="cell">
+                    <code>target.<wbr />size.<wbr />minimum</code>
+                  </td>
+                  <td role="cell">
+                    <code>toolbar.<wbr />target.<wbr />size</code>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>size.<wbr />44</code> <code>44px</code>
+                  </th>
+                  <td role="cell">
+                    <code>target.<wbr />size.<wbr />comfortable</code>
+                  </td>
+                  <td role="cell">
+                    <code>button.<wbr />target.<wbr />size</code>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>space.<wbr />8</code> <code>8px</code>
+                  </th>
+                  <td role="cell">
+                    <code>target.<wbr />gap</code>
+                  </td>
+                  <td role="cell">
+                    <code>pagination.<wbr />gap</code>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Regras de comportamento do Magoo</h3>
+            <p>Estas orientações complementam os tokens e não são tipos do DTCG.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Padrão</th>
+                  <th role="columnheader" scope="col">Finalidade</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />hitTest</code>
+                  </th>
+                  <td role="cell">Confira onde cada acionamento produz efeito.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />separation</code>
+                  </th>
+                  <td role="cell">Evite áreas sobrepostas entre ações diferentes.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>target.<wbr />alternative</code>
+                  </th>
+                  <td role="cell">Ofereça uma ação simples para operações de arraste.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tab-pane" id="acceptance-criteria" role="tabpanel" aria-labelledby="tab-acceptance-criteria" tabindex="0">
+            <h2 class="titulo-mobile">Gherkin</h2>
+            <p class="mt-3">Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade.</p>
+            <h3>Cenário: Ajustar uma quantidade</h3>
+            <h4 class="mt-4">Navegação por teclado</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que há uma quantidade disponível</li>
+              <li>QUANDO uso <code data-interaction-label="true">Tab</code> e aciono Aumentar com <code data-interaction-label="true">Enter</code></li>
+              <li>ENTÃO VEJO a quantidade aumentar em uma unidade</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para desktop</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que estou no controle de quantidade</li>
+              <li>QUANDO percorro os dois botões</li>
+              <li>ENTÃO OUÇO nomes distintos para diminuir e aumentar</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para dispositivos móveis</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que localizei Aumentar</li>
+              <li>QUANDO ativo com <code data-interaction-label="true">toque duplo</code></li>
+              <li>ENTÃO OUÇO a nova quantidade</li>
+            </ol>
+            <h4 class="mt-4">Cenário: Acionar o rótulo</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que a caixa está desmarcada</li>
+              <li>QUANDO toco no texto associado</li>
+              <li>ENTÃO VEJO somente essa caixa marcada</li>
+            </ol>
+          </div>
+          <div class="tab-pane" id="considerations" role="tabpanel" aria-labelledby="tab-considerations" tabindex="0">
+            <h2 class="titulo-mobile">Pontos de atenção</h2>
+            <h3 class="mt-3">Como avaliar o espaçamento?</h3>
+            <p>Na exceção de espaçamento do critério 2.5.8, centralize um círculo de 24 pixels CSS de diâmetro na caixa delimitadora de cada alvo menor. O círculo não pode intersectar outro alvo nem o círculo de outro alvo menor. Uma distância fixa entre ícones não resolve todos os casos.</p>
+            <p>Examine também as exceções de controle equivalente, conteúdo em linha, controle definido pelo agente de usuário e apresentação essencial. A exceção de espaçamento não se aplica ao critério 2.5.5.</p>
+            <h3>Na implementação</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li>Meça a área acionável em pixels CSS. Teste centro, bordas e intervalos com ponteiro e toque. A margem externa não amplia o botão.</li>
+              <li>Associe o rótulo ao controle e preserve uma única ativação. Verifique se camadas transparentes interceptam ações vizinhas.</li>
+            </ul>
+          </div>
+          <div class="tab-pane" id="related" role="tabpanel" aria-labelledby="tab-related" tabindex="0">
+            <h2 class="titulo-mobile">Componentes relacionados</h2>
+            <p class="mt-3">A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco.</p>
+            <div hidden="" id="relation-filter">
+              <label for="relationship">Filtrar por relação</label>
+              <div class="select-control">
+                <select class="combo" id="relationship">
+                  <option value="">Todas as relações</option>
+                  <option value="direct">Direta</option>
+                  <option value="conditional">Condicional</option>
+                  <option value="contextual">Contextual</option>
+                </select>
+              </div>
+              <output id="relation-count"></output>
+            </div>
+            <section class="relation-group">
+              <h3>Estrutura</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a> · <strong>Direta</strong>
+                  <p>Reserve espaço para cada destino mesmo com rótulos longos.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a> · <strong>Condicional</strong>
+                  <p>Separe remoção e seleção quando ambas existirem.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/estrutura/cards.html">Cards</a> · <strong>Condicional</strong>
+                  <p>Preserve alvos independentes para as ações internas.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo</a> · <strong>Contextual</strong>
+                  <p>Confira a separação dos alvos após a reorganização em uma coluna.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Navegação</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/paginacao.html">Paginação</a> · <strong>Direta</strong>
+                  <p>Separe números e controles de avanço.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/navegacao/links.html">Links</a> · <strong>Condicional</strong>
+                  <p>Avalie a exceção de texto em linha conforme o contexto.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/drag-drop.html">Drag'n'Drop</a> · <strong>Direta</strong>
+                  <p>Ofereça controles que permitam mover sem arraste.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Elementos ocultos</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/elementos-ocultos/accordion.html">Accordion</a> · <strong>Direta</strong>
+                  <p>Faça o cabeçalho acionável responder além do ícone.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Formulários</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/botao.html">Botão</a> · <strong>Direta</strong>
+                  <p>Amplie o botão sem precisar ampliar o ícone.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/checkbox.html">Checkbox</a> · <strong>Direta</strong>
+                  <p>Inclua o texto da opção no alvo da caixa.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/radio-button.html">Radio Button</a> · <strong>Direta</strong>
+                  <p>Separe as linhas para evitar a escolha de outra opção.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/switch.html">Switch</a> · <strong>Direta</strong>
+                  <p>Permita alternar pelo rótulo associado.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/slider.html">Slider</a> · <strong>Direta</strong>
+                  <p>Facilite o ajuste do marcador com toque.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/select.html">Select (Combo)</a> · <strong>Direta</strong>
+                  <p>Preserve o alvo do campo inteiro ao exibir o ícone de abertura.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/input-password.html">Input "password"</a> · <strong>Direta</strong>
+                  <p>Separe o botão de revelar senha da área de edição.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/input-search.html">Input "search"</a> · <strong>Direta</strong>
+                  <p>Diferencie o alvo de limpar do alvo de pesquisar.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <div class="tab-pane" id="references" role="tabpanel" aria-labelledby="tab-references" tabindex="0">
+            <h2 class="titulo-mobile">Referências</h2>
+            <p class="mt-3">Consulte as referências de Áreas de interação e verifique as condições e exceções de cada critério.</p>
+            <p><strong>Importante:</strong> A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material.</p>
+            <p><strong>Isenção de responsabilidade:</strong> Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de "copiar" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações.</p>
+            <h3>WCAG 2.2</h3>
+            <ul>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html" target="_blank" rel="noopener noreferrer">2.5.8 · AA · Tamanho do alvo (mínimo)<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html" target="_blank" rel="noopener noreferrer">2.5.5 · AAA · Tamanho do alvo (aprimorado)<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html" target="_blank" rel="noopener noreferrer">2.5.7 · AA · Movimentos de arraste<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+            <h3>Referências complementares</h3>
+            <ul>
+              <li>
+                <a href="https://www.designtokens.org/tr/2025.10/format/" target="_blank" rel="noopener noreferrer">Design Tokens Community Group — Format Module<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer" lang="pt-BR">
+      <div class="wrap footer-main">
+        <div class="footer-about">
+          <p>O <strong>Magoo</strong> é uma biblioteca de comportamentos interativos. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou para atualizar um sistema já construído).</p>
+          <p>Explore comportamentos, métodos de interação e critérios de aceite para criar experiências mais acessíveis e inclusivas.</p>
+          <p class="footer-license">
+            <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Licença MIT <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+          </p>
+        </div>
+        <a class="initiative" href="https://www.tudoeacessibilidade.com.br/" target="_blank" rel="noopener noreferrer"><img src="/img/iniciativa-tudo-off.svg" width="350" height="67" alt="Uma iniciativa Tudo é Acessibilidade" /><span class="sr-only"> (abre em uma nova aba)</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

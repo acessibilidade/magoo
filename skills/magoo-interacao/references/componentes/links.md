@@ -2,12 +2,15 @@
 
 - ID: `links`
 - Categoria: navegacao
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-links.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Conectam páginas, recursos e trechos de conteúdo por meio de destinos compreensíveis.
+[Foco visível](../fundamentos/foco-visivel.md) — Identifique o link que será aberto, inclusive quando ocupar várias linhas. [foco-visivel.links]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Avalie a exceção de texto em linha conforme o contexto. [areas-de-interacao.links]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Preserve uma pista como o sublinhado para identificar links no texto. [cores-e-contraste.links]
 
 <!-- id: interaction-design -->
 ## Design de interação

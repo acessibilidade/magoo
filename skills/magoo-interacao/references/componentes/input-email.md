@@ -2,12 +2,14 @@
 
 - ID: `input-email`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/input-email.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite informar um endereço de e-mail.
+[Foco visível](../fundamentos/foco-visivel.md) — Preserve o indicador quando houver erro no endereço informado. [foco-visivel.input-email]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Explique o formato esperado ao detectar erro. [estados-e-feedback.input-email]
 
 <!-- id: interaction-design -->
 ## Design de interação

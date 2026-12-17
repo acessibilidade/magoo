@@ -1,0 +1,747 @@
+{
+  "id": "cores-e-contraste",
+  "name": "Cores e contraste",
+  "path": "fundamentos/cores-e-contraste.html",
+  "summary": "Como escolher pares de cores legíveis e comunicar significado mesmo quando as cores não são percebidas.",
+  "author": "Marcelo Sales",
+  "contentVersion": "1.9.0",
+  "source": {
+    "originalUrl": "https://magoo.cc/pt-br/fundamentos/cores-e-contraste.html"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Visão geral",
+      "blocks": [
+        {
+          "id": "cores-e-contraste.overview.1",
+          "type": "h3",
+          "text": "Qual é a unidade de análise?"
+        },
+        {
+          "id": "cores-e-contraste.overview.2",
+          "type": "p",
+          "text": "Uma cor isolada não tem uma razão de contraste. Compare o conteúdo com o fundo que realmente aparece atrás dele em cada estado, tema e superfície."
+        },
+        {
+          "id": "cores-e-contraste.overview.3",
+          "type": "h3",
+          "text": "Texto e controles"
+        },
+        {
+          "id": "cores-e-contraste.overview.4",
+          "type": "p",
+          "text": "Para texto comum, use a referência AA de 4,5:1. Para texto grande, 3:1. Nas WCAG, texto grande começa em 18 pontos ou 14 pontos em negrito, cerca de 24 ou 18,67 pixels CSS, respectivamente."
+        },
+        {
+          "id": "cores-e-contraste.overview.5",
+          "type": "p",
+          "text": "Informação gráfica necessária para reconhecer controles e estados também precisa de contraste. Uma borda decorativa não tem a mesma função de uma marca que identifica a opção selecionada."
+        },
+        {
+          "id": "cores-e-contraste.apca.intro",
+          "type": "h3",
+          "text": "O que o APCA acrescenta?"
+        },
+        {
+          "id": "cores-e-contraste.apca.definition",
+          "type": "p",
+          "text": "O APCA (Advanced Perceptual Contrast Algorithm) estima o contraste percebido entre texto e fundo. O resultado é expresso em Lc, uma medida de contraste de luminosidade. Para interpretar esse valor, considere o tamanho, o peso da fonte e a finalidade do texto."
+        },
+        {
+          "id": "cores-e-contraste.apca.scope",
+          "type": "p",
+          "text": "Use o APCA como apoio à decisão tipográfica. Para avaliar conformidade com as WCAG 2.2, aplique os critérios e o cálculo de contraste das próprias WCAG. Não há conversão direta entre Lc e uma razão como 4,5:1."
+        },
+        {
+          "id": "cores-e-contraste.overview.6",
+          "type": "h3",
+          "text": "Quem se beneficia?"
+        },
+        {
+          "id": "cores-e-contraste.overview.7",
+          "type": "p",
+          "text": "Pessoas com baixa visão ou diferenças na percepção de cores e quem usa uma tela sob luz intensa podem perder detalhes que pareciam evidentes no monitor de criação."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design de interação",
+      "blocks": [
+        {
+          "id": "cores-e-contraste.design.1",
+          "type": "h3",
+          "text": "Guia rápido para designers"
+        },
+        {
+          "id": "cores-e-contraste.design.2",
+          "type": "p",
+          "text": "Registre pares de texto e superfície, ícone e fundo, indicador e cor adjacente. Inclua erros, seleção, foco e variações de tema."
+        },
+        {
+          "id": "cores-e-contraste.design.3",
+          "type": "h3",
+          "text": "1. Compare pares de cores"
+        },
+        {
+          "id": "cores-e-contraste.design.4",
+          "type": "p",
+          "text": "Selecione um par pronto ou escolha as cores do texto e do fundo pelos seletores ou códigos hexadecimais. Use Inverter cores para comparar a razão WCAG e o Lc nas duas polaridades."
+        },
+        {
+          "id": "cores-e-contraste.design.5",
+          "type": "demo",
+          "text": "contrast"
+        },
+        {
+          "id": "cores-e-contraste.apca.preview",
+          "type": "p",
+          "text": "Selecione um peso para ver a amostra em Barlow no tamanho indicado. Ao trocar as cores, o tamanho acompanha o novo Lc. Se o peso ficar sem indicação, a prévia usa 700 quando disponível. Sem indicação para texto, a amostra volta ao tamanho padrão."
+        },
+        {
+          "id": "cores-e-contraste.apca.polarity",
+          "type": "h4",
+          "text": "Por que o sinal muda?"
+        },
+        {
+          "id": "cores-e-contraste.apca.direction",
+          "type": "p",
+          "text": "No APCA, um valor positivo indica texto escuro sobre fundo claro. Um valor negativo indica texto claro sobre fundo escuro. O sinal informa a direção do contraste, chamada polaridade. Um número negativo não significa reprovação."
+        },
+        {
+          "id": "cores-e-contraste.apca.compare",
+          "type": "p",
+          "text": "Compare o verde (#345125) sobre branco (#FFFFFF) com o par invertido. A razão WCAG permanece igual. No APCA, o primeiro par resulta em Lc +90,4 e o segundo em Lc −94,8. Ao criar um tema escuro, avalie novamente cada par."
+        },
+        {
+          "id": "cores-e-contraste.apca.sample",
+          "type": "p",
+          "text": "O cinza (#888888) sobre branco resulta em Lc +63,1 e fica abaixo de 4,5:1 nas WCAG 2.2. Esse Lc, sozinho, não informa se a combinação é adequada para um parágrafo. Consulte a tabela tipográfica do APCA e examine a fonte em uso."
+        },
+        {
+          "id": "cores-e-contraste.apca.method",
+          "type": "p",
+          "text": "A calculadora usa cores sRGB opacas para conteúdo web. A avaliação AA considera a razão antes do arredondamento. O Lc é calculado com apca-w3 0.1.9 e exibido com uma casa decimal. Lc 0 indica contraste abaixo do limite de detecção do modelo ou cores iguais."
+        },
+        {
+          "id": "cores-e-contraste.design.6",
+          "type": "h3",
+          "text": "2. Leia o estado sem cor"
+        },
+        {
+          "id": "cores-e-contraste.design.7",
+          "type": "p",
+          "text": "Ative a escala de cinza. Confira se os nomes e os símbolos ainda diferenciam os estados. Este exercício não simula todas as formas de percepção de cores."
+        },
+        {
+          "id": "cores-e-contraste.design.8",
+          "type": "demo",
+          "text": "grayscale"
+        },
+        {
+          "id": "cores-e-contraste.design.9",
+          "type": "h3",
+          "text": "O que registrar"
+        },
+        {
+          "id": "cores-e-contraste.design.10",
+          "type": "li",
+          "text": "Especifique o par usado, a razão medida e o critério aplicável. Indique também a pista visual adicional, como sublinhado, símbolo ou texto."
+        }
+      ]
+    },
+    {
+      "id": "tokens",
+      "title": "Design Tokens",
+      "blocks": [
+        {
+          "id": "cores-e-contraste.tokens.1",
+          "type": "h3",
+          "text": "Tokens semânticos sugeridos"
+        },
+        {
+          "id": "cores-e-contraste.tokens.notice",
+          "type": "p",
+          "text": "Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG."
+        },
+        {
+          "id": "cores-e-contraste.tokens.3",
+          "type": "demo",
+          "text": "tokens"
+        },
+        {
+          "id": "cores-e-contraste.tokens.4",
+          "type": "h3",
+          "text": "Do valor básico ao componente"
+        },
+        {
+          "id": "cores-e-contraste.tokens.5",
+          "type": "p",
+          "text": "Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão."
+        },
+        {
+          "id": "cores-e-contraste.tokens.6",
+          "type": "demo",
+          "text": "aliases"
+        },
+        {
+          "id": "cores-e-contraste.apca.tokens",
+          "type": "h3",
+          "text": "O que registrar no design system?"
+        },
+        {
+          "id": "cores-e-contraste.apca.record",
+          "type": "p",
+          "text": "Documente os tokens de texto e fundo na ordem de uso, o tema, a família tipográfica, o tamanho, o peso, a razão WCAG e o Lc com sinal e versão do APCA. Registre os resultados por combinação de tokens, pois uma cor isolada não possui contraste."
+        },
+        {
+          "id": "cores-e-contraste.tokens.7",
+          "type": "h3",
+          "text": "Regras de comportamento do Magoo"
+        },
+        {
+          "id": "cores-e-contraste.tokens.8",
+          "type": "p",
+          "text": "Estas orientações complementam os tokens e não são tipos do DTCG."
+        },
+        {
+          "id": "cores-e-contraste.tokens.9",
+          "type": "demo",
+          "text": "patterns"
+        }
+      ]
+    },
+    {
+      "id": "acceptance-criteria",
+      "title": "Gherkin",
+      "blocks": [
+        {
+          "id": "cores-e-contraste.acceptance-criteria.1",
+          "type": "p",
+          "text": "Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade."
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.2",
+          "type": "h3",
+          "text": "Cenário: Interpretar o contraste"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.3",
+          "type": "h4",
+          "text": "Navegação por teclado"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.4",
+          "type": "step",
+          "text": "DADO que o seletor de pares está disponível"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.5",
+          "type": "step",
+          "text": "QUANDO uso `Tab` para chegar ao seletor e escolho outro par com os comandos da plataforma"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.6",
+          "type": "step",
+          "text": "ENTÃO VEJO a razão WCAG, as avaliações AA para texto comum e grande e o Lc do par escolhido"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.7",
+          "type": "h4",
+          "text": "Leitor de telas para desktop"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.8",
+          "type": "step",
+          "text": "DADO que o leitor de telas está ativo"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.9",
+          "type": "step",
+          "text": "QUANDO altero o par de cores"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.10",
+          "type": "step",
+          "text": "ENTÃO OUÇO os resultados WCAG e APCA sem perder o foco no seletor"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.11",
+          "type": "h4",
+          "text": "Leitor de telas para dispositivos móveis"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.12",
+          "type": "step",
+          "text": "DADO que uso o leitor de telas no celular"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.13",
+          "type": "step",
+          "text": "QUANDO percorro os estados da amostra"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.14",
+          "type": "step",
+          "text": "ENTÃO OUÇO o nome de cada estado mesmo sem perceber as cores"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.15",
+          "type": "h4",
+          "text": "Cenário: Retirar a cor"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.16",
+          "type": "step",
+          "text": "DADO que a amostra está colorida"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.17",
+          "type": "step",
+          "text": "QUANDO ativo a escala de cinza"
+        },
+        {
+          "id": "cores-e-contraste.acceptance-criteria.18",
+          "type": "step",
+          "text": "ENTÃO VEJO nomes e símbolos distintos para os estados"
+        },
+        {
+          "type": "h4",
+          "id": "cores-e-contraste.custom.1",
+          "text": "Cenário: Inverter cores personalizadas"
+        },
+        {
+          "type": "step",
+          "id": "cores-e-contraste.custom.2",
+          "text": "DADO que informei texto preto e fundo branco pelos campos hexadecimais"
+        },
+        {
+          "type": "step",
+          "id": "cores-e-contraste.custom.3",
+          "text": "QUANDO aciono Inverter cores"
+        },
+        {
+          "type": "step",
+          "id": "cores-e-contraste.custom.4",
+          "text": "ENTÃO VEJO texto branco sobre preto, a mesma razão de 21:1 e o Lc com sinal negativo"
+        },
+        {
+          "id": "cores-e-contraste.apca.preview.1",
+          "type": "h4",
+          "text": "Cenário: Experimentar um peso recomendado"
+        },
+        {
+          "id": "cores-e-contraste.apca.preview.2",
+          "type": "step",
+          "text": "DADO que o par verde sobre branco está selecionado"
+        },
+        {
+          "id": "cores-e-contraste.apca.preview.3",
+          "type": "step",
+          "text": "QUANDO escolho o peso 700"
+        },
+        {
+          "id": "cores-e-contraste.apca.preview.4",
+          "type": "step",
+          "text": "ENTÃO VEJO a amostra em Barlow com peso 700 e tamanho de 14 px, sem alteração das cores"
+        }
+      ]
+    },
+    {
+      "id": "considerations",
+      "title": "Pontos de atenção",
+      "blocks": [
+        {
+          "id": "cores-e-contraste.considerations.1",
+          "type": "h3",
+          "text": "Como medir"
+        },
+        {
+          "id": "cores-e-contraste.considerations.2",
+          "type": "p",
+          "text": "Use a luminância relativa das cores finais. Divida a luminância mais clara acrescida de 0,05 pela mais escura acrescida de 0,05. Compare antes de arredondar. Uma razão de 4,49:1 fica abaixo de 4,5:1."
+        },
+        {
+          "id": "cores-e-contraste.considerations.3",
+          "type": "p",
+          "text": "Em imagens e gradientes, examine a região de menor contraste sob o conteúdo. Verifique como a combinação muda ao redimensionar a tela."
+        },
+        {
+          "id": "cores-e-contraste.apca.type",
+          "type": "h3",
+          "text": "Como interpretar o Lc na prática?"
+        },
+        {
+          "id": "cores-e-contraste.apca.weight",
+          "type": "p",
+          "text": "Mantendo as cores, compare um título grande em negrito e um parágrafo pequeno com traços finos. O Lc calculado permanece igual. O contraste recomendado pode mudar porque o tamanho e a espessura dos traços afetam a leitura."
+        },
+        {
+          "id": "cores-e-contraste.apca.review",
+          "type": "li",
+          "text": "Consulte a orientação do APCA para o uso previsto. Confira a espessura real dos traços, pois fontes diferentes com o mesmo peso nominal podem ter aparências distintas."
+        },
+        {
+          "id": "cores-e-contraste.apca.limits",
+          "type": "li",
+          "text": "Se as avaliações divergirem, registre os dois resultados e revise o par de cores ou a tipografia. Mantenha separadas as verificações de contraste não textual e de uso da cor como único sinal."
+        },
+        {
+          "id": "cores-e-contraste.considerations.4",
+          "type": "h3",
+          "text": "Limites e exceções"
+        },
+        {
+          "id": "cores-e-contraste.considerations.5",
+          "type": "li",
+          "text": "Texto incidental, logotipos e componentes inativos têm condições próprias. Um texto de exemplo dentro de campo ativo continua precisando de contraste."
+        },
+        {
+          "id": "cores-e-contraste.considerations.6",
+          "type": "li",
+          "text": "Para os elementos visuais necessários à identificação de controles, estados e gráficos, confira 3:1 com cores adjacentes, observadas as exceções do critério 1.4.11."
+        },
+        {
+          "id": "cores-e-contraste.considerations.7",
+          "type": "li",
+          "text": "Teste temas claros, escuros e cores forçadas. Confirme que links e mensagens continuam reconhecíveis."
+        },
+        {
+          "id": "cores-e-contraste.apca.lookup.1",
+          "type": "p",
+          "text": "A calculadora usa a função fontLookupAPCA do apca-w3 0.1.9 para consultar os pesos de 100 a 900. A consulta usa o valor absoluto do Lc antes do arredondamento. Ao inverter as cores, o valor absoluto também pode mudar."
+        },
+        {
+          "id": "cores-e-contraste.apca.lookup.2",
+          "type": "p",
+          "text": "Para texto corrido, a orientação simplificada do APCA sugere contraste de magnitude 75 ou mais e prefere 90 ou mais. Para o verde sobre branco do exemplo, a tabela interpolada indica 16 px no peso 400 e 14 px no peso 700. Essas indicações não definem conformidade com as WCAG."
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "title": "Componentes relacionados",
+      "blocks": [
+        {
+          "id": "cores-e-contraste.related.1",
+          "type": "p",
+          "text": "A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco."
+        },
+        {
+          "id": "cores-e-contraste.related.2",
+          "type": "demo",
+          "text": "relations"
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Referências",
+      "blocks": [
+        {
+          "id": "cores-e-contraste.references.1",
+          "type": "p",
+          "text": "Consulte as referências de Cores e contraste e verifique as condições e exceções de cada critério."
+        },
+        {
+          "id": "cores-e-contraste.references.2",
+          "type": "notice",
+          "label": "Importante:",
+          "text": "A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material."
+        },
+        {
+          "id": "cores-e-contraste.references.3",
+          "type": "notice",
+          "label": "Isenção de responsabilidade:",
+          "text": "Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de \"copiar\" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações."
+        },
+        {
+          "id": "cores-e-contraste.references.4",
+          "type": "h3",
+          "text": "WCAG 2.2"
+        },
+        {
+          "id": "cores-e-contraste.references.5",
+          "type": "demo",
+          "text": "wcag"
+        },
+        {
+          "id": "cores-e-contraste.references.6",
+          "type": "h3",
+          "text": "Referências complementares"
+        },
+        {
+          "id": "cores-e-contraste.references.7",
+          "type": "demo",
+          "text": "resources"
+        }
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "id": "color.text.primary",
+      "type": "color",
+      "example": "#22231F",
+      "purpose": "Texto principal"
+    },
+    {
+      "id": "color.surface.default",
+      "type": "color",
+      "example": "#FFFFFF",
+      "purpose": "Superfície de leitura"
+    },
+    {
+      "id": "color.text.inverse",
+      "type": "color",
+      "example": "#FFFFFF",
+      "purpose": "Texto em fundo escuro"
+    },
+    {
+      "id": "color.action.default",
+      "type": "color",
+      "example": "#345125",
+      "purpose": "Ação sobre superfície clara"
+    },
+    {
+      "id": "color.error.text",
+      "type": "color",
+      "example": "#981027",
+      "purpose": "Descrição de erro"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "contrast.pair",
+      "guidance": "Avalie cada par por estado e tema."
+    },
+    {
+      "id": "color.redundancy",
+      "guidance": "Preserve pistas além da cor."
+    },
+    {
+      "id": "contrast.composition",
+      "guidance": "Considere transparência e sobreposições."
+    }
+  ],
+  "aliases": [
+    {
+      "primitive": "neutral.900",
+      "example": "#22231F",
+      "semantic": "color.text.primary",
+      "component": "card.text"
+    },
+    {
+      "primitive": "neutral.0",
+      "example": "#FFFFFF",
+      "semantic": "color.surface.default",
+      "component": "card.background"
+    },
+    {
+      "primitive": "green.800",
+      "example": "#345125",
+      "semantic": "color.action.default",
+      "component": "link.text"
+    }
+  ],
+  "references": [
+    {
+      "id": "use-of-color",
+      "group": "wcag",
+      "title": "1.4.1 · A · Uso de cor",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+    },
+    {
+      "id": "contrast-minimum",
+      "group": "wcag",
+      "title": "1.4.3 · AA · Contraste mínimo",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    },
+    {
+      "id": "non-text-contrast",
+      "group": "wcag",
+      "title": "1.4.11 · AA · Contraste não textual",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+    },
+    {
+      "id": "dtcg",
+      "group": "resources",
+      "title": "Design Tokens Community Group — Format Module",
+      "url": "https://www.designtokens.org/tr/2025.10/format/"
+    },
+    {
+      "id": "apca-intro",
+      "group": "resources",
+      "title": "APCA — Introdução ao contraste perceptual",
+      "url": "https://git.apcacontrast.com/documentation/APCAeasyIntro.html"
+    },
+    {
+      "id": "apca-typography",
+      "group": "resources",
+      "title": "APCA — Orientações de tamanho e peso da fonte",
+      "url": "https://git.apcacontrast.com/documentation/APCA_in_a_Nutshell.html"
+    },
+    {
+      "id": "apca-calculator",
+      "group": "resources",
+      "title": "APCA — Calculadora e tabela tipográfica",
+      "url": "https://apcacontrast.com/"
+    },
+    {
+      "id": "apca-library",
+      "group": "resources",
+      "title": "apca-w3 — Implementação de referência",
+      "url": "https://github.com/Myndex/apca-w3"
+    }
+  ],
+  "componentRelations": [
+    {
+      "id": "cores-e-contraste.links",
+      "componentId": "links",
+      "relationship": "direct",
+      "guidance": "Preserve uma pista como o sublinhado para identificar links no texto.",
+      "sourceIds": [
+        "links.designer-guide.6"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.botao",
+      "componentId": "botao",
+      "relationship": "direct",
+      "guidance": "Compare o texto com o fundo em cada estado disponível.",
+      "sourceIds": [
+        "botao.designer-guide.12"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.validacao-formularios",
+      "componentId": "validacao-formularios",
+      "relationship": "direct",
+      "guidance": "Descreva o erro em texto além de mudar a borda.",
+      "sourceIds": [
+        "validacao-formularios.block.114"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.badge-status",
+      "componentId": "badge-status",
+      "relationship": "direct",
+      "guidance": "Inclua uma indicação textual junto à cor do status.",
+      "sourceIds": [
+        "badge-status.designer-guide.3"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.alertas",
+      "componentId": "alertas",
+      "relationship": "direct",
+      "guidance": "Diferencie a gravidade com palavras e símbolos.",
+      "sourceIds": [
+        "alertas.designer-guide.6"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.chips-tags",
+      "componentId": "chips-tags",
+      "relationship": "conditional",
+      "guidance": "Diferencie filtros selecionados com uma marca além da cor.",
+      "sourceIds": [
+        "chips-tags.designer-guide.11"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.input-text",
+      "componentId": "input-text",
+      "relationship": "direct",
+      "guidance": "Confira instruções, texto digitado e limites do campo.",
+      "sourceIds": [
+        "input-text.block.64"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.checkbox",
+      "componentId": "checkbox",
+      "relationship": "direct",
+      "guidance": "Preserve o contraste da marca sobre o fundo da caixa.",
+      "sourceIds": [
+        "checkbox.designer-guide.6"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.switch",
+      "componentId": "switch",
+      "relationship": "direct",
+      "guidance": "Combine posição e estado textual ao mudar a cor.",
+      "sourceIds": [
+        "switch.designer-guide.6"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.abas",
+      "componentId": "abas",
+      "relationship": "direct",
+      "guidance": "Distinga seleção e foco mesmo em tons de cinza.",
+      "sourceIds": [
+        "abas.designer-guide.6"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.cards",
+      "componentId": "cards",
+      "relationship": "conditional",
+      "guidance": "Proteja o contraste do texto sobre imagens variáveis.",
+      "sourceIds": [
+        "cards.designer-guide.5"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.tabelas",
+      "componentId": "tabelas",
+      "relationship": "conditional",
+      "guidance": "Identifique a direção de ordenação além da mudança de cor.",
+      "sourceIds": [
+        "tabelas.designer-guide.6"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.carregamento-progresso",
+      "componentId": "carregamento-progresso",
+      "relationship": "direct",
+      "guidance": "Ofereça texto para acompanhar a evolução da barra.",
+      "sourceIds": [
+        "carregamento-progresso.designer-guide.3"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.indicador-etapas",
+      "componentId": "indicador-etapas",
+      "relationship": "direct",
+      "guidance": "Diferencie a etapa atual das concluídas com texto ou forma.",
+      "sourceIds": [
+        "indicador-etapas.designer-guide.5"
+      ]
+    },
+    {
+      "id": "cores-e-contraste.titulos",
+      "componentId": "titulos",
+      "relationship": "contextual",
+      "guidance": "Confira o tamanho e o peso reais antes de aplicar o limite de texto grande.",
+      "sourceIds": [
+        "titulos.designer-guide.8"
+      ]
+    }
+  ],
+  "keywords": [
+    "color and contrast",
+    "colour",
+    "contrast ratio",
+    "APCA",
+    "Lc",
+    "contraste perceptual",
+    "polaridade",
+    "fontLookupAPCA",
+    "peso da fonte",
+    "tamanho mínimo de fonte"
+  ]
+}

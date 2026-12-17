@@ -2,12 +2,15 @@
 
 - ID: `input-search`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/input-search.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite inserir termos para pesquisar conteúdo.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie o campo e as ações de buscar e limpar. [foco-visivel.input-search]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Diferencie o alvo de limpar do alvo de pesquisar. [areas-de-interacao.input-search]
+[Tempo de interação](../fundamentos/tempo-de-interacao.md) — Ao atualizar durante a digitação, evite interromper a entrada. [tempo-de-interacao.input-search]
 
 <!-- id: interaction-design -->
 ## Design de interação

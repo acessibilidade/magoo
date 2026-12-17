@@ -2,12 +2,14 @@
 
 - ID: `textarea`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/textarea.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite escrever e editar texto em várias linhas, com instruções, limites e recuperação de erros compreensíveis.
+[Foco visível](../fundamentos/foco-visivel.md) — Preserve o foco na edição, no erro e na leitura de conteúdo somente para consulta. [foco-visivel.textarea]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Informe a proximidade do limite sem anunciar cada caractere. [estados-e-feedback.textarea]
 
 <!-- id: interaction-design -->
 ## Design de interação

@@ -2,12 +2,14 @@
 
 - ID: `select`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-select.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Apresenta um conjunto de opções em um controle de seleção compacto.
+[Foco visível](../fundamentos/foco-visivel.md) — Identifique o campo fechado e a opção ativa na lista aberta. [foco-visivel.select]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Preserve o alvo do campo inteiro ao exibir o ícone de abertura. [areas-de-interacao.select]
 
 <!-- id: interaction-design -->
 ## Design de interação

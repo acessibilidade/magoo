@@ -1,3 +1,5 @@
+import { foundations, foundationsFor } from "../lib/foundations.js";
+import { renderFoundation } from "./foundations.js";
 import {
   categoryNames,
   categoryPath,
@@ -93,7 +95,11 @@ function updateLinks($, prefix) {
   }
 }
 // Complete navigation from the catalog so new entries appear in every shell.
+const foundationLinks = foundations
+  .map((f) => `<li><a href="/${f.path}">${escape(f.name)}</a></li>`)
+  .join("");
 function completeCatalogNavigation($, sidebarPrefix = "../") {
+  $(".sidebar nav").prepend(`<h3>Fundamentos</h3><ul>${foundationLinks}</ul>`);
   for (const [category, name] of Object.entries(categoryNames)) {
     const entries = components.filter(
       (component) => component.category === category,
@@ -109,7 +115,7 @@ function completeCatalogNavigation($, sidebarPrefix = "../") {
           );
       }
     });
-    $(".category > h3").each((_, heading) => {
+    $(".category > h4").each((_, heading) => {
       if ($(heading).text().trim() !== name) return;
       const list = $(heading).siblings("ul");
       for (const component of entries) {
@@ -132,6 +138,10 @@ function completeCatalogNavigation($, sidebarPrefix = "../") {
     }
   }
 }
+const guidanceNote = `<div class="guidance-note" role="note">
+      <p><strong>Importante: A revisão profissional é essencial</strong></p>
+      <p>As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.</p>
+    </div>`;
 const standardSourceNote = await readFile(
   new URL("templates/component-source-note.html", root),
   "utf8",
@@ -143,6 +153,11 @@ for (const c of components) {
   });
   const $ = load(html);
   $(".page-source-note").replaceWith(standardSourceNote);
+  const related = foundationsFor(c.id);
+  $(".content-intro").after(guidanceNote);
+  $(".guidance-note").after(
+    `<section class="related-foundation"><h2>Fundamentos relacionados</h2>${related.map((foundation) => `<p><a href="/${foundation.path}">${escape(foundation.name)}</a> — <span>${escape(foundation.relation.guidance)}</span></p>`).join("")}</section>`,
+  );
   completeCatalogNavigation($);
   $(".sidebar a[aria-current]").removeAttr("aria-current");
   $(`.sidebar a[href="../${c.category}/${c.id}.html"]`).attr(
@@ -181,6 +196,16 @@ for (const c of components) {
     }),
   );
 }
+for (const foundation of foundations) {
+  const $ = load(
+    await readFile(new URL("templates/category.html", root), "utf8"),
+  );
+  completeCatalogNavigation($, "/componentes/");
+  renderFoundation($, guidanceNote, foundation);
+  $(`.sidebar a[href="/${foundation.path}"]`).attr("aria-current", "page");
+  updateSharingMetadata($, foundation.path);
+  await writeLocalizedPages($.html(), foundation.path);
+}
 for (const [category, name] of Object.entries(categoryNames)) {
   const path = categoryPath(category);
   const $ = load(
@@ -211,6 +236,20 @@ for (const [category, name] of Object.entries(categoryNames)) {
 }
 const $ = load(await readFile(new URL("templates/index.html", root), "utf8"));
 completeCatalogNavigation($);
+const homeFoundations = {
+  "foco-visivel": ["filter_center_focus", "Identifique onde está o foco do teclado."],
+  "areas-de-interacao": ["touch_app", "Defina o tamanho e o espaço entre controles."],
+  "cores-e-contraste": ["contrast", "Compare as cores do texto e do fundo."],
+  "estados-e-feedback": ["feedback", "Mostre o que mudou após cada ação."],
+  "movimento-e-preferencias": ["motion_photos_off", "Adapte as animações às preferências de quem usa a interface."],
+  "tempo-de-interacao": ["timer", "Dê tempo para ler, decidir e agir."],
+};
+$(".foundation-link ul").html(
+  foundations.map((f) => {
+    const [icon, description] = homeFoundations[f.id];
+    return `<li><span class="material-icons notranslate" aria-hidden="true" translate="no">${icon}</span><div><a href="/${f.path}">${escape(f.name)}</a><p>${escape(description)}</p></div></li>`;
+  }).join(""),
+);
 const changelog = JSON.parse(
   await readFile(new URL("content/changelog.json", root), "utf8"),
 );
@@ -236,7 +275,7 @@ await writeFile(
 );
 updateSharingMetadata($, "");
 updateLinks($, "");
-$(".category > h3").each((_, element) => {
+$(".category > h4").each((_, element) => {
   const name = $(element).text().trim();
   const category = Object.keys(categoryNames).find(
     (key) => categoryNames[key] === name,

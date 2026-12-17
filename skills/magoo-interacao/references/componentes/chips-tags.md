@@ -2,12 +2,15 @@
 
 - ID: `chips-tags`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/estrutura/chips-tags.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Representam categorias, escolhas e filtros, distinguindo etiquetas informativas, opções selecionáveis e itens removíveis.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie seleção e remoção. Após remover um item, mostre onde o foco ficou. [foco-visivel.chips-tags]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Separe remoção e seleção quando ambas existirem. [areas-de-interacao.chips-tags]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Diferencie filtros selecionados com uma marca além da cor. [cores-e-contraste.chips-tags]
 
 <!-- id: interaction-design -->
 ## Design de interação

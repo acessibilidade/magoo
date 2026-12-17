@@ -2,12 +2,14 @@
 
 - ID: `tabelas`
 - Categoria: estrutura
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-tabelas.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Organizam dados em linhas e colunas, preservando as relações entre células e cabeçalhos.
+[Foco visível](../fundamentos/foco-visivel.md) — Identifique links, ações de linha e controles de ordenação. [foco-visivel.tabelas]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Identifique a direção de ordenação além da mudança de cor. [cores-e-contraste.tabelas]
 
 <!-- id: interaction-design -->
 ## Design de interação

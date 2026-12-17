@@ -1,5 +1,11 @@
 # Registro de alterações (changelog)
 
+## 1.9.0
+
+- Adiciona seis fundamentos de acessibilidade com exemplos interativos, tokens, cenários Gherkin e relações com os 41 componentes para consulta no site, no MCP e nas skills.
+- Inclui uma calculadora de contraste com resultados das WCAG e do APCA e prévia de tamanhos e pesos de fonte.
+- Explica os limites das orientações automatizadas e a importância da revisão profissional em acessibilidade.
+
 ## 1.8.0
 
 - Adiciona Textarea, Chips e tags, Estados vazios e Badge e indicador de status, com guias de interação, cenários e referências.

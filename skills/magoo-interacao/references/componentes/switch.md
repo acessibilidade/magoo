@@ -2,12 +2,17 @@
 
 - ID: `switch`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-switch.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Alterna uma configuração entre dois estados, como ativado e desativado.
+[Foco visível](../fundamentos/foco-visivel.md) — Mostre o foco sem ocultar o estado ligado ou desligado. [foco-visivel.switch]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Permita alternar pelo rótulo associado. [areas-de-interacao.switch]
+[Cores e contraste](../fundamentos/cores-e-contraste.md) — Combine posição e estado textual ao mudar a cor. [cores-e-contraste.switch]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Mantenha o nome da preferência estável ao alternar. [estados-e-feedback.switch]
+[Movimento e preferências](../fundamentos/movimento-e-preferencias.md) — Preserve a posição final e o estado mesmo sem transição. [movimento-e-preferencias.switch]
 
 <!-- id: interaction-design -->
 ## Design de interação

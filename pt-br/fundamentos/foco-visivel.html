@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Foco visível | Magoo</title>
+    <meta name="description" content="Como identificar o elemento que recebe o foco durante a navegação por teclado." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Magoo" />
+    <meta property="og:title" content="Foco visível | Magoo" />
+    <meta property="og:description" content="Como identificar o elemento que recebe o foco durante a navegação por teclado." />
+
+    <meta name="twitter:title" content="Foco visível | Magoo" />
+    <meta name="twitter:description" content="Como identificar o elemento que recebe o foco durante a navegação por teclado." />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/favicon/site.webmanifest" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <script src="/js/locales/pt-br.js" defer=""></script>
+    <script src="/js/main.js" defer=""></script>
+    <script src="/js/analytics.js" defer=""></script>
+    <script src="/js/translate.js" defer=""></script>
+    <link rel="stylesheet" href="/css/focus.css" />
+    <script src="/js/focus.js" defer=""></script>
+    <meta property="og:url" content="https://magoo.cc/pt-br/fundamentos/foco-visivel.html" />
+    <meta property="og:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:secure_url" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://magoo.cc/img/magoo-share.jpg" />
+    <meta name="twitter:image:alt" content="Magoo — Sua biblioteca pré-design system" />
+    <meta name="author" content="Marcelo Sales" />
+    <link rel="canonical" href="https://magoo.cc/pt-br/fundamentos/foco-visivel.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://magoo.cc/pt-br/fundamentos/foco-visivel.html" />
+    <link rel="alternate" hreflang="en-US" href="https://magoo.cc/en/foundations/visible-focus.html" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <link rel="alternate" hreflang="x-default" href="https://magoo.cc/pt-br/fundamentos/foco-visivel.html" />
+    <script src="/js/languages.js" defer=""></script>
+  </head>
+  <body class="component-page" lang="pt-BR">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo<span class="sr-only"> na mesma página</span></a>
+    <header lang="pt-BR">
+      <div class="header-actions wrap utility-bar">
+        <nav>
+          <ul class="main-menu" aria-label="Menu principal" role="list">
+            <li>
+              <a href="https://github.com/acessibilidade/magoo" target="_blank" rel="noopener noreferrer">GitHub <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/@acessibilidade/magoo-mcp" target="_blank" rel="noopener noreferrer">npm <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+            </li>
+          </ul>
+        </nav>
+        <div class="language-controls">
+          <div class="language-selector notranslate" translate="no">
+            <span id="language-label" class="language-label">Seleciona o idioma</span>
+            <ul class="language-options" aria-labelledby="language-label" role="list">
+              <li>
+                <form action="/pt-br/fundamentos/foco-visivel.html" method="get">
+                  <button class="language-option" type="submit" data-url="/pt-br/fundamentos/foco-visivel.html" aria-pressed="true" lang="pt-BR" data-language="pt-br"><span class="material-icons" aria-hidden="true">check</span><span class="language-option-label">Português (BR)</span></button>
+                </form>
+              </li>
+              <li>
+                <form action="/en/foundations/visible-focus.html" method="get">
+                  <button class="language-option" type="submit" data-url="/en/foundations/visible-focus.html" aria-pressed="false" lang="en-US" data-language="en"><span class="language-option-label">English (US)</span></button>
+                </form>
+              </li>
+            </ul>
+          </div>
+          <div class="translation-control" data-page-language="pt" data-other-label="Selecionar outros idiomas">
+            <span id="translation-label" class="sr-only">Selecionar outros idiomas</span>
+            <div id="google_translate_element"></div>
+            <p id="translation-note" class="sr-only">Tradução automática</p>
+            <p class="translation-status" role="status">Carregando tradutor…</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar wrap">
+        <a class="brand" href="/pt-br" aria-label="Magoo — início"><img src="/img/logo-magoo.svg" alt="Magoo" width="142" height="55" /></a><span class="brand-note">faça seus componentes funcionarem corretamente</span><a class="library-link back-link" href="/pt-br"><span class="material-icons notranslate" aria-hidden="true" translate="no">arrow_back</span>Voltar para página principal</a>
+      </div>
+      <div class="component-heading wrap">
+        <nav class="page-breadcrumb" aria-label="Trilha de navegação">
+          <ol>
+            <li><a href="/pt-br">Índice geral</a></li>
+            <li><span class="breadcrumb-separator" aria-hidden="true" translate="no">/</span>Fundamentos</li>
+          </ol>
+        </nav>
+        <h1>Foco visível</h1>
+        <p>Como identificar o elemento que recebe o foco durante a navegação por teclado.</p>
+      </div>
+    </header>
+    <div class="documentation wrap">
+      <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="component-menu" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">menu</span>Índice de componentes</button>
+        <div class="menu-panel" id="component-menu">
+          <button class="menu-close" type="button" hidden=""><span class="material-icons notranslate" aria-hidden="true" translate="no">close</span>Fechar índice</button>
+          <h2 class="menu-title">Índice de componentes</h2>
+          <nav aria-label="Componentes">
+            <h3>Fundamentos</h3>
+            <ul>
+              <li><a href="/pt-br/fundamentos/foco-visivel.html" aria-current="page">Foco visível</a></li>
+              <li><a href="/pt-br/fundamentos/areas-de-interacao.html">Áreas de interação</a></li>
+              <li><a href="/pt-br/fundamentos/cores-e-contraste.html">Cores e contraste</a></li>
+              <li><a href="/pt-br/fundamentos/estados-e-feedback.html">Estados e feedback</a></li>
+              <li><a href="/pt-br/fundamentos/movimento-e-preferencias.html">Movimento e preferências</a></li>
+              <li><a href="/pt-br/fundamentos/tempo-de-interacao.html">Tempo de interação</a></li>
+            </ul>
+            <h3>Estrutura</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo</a></li>
+              <li><a href="/pt-br/componentes/estrutura/regioes-pagina.html">Regiões da página</a></li>
+              <li>
+                <a href="/pt-br/componentes/estrutura/titulos.html">Títulos (Cabeçalhos)</a>
+              </li>
+              <li><a href="/pt-br/componentes/estrutura/tabelas.html">Tabelas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/listas.html">Listas</a></li>
+              <li><a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a></li>
+              <li><a href="/pt-br/componentes/estrutura/cards.html">Cards</a></li>
+              <li><a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a></li>
+            </ul>
+            <h3>Mensagens</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/mensagens/alertas.html">Alertas</a></li>
+              <li><a href="/pt-br/componentes/mensagens/dialogs.html">Dialogs</a></li>
+              <li><a href="/pt-br/componentes/mensagens/validacao-formularios.html">Validação de formulários</a></li>
+              <li><a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a></li>
+              <li><a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a></li>
+              <li><a href="/pt-br/componentes/mensagens/estados-vazios.html">Estados vazios</a></li>
+              <li><a href="/pt-br/componentes/mensagens/badge-status.html">Badge e indicador de status</a></li>
+            </ul>
+            <h3>Navegação</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/navegacao/breadcrumb.html">Breadcrumb</a></li>
+              <li><a href="/pt-br/componentes/navegacao/menu.html">Menu</a></li>
+              <li>
+                <a href="/pt-br/componentes/navegacao/links.html">Links</a>
+              </li>
+              <li><a href="/pt-br/componentes/navegacao/paginacao.html">Paginação</a></li>
+              <li><a href="/pt-br/componentes/navegacao/carrossel.html">Carrossel</a></li>
+              <li><a href="/pt-br/componentes/navegacao/drag-drop.html">Drag'n'Drop</a></li>
+              <li><a href="/pt-br/componentes/navegacao/indicador-etapas.html">Indicador de etapas</a></li>
+            </ul>
+            <h3>Elementos ocultos</h3>
+            <ul>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/accordion.html">Accordion</a>
+              </li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/detalhes-mais-informacoes.html">Detalhes e Mais informações</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/abas.html">Abas</a></li>
+              <li>
+                <a href="/pt-br/componentes/elementos-ocultos/tooltip-popover.html">Tooltip e Popover</a>
+              </li>
+              <li><a href="/pt-br/componentes/elementos-ocultos/modal.html">Modal</a></li>
+            </ul>
+            <h3>Formulários</h3>
+            <ul>
+              <li><a href="/pt-br/componentes/formularios/botao.html">Botão</a></li>
+              <li><a href="/pt-br/componentes/formularios/checkbox.html">Checkbox</a></li>
+              <li>
+                <a href="/pt-br/componentes/formularios/radio-button.html">Radio Button</a>
+              </li>
+              <li><a href="/pt-br/componentes/formularios/input-text.html">Input "text"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-email.html">Input "email"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-search.html">Input "search"</a></li>
+              <li><a href="/pt-br/componentes/formularios/input-password.html">Input "password"</a></li>
+              <li><a href="/pt-br/componentes/formularios/select.html">Select (Combo)</a></li>
+              <li><a href="/pt-br/componentes/formularios/slider.html">Slider</a></li>
+              <li><a href="/pt-br/componentes/formularios/switch.html">Switch</a></li>
+              <li><a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a></li>
+              <li><a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a></li>
+              <li><a href="/pt-br/componentes/formularios/datas-intervalos.html">Datas e intervalos</a></li>
+              <li><a href="/pt-br/componentes/formularios/textarea.html">Textarea</a></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+      <main id="conteudo" class="component-content foundation" lang="pt-BR">
+        <div class="guidance-note" role="note">
+          <p><strong>Importante: A revisão profissional é essencial</strong></p>
+          <p>As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso.</p>
+        </div>
+        <ul class="nav nav-tabs" role="tablist" aria-label="Seções do fundamento">
+          <li role="presentation"><button class="nav-link" type="button" id="tab-overview" role="tab" aria-controls="overview" aria-selected="true">Visão geral</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-design" role="tab" aria-controls="design" aria-selected="false">Design</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-tokens" role="tab" aria-controls="tokens" aria-selected="false">Tokens</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-acceptance-criteria" role="tab" aria-controls="acceptance-criteria" aria-selected="false">Gherkin</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-considerations" role="tab" aria-controls="considerations" aria-selected="false">Cuidados</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-related" role="tab" aria-controls="related" aria-selected="false">Componentes</button></li>
+          <li role="presentation"><button class="nav-link" type="button" id="tab-references" role="tab" aria-controls="references" aria-selected="false">Referências</button></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane" id="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+            <h2 class="titulo-mobile">Visão geral</h2>
+            <h3 class="mt-3">Onde estou na interface?</h3>
+            <p>Ao usar <code data-interaction-label="true">Tab</code> para percorrer uma página, você precisa saber qual controle receberá a próxima ação. Um contorno, uma mudança de fundo ou uma combinação de sinais pode indicar essa posição.</p>
+            <p>Sem essa indicação, uma pessoa pode ativar o botão errado, perder o campo em edição ou repetir uma sequência inteira para se localizar.</p>
+            <h3>Quem se beneficia?</h3>
+            <p>Pessoas com baixa visão, deficiência motora ou cognitiva, quem usa ampliação de tela, acionadores, teclado por preferência ou necessidade e quem combina visão e leitor de telas.</p>
+            <h3>Quando aplicar?</h3>
+            <p>Planeje uma indicação para cada elemento operável por teclado, nativo ou personalizado. Se o sistema mover o foco após uma ação, torne o destino perceptível.</p>
+            <p>Textos estáticos, imagens decorativas, contagens e ícones informativos dispensam paradas próprias. Em um botão com ícone e contagem, destaque o botão inteiro.</p>
+            <h3>Experimente na aba Design de interação</h3>
+            <p>Compare o indicador em quatro exemplos funcionais. Observe o que muda ao mover o foco e o que permanece após sair de um controle.</p>
+          </div>
+          <div class="tab-pane" id="design" role="tabpanel" aria-labelledby="tab-design" tabindex="0">
+            <h2 class="titulo-mobile">Design de interação</h2>
+            <h3 class="mt-3">Guia rápido para designers</h3>
+            <p>Adaptação para o desenho de interfaces. Represente o estado padrão e o foco nas superfícies previstas, incluindo temas claros e escuros. Registre cor, espessura, distância, exceções e situações de recorte.</p>
+            <h4 class="mt-4">Estados que podem coexistir</h4>
+            <ul class="lista-detalhe link-padrao">
+              <li>Ao passar o ponteiro ou pressionar o controle, preserve a indicação do foco de teclado.</li>
+              <li>Diferencie foco, seleção e marcação. Uma opção pode continuar marcada após o foco sair.</li>
+              <li>Mantenha o erro e o estado expandido identificáveis quando o controle receber foco.</li>
+              <li>Um campo somente para leitura pode receber foco. Um controle nativo desabilitado normalmente fica fora da sequência de teclado.</li>
+            </ul>
+            <h3>Exemplos funcionais</h3>
+            <p>Use <code data-interaction-label="true">Tab</code> e <code data-interaction-label="true">Shift + Tab</code> para percorrer os exemplos. Compare o mesmo controle com e sem foco e passe o ponteiro sobre ele sem clicar.</p>
+            <h4 class="mt-4">1. Botão e ponteiro</h4>
+            <p>Ative o botão com <code data-interaction-label="true">Enter</code> ou <code data-interaction-label="true">Espaço</code> e observe se ainda consegue localizar o foco após a mudança de estado.</p>
+            <div class="focus-demo demo-button"><button type="button" aria-pressed="false">Favorito</button></div>
+            <h4 class="mt-4">2. Campo com erro</h4>
+            <p>Compare a borda de erro com o contorno de foco. Digite um nome e depois apague o conteúdo para rever a mensagem.</p>
+            <div class="focus-demo demo-field">
+              <label for="demo-name">Nome (obrigatório)</label><input required="" id="demo-name" autocomplete="off" aria-invalid="true" aria-describedby="demo-error" />
+              <p id="demo-error" aria-live="polite">Informe seu nome.</p>
+            </div>
+            <h4 class="mt-4">3. Abas com ativação manual</h4>
+            <p>Use as <code data-interaction-label="true">setas horizontais</code> para mover o foco sem trocar o conteúdo. Pressione <code data-interaction-label="true">Enter</code> ou <code data-interaction-label="true">Espaço</code> para selecionar. Saia com <code data-interaction-label="true">Tab</code>.</p>
+            <div class="focus-demo demo-tabs">
+              <div class="nav nav-tabs" role="tablist" aria-label="Preferências do exemplo" data-manual=""><button class="nav-link" type="button" role="tab" id="demo-profile" aria-selected="true" aria-controls="profile">Perfil</button><button class="nav-link" type="button" role="tab" id="demo-news" aria-selected="false" aria-controls="news" tabindex="-1">Avisos</button></div>
+              <div id="profile" role="tabpanel" aria-labelledby="demo-profile" tabindex="0">Ajuste os dados do perfil.</div>
+              <div id="news" role="tabpanel" aria-labelledby="demo-news" tabindex="0" hidden="">Escolha quais avisos receber.</div>
+            </div>
+            <h4 class="mt-4">4. Superfícies diferentes</h4>
+            <p>Compare o contorno duplo sobre fundos claro, escuro, colorido, com imagem e com gradiente. Ative cada botão para marcar a superfície.</p>
+            <div class="focus-demo demo-surfaces">
+              <div><button type="button" aria-pressed="false">Claro</button></div>
+              <div><button type="button" aria-pressed="false">Escuro</button></div>
+              <div><button type="button" aria-pressed="false">Colorido</button></div>
+              <div><button type="button" aria-pressed="false">Imagem</button></div>
+              <div><button type="button" aria-pressed="false">Gradiente</button></div>
+            </div>
+            <h3>Revise o desenho</h3>
+            <p>Há espaço para o contorno? Ele continua perceptível sobre todas as superfícies, com ampliação, em elementos próximos e quando um controle recebe foco e apresenta erro ao mesmo tempo?</p>
+          </div>
+          <div class="tab-pane" id="tokens" role="tabpanel" aria-labelledby="tab-tokens" tabindex="0">
+            <h2 class="titulo-mobile">Design Tokens</h2>
+            <h3 class="mt-3">Anatomia do indicador</h3>
+            <p>O contorno envolve o componente. A distância separa os dois limites. A superfície adjacente influencia o contraste percebido.</p>
+            <figure class="focus-anatomy">
+              <div><strong>Superfície adjacente</strong><span>Continuar</span></div>
+              <figcaption><strong>Componente</strong> · <span>Continuar</span><br /><span>Contorno</span> <code>2px #005FCC</code> · <span>Distância</span> <code>2px</code> · <span>Raio</span> <code>6px</code></figcaption>
+            </figure>
+            <h3>Tokens semânticos sugeridos</h3>
+            <p>Os valores são exemplos de decisões de design. Avalie cada combinação no contexto de uso. Os nomes são sugestões do Magoo e os tipos seguem o formato DTCG.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Token</th>
+                  <th role="columnheader" scope="col">Tipo</th>
+                  <th role="columnheader" scope="col">Finalidade</th>
+                  <th role="columnheader" scope="col">Exemplo</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />color</code>
+                  </th>
+                  <td role="cell"><code>color</code></td>
+                  <td role="cell">Cor principal</td>
+                  <td role="cell"><code>#005FCC</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />width</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Espessura do contorno</td>
+                  <td role="cell"><code>2px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />offset</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Distância até o componente</td>
+                  <td role="cell"><code>2px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />style</code>
+                  </th>
+                  <td role="cell"><code>strokeStyle</code></td>
+                  <td role="cell">Estilo do contorno</td>
+                  <td role="cell"><code>solid</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />radius</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Raio do indicador</td>
+                  <td role="cell"><code>6px</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />colorInverse</code>
+                  </th>
+                  <td role="cell"><code>color</code></td>
+                  <td role="cell">Cor para superfícies inversas</td>
+                  <td role="cell"><code>#FFFFFF</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />secondaryColor</code>
+                  </th>
+                  <td role="cell"><code>color</code></td>
+                  <td role="cell">Cor do segundo contorno</td>
+                  <td role="cell"><code>#FFFFFF</code></td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />indicator.<wbr />secondaryWidth</code>
+                  </th>
+                  <td role="cell"><code>dimension</code></td>
+                  <td role="cell">Espessura do segundo contorno</td>
+                  <td role="cell"><code>2px</code></td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Do valor básico ao componente</h3>
+            <p>Um token primitivo guarda um valor. O token semântico explica sua finalidade. Crie um token específico do componente apenas quando precisar especializar essa decisão.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Valor básico</th>
+                  <th role="columnheader" scope="col">Uso semântico</th>
+                  <th role="columnheader" scope="col">Uso no componente</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>color.<wbr />blue.<wbr />700</code> <code>#005FCC</code>
+                  </th>
+                  <td role="cell">
+                    <code>focus.<wbr />indicator.<wbr />color</code>
+                  </td>
+                  <td role="cell">
+                    <code>button.<wbr />focus.<wbr />color</code>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>dimension.<wbr />2</code> <code>2px</code>
+                  </th>
+                  <td role="cell">
+                    <code>focus.<wbr />indicator.<wbr />width</code>
+                  </td>
+                  <td role="cell">
+                    <code>tabs.<wbr />focus.<wbr />width</code>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>dimension.<wbr />2</code> <code>2px</code>
+                  </th>
+                  <td role="cell">
+                    <code>focus.<wbr />indicator.<wbr />offset</code>
+                  </td>
+                  <td role="cell">
+                    <code>checkbox.<wbr />focus.<wbr />offset</code>
+                  </td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>color.<wbr />neutral.<wbr />0</code> <code>#FFFFFF</code>
+                  </th>
+                  <td role="cell">
+                    <code>focus.<wbr />indicator.<wbr />colorInverse</code>
+                  </td>
+                  <td role="cell">
+                    <code>input.<wbr />focus.<wbr />colorInverse</code>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <h3>Estratégias de apresentação</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li>Um contorno externo preserva o espaço interno. Um contorno interno exige atenção à área visível.</li>
+              <li>Um contorno duplo pode ajudar em fundos variados. Verifique as duas cores e a área efetivamente perceptível.</li>
+              <li>Mudanças de borda podem deslocar o layout. Uma mudança de fundo precisa se distinguir dos estados de seleção e erro.</li>
+              <li>Preserve o indicador nativo quando ele for adequado ao contexto.</li>
+            </ul>
+            <h3>Regras de comportamento do Magoo</h3>
+            <p>Estas orientações complementam os tokens e não são tipos do DTCG.</p>
+            <table role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th role="columnheader" scope="col">Padrão</th>
+                  <th role="columnheader" scope="col">Finalidade</th>
+                </tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />visibility</code>
+                  </th>
+                  <td role="cell">Identifique o controle que receberá a ação.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />persistence</code>
+                  </th>
+                  <td role="cell">Mantenha a indicação enquanto o foco de teclado permanecer no elemento.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />clipping</code>
+                  </th>
+                  <td role="cell">Evite recortar o indicador.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />obscuration</code>
+                  </th>
+                  <td role="cell">Mantenha o controle livre de sobreposições.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />stateCombination</code>
+                  </th>
+                  <td role="cell">Preserve os estados simultâneos.</td>
+                </tr>
+                <tr role="row">
+                  <th role="rowheader" scope="row">
+                    <code>focus.<wbr />forcedColors</code>
+                  </th>
+                  <td role="cell">Preserve a indicação em modos de cores forçadas.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tab-pane" id="acceptance-criteria" role="tabpanel" aria-labelledby="tab-acceptance-criteria" tabindex="0">
+            <h2 class="titulo-mobile">Gherkin</h2>
+            <p class="mt-3">Na metodologia BDD, descreva o contexto, a ação e os resultados observáveis em cada modalidade.</p>
+            <h3>Cenário: Identificar o elemento com foco</h3>
+            <h4 class="mt-4">Navegação por teclado</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que há vários controles na página</li>
+              <li>QUANDO uso <code data-interaction-label="true">Tab</code> para avançar</li>
+              <li>ENTÃO VEJO o indicador acompanhar cada controle e permanecer até a próxima mudança de foco</li>
+              <li>QUANDO uso <code data-interaction-label="true">Shift + Tab</code> para voltar</li>
+              <li>ENTÃO VEJO o indicador acompanhar o percurso inverso</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para desktop</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que uso leitor de telas e teclado</li>
+              <li>QUANDO uso <code data-interaction-label="true">Tab</code> para chegar a um controle</li>
+              <li>ENTÃO OUÇO o nome, a função e o estado aplicável</li>
+              <li>E VEJO o indicador no mesmo controle</li>
+            </ol>
+            <h4 class="mt-4">Leitor de telas para dispositivos móveis</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que uso um leitor de telas com o indicador visual de acessibilidade habilitado</li>
+              <li>QUANDO uso o gesto de <code data-interaction-label="true">deslizar um dedo para a direita</code> para avançar</li>
+              <li>ENTÃO OUÇO o próximo elemento e VEJO o indicador da plataforma acompanhá-lo</li>
+            </ol>
+            <p>O foco de acessibilidade pode diferir do foco de teclado. Repita a navegação com teclado físico para avaliar o segundo.</p>
+            <h4 class="mt-4">Cenário: Diferenciar foco e seleção</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que a primeira aba está selecionada em um conjunto horizontal com ativação manual</li>
+              <li>QUANDO uso a <code data-interaction-label="true">Seta para a direita</code></li>
+              <li>ENTÃO VEJO foco na segunda aba e seleção na primeira</li>
+              <li>QUANDO pressiono <code data-interaction-label="true">Enter</code></li>
+              <li>ENTÃO VEJO a segunda aba selecionada e o painel correspondente</li>
+            </ol>
+            <h4 class="mt-4">Cenário: Preservar o erro</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que um campo apresenta erro</li>
+              <li>QUANDO uso <code data-interaction-label="true">Tab</code> para acessar o campo</li>
+              <li>ENTÃO VEJO o foco, a mensagem e a orientação para corrigir o erro</li>
+            </ol>
+            <h4 class="mt-4">Cenário: Navegar entre elementos fixos (meta AAA)</h4>
+            <ol class="lista-detalhe link-padrao">
+              <li>DADO que há um cabeçalho e um rodapé fixos</li>
+              <li>QUANDO avanço ou volto com <code data-interaction-label="true">Tab</code> ou <code data-interaction-label="true">Shift + Tab</code></li>
+              <li>ENTÃO VEJO o controle inteiro e a indicação de foco sem sobreposição</li>
+            </ol>
+          </div>
+          <div class="tab-pane" id="considerations" role="tabpanel" aria-labelledby="tab-considerations" tabindex="0">
+            <h2 class="titulo-mobile">Pontos de atenção</h2>
+            <h3 class="mt-3">Foco, ponteiro e seleção</h3>
+            <p>O foco é a posição atual da interação. A seleção representa uma escolha que pode persistir. Evite que o ponteiro apague o foco de teclado ou que uma borda de erro seja a única indicação dos dois estados.</p>
+            <h3>Contraste, recortes e sobreposições</h3>
+            <p>Compare o indicador às cores adjacentes. Para avaliar a aparência no nível AAA, compare também os mesmos pixels antes e depois do foco.</p>
+            <p>Examine carrosséis, tabelas, cartões e cantos arredondados com recorte. Teste cabeçalhos, rodapés, banners de cookies, mensagens flutuantes, painéis e teclado virtual em telas estreitas.</p>
+            <h3>Na implementação</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li><code>:focus</code> identifica o elemento focado. Com <code>:focus-visible</code> o navegador considera quando apresentar a indicação, inclusive em campos de edição acionados pelo ponteiro.</li>
+              <li>Preserve o <code>outline</code> ou forneça uma alternativa perceptível. Sombras com <code>box-shadow</code> podem desaparecer em cores forçadas.</li>
+              <li>Confira recortes com <code>overflow: hidden</code> e <code>overflow: clip</code>. Avalie <code>scroll-padding</code> e <code>scroll-margin</code> para reservar espaço diante de barras fixas.</li>
+              <li>Evite deslocar o layout ao receber foco. Teste diferentes navegadores, sistemas operacionais, ampliação e cores forçadas.</li>
+            </ul>
+            <h3>Evidências esperadas</h3>
+            <ul class="lista-detalhe link-padrao">
+              <li>No desenho, compare estados, espessura, afastamento e contraste previsto.</li>
+              <li>Na documentação, registre a sequência esperada, as variantes e o comportamento em superfícies diferentes.</li>
+              <li>Na implementação, percorra o fluxo nos dois sentidos. Verifique ordem real, recortes, rolagem e compatibilidade com tecnologias assistivas.</li>
+            </ul>
+          </div>
+          <div class="tab-pane" id="related" role="tabpanel" aria-labelledby="tab-related" tabindex="0">
+            <h2 class="titulo-mobile">Componentes relacionados</h2>
+            <p class="mt-3">A relação direta envolve o próprio controle. A condicional depende da variante ou das ações disponíveis. A contextual descreve como o entorno afeta o foco.</p>
+            <div hidden="" id="relation-filter">
+              <label for="relationship">Filtrar por relação</label>
+              <div class="select-control">
+                <select class="combo" id="relationship">
+                  <option value="">Todas as relações</option>
+                  <option value="direct">Direta</option>
+                  <option value="conditional">Condicional</option>
+                  <option value="contextual">Contextual</option>
+                </select>
+              </div>
+              <output id="relation-count"></output>
+            </div>
+            <section class="relation-group">
+              <h3>Estrutura</h3>
+              <ul>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/estrutura/listas.html">Listas</a> · <strong>Condicional</strong>
+                  <p>Destaque os controles dos itens sem criar paradas nos textos estáticos.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/estrutura/tabelas.html">Tabelas</a> · <strong>Condicional</strong>
+                  <p>Identifique links, ações de linha e controles de ordenação.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/estrutura/titulos.html">Títulos (Cabeçalhos)</a> · <strong>Condicional</strong>
+                  <p>Destaque controles dentro do título. Se o título receber foco após uma mudança de contexto, torne o destino perceptível.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/estrutura/tabbar.html">Tabbar</a> · <strong>Direta</strong>
+                  <p>Diferencie o destino atual do item com foco e evite encobrir controles com a barra.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/estrutura/cards.html">Cards</a> · <strong>Condicional</strong>
+                  <p>Diferencie a ação principal do cartão das ações internas independentes.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/estrutura/regioes-pagina.html">Regiões da página</a> · <strong>Contextual</strong>
+                  <p>Evite que regiões fixas escondam o controle com foco em telas menores.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/estrutura/layout-ordem-conteudo.html">Layout e ordem do conteúdo</a> · <strong>Contextual</strong>
+                  <p>Preserve a localização visual do foco ao reorganizar colunas e ampliar a tela.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/estrutura/chips-tags.html">Chips e tags</a> · <strong>Condicional</strong>
+                  <p>Diferencie seleção e remoção. Após remover um item, mostre onde o foco ficou.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Mensagens</h3>
+              <ul>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/mensagens/alertas.html">Alertas</a> · <strong>Condicional</strong>
+                  <p>Destaque links e botões sem deslocar o foco para uma mensagem informativa.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/mensagens/dialogs.html">Dialogs</a> · <strong>Contextual</strong>
+                  <p>Deixe evidente onde a interação começa e qual ação receberá o comando.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/mensagens/toasts.html">Toasts</a> · <strong>Condicional</strong>
+                  <p>Destaque ações disponíveis e evite encobrir o controle em uso.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/mensagens/validacao-formularios.html">Validação de formulários</a> · <strong>Contextual</strong>
+                  <p>Ao direcionar o foco ao resumo ou ao campo inválido, preserve a mensagem de erro.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/mensagens/carregamento-progresso.html">Carregamento e progresso</a> · <strong>Condicional</strong>
+                  <p>Preserve o foco na tarefa e destaque ações como cancelar ou tentar novamente.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/mensagens/estados-vazios.html">Estados vazios</a> · <strong>Condicional</strong>
+                  <p>Destaque ações para iniciar uma tarefa ou limpar filtros, sem focar a ilustração.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/mensagens/badge-status.html">Badge e indicador de status</a> · <strong>Condicional</strong>
+                  <p>Mantenha o foco no controle associado. Uma contagem estática não precisa de uma parada própria.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Navegação</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/breadcrumb.html">Breadcrumb</a> · <strong>Direta</strong>
+                  <p>Evidencie os links sem confundir o foco com a página atual.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/carrossel.html">Carrossel</a> · <strong>Direta</strong>
+                  <p>Evite cortar o contorno dos controles nas bordas dos slides.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/navegacao/drag-drop.html">Drag'n'Drop</a> · <strong>Condicional</strong>
+                  <p>Destaque o item manipulável e os controles alternativos ao arraste.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/links.html">Links</a> · <strong>Direta</strong>
+                  <p>Identifique o link que será aberto, inclusive quando ocupar várias linhas.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/menu.html">Menu</a> · <strong>Direta</strong>
+                  <p>Acompanhe visualmente o percurso entre itens e submenus.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/navegacao/paginacao.html">Paginação</a> · <strong>Direta</strong>
+                  <p>Diferencie o destino com foco da página atual antes e depois da mudança.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/navegacao/indicador-etapas.html">Indicador de etapas</a> · <strong>Condicional</strong>
+                  <p>Diferencie a etapa atual das etapas acionáveis. Evite paradas em segmentos informativos.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Elementos ocultos</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/elementos-ocultos/abas.html">Abas</a> · <strong>Direta</strong>
+                  <p>Diferencie o foco da seleção nas abas com ativação manual.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/elementos-ocultos/accordion.html">Accordion</a> · <strong>Direta</strong>
+                  <p>Destaque o cabeçalho acionável mesmo quando o painel estiver aberto.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/elementos-ocultos/detalhes-mais-informacoes.html">Detalhes e Mais informações</a> · <strong>Direta</strong>
+                  <p>Mantenha o acionador identificável ao revelar ou ocultar detalhes.</p>
+                </li>
+                <li data-relation="contextual">
+                  <a href="/pt-br/componentes/elementos-ocultos/modal.html">Modal</a> · <strong>Contextual</strong>
+                  <p>Mostre o foco dentro da janela e no destino de retorno ao fechar.</p>
+                </li>
+                <li data-relation="conditional">
+                  <a href="/pt-br/componentes/elementos-ocultos/tooltip-popover.html">Tooltip e Popover</a> · <strong>Condicional</strong>
+                  <p>Preserve o foco visível no acionador e nos controles do popover, quando existirem.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="relation-group">
+              <h3>Formulários</h3>
+              <ul>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/botao.html">Botão</a> · <strong>Direta</strong>
+                  <p>Mostre qual botão será acionado mesmo com o ponteiro sobre ele.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/checkbox.html">Checkbox</a> · <strong>Direta</strong>
+                  <p>Preserve a marca de seleção ao destacar a caixa com foco.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/radio-button.html">Radio Button</a> · <strong>Direta</strong>
+                  <p>Diferencie a opção com foco da indicação de escolha.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/select.html">Select (Combo)</a> · <strong>Direta</strong>
+                  <p>Identifique o campo fechado e a opção ativa na lista aberta.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/slider.html">Slider</a> · <strong>Direta</strong>
+                  <p>Mostre qual marcador pode ser ajustado, especialmente em intervalos.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/switch.html">Switch</a> · <strong>Direta</strong>
+                  <p>Mostre o foco sem ocultar o estado ligado ou desligado.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/input-text.html">Input "text"</a> · <strong>Direta</strong>
+                  <p>Identifique o campo em edição mesmo quando já estiver preenchido.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/input-email.html">Input "email"</a> · <strong>Direta</strong>
+                  <p>Preserve o indicador quando houver erro no endereço informado.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/input-search.html">Input "search"</a> · <strong>Direta</strong>
+                  <p>Diferencie o campo e as ações de buscar e limpar.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/input-password.html">Input "password"</a> · <strong>Direta</strong>
+                  <p>Diferencie o campo do botão que exibe ou oculta a senha.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/upload-arquivos.html">Upload de arquivos</a> · <strong>Direta</strong>
+                  <p>Evidencie as ações de selecionar, enviar e remover arquivos.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/autocomplete.html">Autocomplete</a> · <strong>Direta</strong>
+                  <p>Quando o foco permanecer no campo, destaque separadamente a sugestão ativa.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/datas-intervalos.html">Datas e intervalos</a> · <strong>Direta</strong>
+                  <p>Diferencie o dia em foco, a data atual e o intervalo escolhido.</p>
+                </li>
+                <li data-relation="direct">
+                  <a href="/pt-br/componentes/formularios/textarea.html">Textarea</a> · <strong>Direta</strong>
+                  <p>Preserve o foco na edição, no erro e na leitura de conteúdo somente para consulta.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <div class="tab-pane" id="references" role="tabpanel" aria-labelledby="tab-references" tabindex="0">
+            <h2 class="titulo-mobile">Referências</h2>
+            <p class="mt-3">Consulte as referências de Foco visível para avaliar os requisitos aplicáveis e suas exceções.</p>
+            <p><strong>Importante:</strong> A maior parte das referências estão na plataforma do curso junto com as aulas citadas neste material.</p>
+            <p><strong>Isenção de responsabilidade:</strong> Os links indicados aqui não são recomendações, mas apenas uma curadoria de referências onde você pode encontrar componentes construídos. É importante ressaltar que não há uma unificação nos formatos de construção e não há garantias de que os links mencionados aqui cumpram todos os padrões de design. Dúvidas devem ser direcionadas para as respectivas equipes envolvidas nas construções dos materiais indicados. Antes de "copiar" algum modelo apresentado, leve em consideração que todos os materiais são atualizados constantemente e que os padrões (principalmente proprietários) podem sofrer alterações.</p>
+            <h3>WCAG 2.2</h3>
+            <ul>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html" target="_blank" rel="noopener noreferrer">1.4.11 · AA · Contraste não textual — 3:1 em relação às cores adjacentes para a informação visual necessária à identificação do estado, quando aplicável.<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html" target="_blank" rel="noopener noreferrer">2.4.7 · AA · Foco visível — disponibilize uma modalidade de operação por teclado com indicador visível.<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html" target="_blank" rel="noopener noreferrer">2.4.11 · AA · Foco não obscurecido (mínimo) — conteúdo criado pelo autor não pode ocultar totalmente o componente com foco.<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-enhanced.html" target="_blank" rel="noopener noreferrer">2.4.12 · AAA · Foco não obscurecido (aprimorado) — nenhuma parte do componente pode ficar oculta por conteúdo criado pelo autor.<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html" target="_blank" rel="noopener noreferrer">2.4.13 · AAA · Aparência do foco — avalie a área mínima e o contraste de 3:1 entre os mesmos pixels com e sem foco.<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+            <h3>O contorno precisa ter exatamente 2 pixels?</h3>
+            <p>Não. O nível AA não determina uma espessura universal. No critério 2.4.13, a área que alcança o contraste exigido deve ser ao menos equivalente à de um perímetro de 2 pixels CSS do componente ou subcomponente sem foco, ressalvadas as exceções. Um contorno externo contínuo é uma das soluções.</p>
+            <h3>Referências complementares</h3>
+            <ul>
+              <li>
+                <a href="https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/" target="_blank" rel="noopener noreferrer">W3C — Developing a Keyboard Interface<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://www.designtokens.org/tr/2025.10/format/" target="_blank" rel="noopener noreferrer">Design Tokens Community Group — Format Module<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible" target="_blank" rel="noopener noreferrer">MDN — :focus-visible<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/:focus" target="_blank" rel="noopener noreferrer">MDN — :focus<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+              <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/forced-colors" target="_blank" rel="noopener noreferrer">MDN — @media/forced-colors<span class="sr-only"> (link externo, abre em uma nova aba)</span></a> <span class="material-icons" aria-hidden="true" translate="no">open_in_new</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer" lang="pt-BR">
+      <div class="wrap footer-main">
+        <div class="footer-about">
+          <p>O <strong>Magoo</strong> é uma biblioteca de comportamentos interativos. A ideia é reunir instruções em um mesmo local para entender o design de interação de componentes antes de construir um sistema mais robusto (ou para atualizar um sistema já construído).</p>
+          <p>Explore comportamentos, métodos de interação e critérios de aceite para criar experiências mais acessíveis e inclusivas.</p>
+          <p class="footer-license">
+            <a href="https://github.com/acessibilidade/magoo/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Licença MIT <span class="material-icons notranslate" translate="no" aria-hidden="true">open_in_new</span><span class="sr-only"> (link externo, abre em uma nova aba)</span></a>
+          </p>
+        </div>
+        <a class="initiative" href="https://www.tudoeacessibilidade.com.br/" target="_blank" rel="noopener noreferrer"><img src="/img/iniciativa-tudo-off.svg" width="350" height="67" alt="Uma iniciativa Tudo é Acessibilidade" /><span class="sr-only"> (abre em uma nova aba)</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

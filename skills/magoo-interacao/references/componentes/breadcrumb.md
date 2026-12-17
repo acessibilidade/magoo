@@ -2,12 +2,14 @@
 
 - ID: `breadcrumb`
 - Categoria: navegacao
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://www.accessboost.com.br/aulas/v1/exemplo-doc/exemplo-breadcrumb.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Mostra a localização da página na hierarquia e oferece caminhos de volta aos níveis anteriores.
+[Foco visível](../fundamentos/foco-visivel.md) — Evidencie os links sem confundir o foco com a página atual. [foco-visivel.breadcrumb]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Destaque o destino atual sem sugerir outra ação. [estados-e-feedback.breadcrumb]
 
 <!-- id: interaction-design -->
 ## Design de interação

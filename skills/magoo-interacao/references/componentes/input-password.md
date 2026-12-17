@@ -2,12 +2,15 @@
 
 - ID: `input-password`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/input-password.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite inserir uma senha e alternar entre conteúdo oculto e visível.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie o campo do botão que exibe ou oculta a senha. [foco-visivel.input-password]
+[Áreas de interação](../fundamentos/areas-de-interacao.md) — Separe o botão de revelar senha da área de edição. [areas-de-interacao.input-password]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Identifique a próxima ação ao revelar ou ocultar a senha. [estados-e-feedback.input-password]
 
 <!-- id: interaction-design -->
 ## Design de interação

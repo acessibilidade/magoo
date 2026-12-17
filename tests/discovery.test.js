@@ -1,3 +1,4 @@
+import { foundations } from "../js/lib/foundations.js";
 import { categoryPaths } from "../js/build/categories.js";
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -22,6 +23,7 @@ test("Sitemap publicado inclui somente páginas com canônica própria", async (
     urls,
     locales.flatMap((locale) => [
       localizedUrl(locale.id),
+      ...foundations.map((f) => localizedUrl(locale.id, f.path)),
       ...categoryPaths(components).map((path) => localizedUrl(locale.id, path)),
       ...components.map((c) => localizedUrl(locale.id, c.path)),
     ]),

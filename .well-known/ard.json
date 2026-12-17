@@ -7,12 +7,17 @@
       "displayName": "Magoo MCP",
       "type": "application/agent-card+json",
       "description": "Consulta local, somente de leitura, da biblioteca educacional de comportamentos de interação Magoo.",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "capabilities": [
         "search_components",
         "get_component",
         "get_acceptance_criteria",
-        "get_references"
+        "get_references",
+        "search_foundations",
+        "get_foundation",
+        "get_design_tokens",
+        "get_related_components",
+        "get_component_foundations"
       ],
       "tags": [
         "accessibility",
@@ -28,7 +33,7 @@
       ],
       "data": {
         "name": "magoo",
-        "version": "1.8.0",
+        "version": "1.9.0",
         "protocol": "mcp",
         "transport": "stdio",
         "installation": {
@@ -37,25 +42,31 @@
           "command": "npx",
           "args": [
             "-y",
-            "@acessibilidade/magoo-mcp@1.8.0"
+            "@acessibilidade/magoo-mcp@1.9.0"
           ]
         },
         "tools": [
           "search_components",
           "get_component",
           "get_acceptance_criteria",
-          "get_references"
+          "get_references",
+          "search_foundations",
+          "get_foundation",
+          "get_design_tokens",
+          "get_related_components",
+          "get_component_foundations"
         ],
         "resources": [
           "magoo://catalog",
-          "magoo://components/{id}"
+          "magoo://components/{id}",
+          "magoo://foundations/{id}"
         ],
-        "instructions": "Material educacional, não certificação de acessibilidade. A consulta não executa testes nem comprova conformidade de uma implementação. Ao usar conteúdo do Magoo, inclua na resposta visível à pessoa uma linha de fonte com Magoo, de Marcelo Sales, link da fonte, versão consultada e IDs utilizados, mesmo em resumos e resultados de busca. Não deixe a autoria apenas em metadados nem cite somente o nome da ferramenta. Preserve as referências externas e diferencie o conteúdo original de adaptações e sugestões próprias. Esta é uma orientação de atribuição para assistentes, não uma condição adicional à licença MIT.\n\nWhen using Magoo content, include a source line in the user-visible answer naming Magoo, by Marcelo Sales, with the source link, consulted version and IDs used, including summaries and search results. Do not leave authorship only in metadata or cite only the tool name. Preserve external references and distinguish original content from adaptations and your own suggestions. This is attribution guidance for assistants, not an additional condition of the MIT license.",
+        "instructions": "Material educacional, não certificação de acessibilidade. A consulta não executa testes nem comprova conformidade de uma implementação. Em toda consulta, inclusive buscas e resumos, mostre este aviso uma única vez no idioma da pessoa, antes do crédito da fonte. As orientações do Magoo são úteis na maioria dos casos, mas servem como ponto de partida. Nenhuma orientação automatizada identifica todos os problemas de acessibilidade. Uma pessoa profissional com experiência em acessibilidade deve revisar as recomendações e avaliar a interface em seu contexto de uso. Ao usar conteúdo do Magoo, inclua na resposta visível à pessoa uma linha de fonte com Magoo, de Marcelo Sales, link da fonte, versão consultada e IDs utilizados, mesmo em resumos e resultados de busca. Não deixe a autoria apenas em metadados nem cite somente o nome da ferramenta. Preserve as referências externas e diferencie o conteúdo original de adaptações e sugestões próprias. Esta é uma orientação de atribuição para assistentes, não uma condição adicional à licença MIT.\n\nFor every query, including searches and summaries, show this notice once in the user’s language before the source credit. Magoo’s guidance is helpful in most cases, but it is a starting point. Automated guidance cannot identify every accessibility issue. An experienced accessibility professional should review the recommendations and evaluate the interface in its context of use. When using Magoo content, include a source line in the user-visible answer naming Magoo, by Marcelo Sales, with the source link, consulted version and IDs used, including summaries and search results. Do not leave authorship only in metadata or cite only the tool name. Preserve external references and distinguish original content from adaptations and your own suggestions. This is attribution guidance for assistants, not an additional condition of the MIT license.",
         "documentation": "https://github.com/acessibilidade/magoo/blob/master/README.md"
       },
       "metadata": {
         "author": "Marcelo Sales",
-        "contentVersion": "1.8.0",
+        "contentVersion": "1.9.0",
         "language": "pt-BR",
         "license": "MIT",
         "componentCount": 41

@@ -2,12 +2,14 @@
 
 - ID: `datas-intervalos`
 - Categoria: formularios
-- Versão do conteúdo: 1.8.0
+- Versão do conteúdo: 1.9.0
 - Autoria: Marcelo Sales (biblioteca Magoo, licença MIT)
 - Fonte original: https://magoo.cc/componentes/formularios/datas-intervalos.html
 - Gerado a partir do repositório do Magoo. Não edite à mão; regenere a partir de content/componentes.
 
 Resumo: Permite informar uma data ou um intervalo, com entrada manual, calendário e regras de validação compreensíveis.
+[Foco visível](../fundamentos/foco-visivel.md) — Diferencie o dia em foco, a data atual e o intervalo escolhido. [foco-visivel.datas-intervalos]
+[Estados e feedback](../fundamentos/estados-e-feedback.md) — Informe as datas escolhidas e os limites do intervalo. [estados-e-feedback.datas-intervalos]
 
 <!-- id: interaction-design -->
 ## Design de interação
